@@ -26,7 +26,7 @@ env/
 # Output & results
 output/
 results/
-results_clean/*/
+origin/
 .cognee/
 
 
@@ -59,3 +59,18 @@ docs/
 systems/*/.env
 systems/*/*.log
 systems/*/api*.log
+experimental_results/*/
+
+# Optional / one-off analysis scripts
+src/utils/narrative_answerability_baseline.py
+src/utils/split_cognee_results.py
+src/utils/rejudge_recall_failures.py
+src/utils/verify_recall_matches.py
+src/utils/fix_judge.py
+src/utils/rejudge_failures.py
+src/utils/analyze_asktime_significance.py
+src/utils/compare_asktime_accuracy.py
+src/utils/extract_asktime_changes.py
+src/utils/plot_system_compare.py
+src/utils/plot_tracker.py
+src/utils/plot_tracker_compare.py

@@ -28,16 +28,16 @@ vim .env
 
 ```bash
 # full evaluation
-python cli.py --dataset lifebench_locomo_format --system mem0
+python cli.py --dataset lifebench --system mem0
 
 # specify an output directory
-python cli.py --dataset lifebench_locomo_format --system mem0 --output results/my-run
+python cli.py --dataset lifebench --system mem0 --output results/my-run
 
-# resume from a checkpoint
-python cli.py --dataset lifebench_locomo_format --system mem0 --resume
+# resume from a checkpoint (reuse the same --output-dir; checkpoint_default.json is loaded automatically)
+python cli.py --dataset lifebench --system mem0
 
 # Debug mode (produces detailed logs)
-python cli.py --dataset lifebench_locomo_format --system mem0 --debug
+python cli.py --dataset lifebench --system mem0 --debug
 ```
 
 ### 3. View results
@@ -45,7 +45,7 @@ python cli.py --dataset lifebench_locomo_format --system mem0 --debug
 Evaluation results are saved in the `results/{dataset}-{system}/` directory:
 
 ```
-results/lifebench_locomo_format-mem0/
+results/lifebench-mem0/
 ├── checkpoint_default.json     # checkpoint records
 ├── add_latency.json            # ADD latency statistics
 ├── search_latency.json         # SEARCH latency statistics
@@ -55,17 +55,25 @@ results/lifebench_locomo_format-mem0/
 └── report.txt                  # text report
 ```
 
+Final results for each experiment are provided as individual ZIP archives in `experimental_results/`.
+
 ## CLI parameters
 
 ```
---dataset TEXT         dataset name (required)
---system TEXT          system name (required)
---output PATH          output directory (default: results/{dataset}-{system})
---resume               resume from a checkpoint
---debug                enable Debug mode
---max-workers N        number of concurrent threads (default: 10)
---rerank-model MODEL   rerank model name
---rerank-provider PROVIDER  rerank provider
+--dataset TEXT              dataset name (required)
+--system TEXT               system name (required)
+--stages STAGE [STAGE ...]  stages to run (add, search, answer, evaluate)
+--output-dir PATH           output directory (default: results/{dataset}-{system})
+--run-name NAME             run name for distinguishing multiple runs
+--smoke                     enable smoke test mode
+--smoke-messages N          smoke test: number of messages (default: 10)
+--smoke-questions N         smoke test: number of questions (default: 3)
+--from-conv N               starting conversation index (default: 0)
+--to-conv N                 ending conversation index (default: all)
+--debug                     enable debug mode (detailed ingestion logs)
+--enable-tracker            enable resource tracking for the system
+--tracker-interval SECONDS  tracker sampling interval (default: 5.0)
+--serial                    force serial execution
 ```
 
 ## Leader Board
@@ -75,18 +83,18 @@ Accuracy (%) on LifeBench (3380 QA) and LoCoMo. **Micro** is the accuracy over a
 | Memory system | Base model | Micro | Macro | LoCoMo |
 |---|---:|---:|---:|---:|
 | *Gold Evidence* † | DeepSeek-V4-Flash | 97.28 | 95.92 | — |
-| Hindsight | GLM-5.2 | **74.41** | 66.49 | — |
+| Hindsight | GLM-5.2 | **74.47** | **66.68** | — |
 | Hindsight | Qwen-3.8-MAX | 72.31 | 65.36 | — |
-| Hindsight | DeepSeek-V4-Flash | 71.98 | **66.57** | 82.83 |
+| Hindsight | DeepSeek-V4-Flash | 71.98 | 66.57 | 82.83 |
 | EverMemOS | GLM-5.2 | 70.95 | 65.53 | — |
 | EverMemOS | Qwen-3.8-MAX | 69.32 | 64.75 | — |
 | MindMemOS | DeepSeek-V4-Flash | 67.37 | 55.89 | 86.70 |
-| EverMemOS | DeepSeek-V4-Flash | 66.04 | 60.07 | 80.69 |
-| Zep | DeepSeek-V4-Flash | 63.85 | 58.06 | **88.84** |
+| EverMemOS | DeepSeek-V4-Flash | 64.73 | 57.34 | 80.69 |
+| Zep | DeepSeek-V4-Flash | 63.64 | 57.84 | **88.84** |
 | Cognee | DeepSeek-V4-Flash | 63.17 | 54.32 | 81.12 |
 | Mem0 | DeepSeek-V4-Flash | 61.54 | 55.01 | 85.32 |
 | MemOS | DeepSeek-V4-Flash | 61.51 | 52.36 | 79.40 |
-| MemU | DeepSeek-V4-Flash | 52.75 | 42.13 | 80.26 |
+| MemU | DeepSeek-V4-Flash | 56.72 | 44.89 | 80.26 |
 | GraphRAG | DeepSeek-V4-Flash | 30.50 | 23.26 | 82.72 |
 
 **Bold** marks the best result among memory systems in that column (Gold Evidence is not compared). † denotes Gold Evidence (the gold-evidence upper-bound reference).
@@ -118,11 +126,11 @@ The full per-question-type breakdown (Single-hop / Multi-hop / Temporal / Non-de
     </tr>
     <tr>
       <td>Hindsight</td>
-      <td>83.43</td><td>53.98</td><td>44.34</td><td><b>58.75</b></td><td>85.09</td><td><b>67.83</b></td><td>80.66</td><td><b>49.48</b></td><td>75.56</td><td>71.98</td><td><b>66.57</b></td><td>82.83</td>
+      <td>83.43</td><td>53.98</td><td>44.34</td><td><b>58.75</b></td><td>85.09</td><td><b>67.83</b></td><td>80.66</td><td><b>49.48</b></td><td>75.56</td><td>71.98</td><td>66.57</td><td>82.83</td>
     </tr>
     <tr>
       <td>MemU</td>
-      <td>60.34</td><td>23.87</td><td>17.92</td><td>23.19</td><td>47.30</td><td>30.29</td><td>62.26</td><td>23.20</td><td>90.77</td><td>52.75</td><td>42.13</td><td>80.26</td>
+      <td>68.65</td><td>24.50</td><td>18.11</td><td>26.62</td><td>60.41</td><td>30.29</td><td>62.26</td><td>23.71</td><td>89.40</td><td>56.72</td><td>44.89</td><td>80.26</td>
     </tr>
     <tr>
       <td>MemOS</td>
@@ -130,7 +138,7 @@ The full per-question-type breakdown (Single-hop / Multi-hop / Temporal / Non-de
     </tr>
     <tr>
       <td>EverMemOS</td>
-      <td>71.76</td><td>48.55</td><td>38.30</td><td>54.75</td><td>81.23</td><td>59.25</td><td>67.45</td><td>34.02</td><td>85.30</td><td>66.04</td><td>60.07</td><td>80.69</td>
+      <td>72.00</td><td>44.94</td><td>40.94</td><td>45.06</td><td>73.01</td><td>50.40</td><td>73.82</td><td>30.93</td><td>84.96</td><td>64.73</td><td>57.34</td><td>80.69</td>
     </tr>
     <tr>
       <td>MindMemOS</td>
@@ -138,7 +146,7 @@ The full per-question-type breakdown (Single-hop / Multi-hop / Temporal / Non-de
     </tr>
     <tr>
       <td>Zep</td>
-      <td>77.78</td><td>49.46</td><td>46.23</td><td>43.92</td><td>73.78</td><td>53.89</td><td>83.25</td><td>39.69</td><td>54.53</td><td>63.85</td><td>58.06</td><td><b>88.84</b></td>
+      <td>78.46</td><td>49.46</td><td>46.23</td><td>43.92</td><td>73.78</td><td>53.89</td><td>83.73</td><td>39.69</td><td>51.45</td><td>63.64</td><td>57.84</td><td><b>88.84</b></td>
     </tr>
     <tr>
       <td>GraphRAG</td>
@@ -151,7 +159,7 @@ The full per-question-type breakdown (Single-hop / Multi-hop / Temporal / Non-de
     <tr>
       <td rowspan="2">GLM-5.2</td>
       <td>Hindsight</td>
-      <td><b>85.60</b></td><td>53.62</td><td>45.85</td><td>56.65</td><td>83.55</td><td>66.76</td><td>80.90</td><td>40.72</td><td>84.79</td><td><b>74.41</b></td><td>66.49</td><td>—</td>
+      <td><b>85.54</b></td><td>53.89</td><td>46.04</td><td>57.41</td><td>84.06</td><td>66.76</td><td>80.90</td><td>40.72</td><td>84.79</td><td><b>74.47</b></td><td><b>66.68</b></td><td>—</td>
     </tr>
     <tr>
       <td>EverMemOS</td>
