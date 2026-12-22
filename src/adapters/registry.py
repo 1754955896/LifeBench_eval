@@ -10,6 +10,11 @@ from src.adapters.base import BaseAdapter
 _ADAPTER_REGISTRY: Dict[str, Type[BaseAdapter]] = {}
 
 _ADAPTER_MODULES: Dict[str, str] = {
+    "hybrid": "src.adapters.hybrid_adapter",
+    "bm25": "src.adapters.bm25_adapter",
+    "dense": "src.adapters.dense_adapter",
+    "bm25_temporal": "src.adapters.bm25_temporal_adapter",
+    "claude_bash": "src.adapters.claude_bash_adapter",
     "example": "src.adapters.example_adapter",
     "mem0": "src.adapters.mem0_adapter",
     "hindsight": "src.adapters.hindsight_adapter",

@@ -150,6 +150,9 @@ class LLMJudge(BaseEvaluator):
         self.max_retries = int(config.get("max_retries", 3))
         if self.max_retries < 1:
             raise ValueError("evaluation.max_retries must be at least 1")
+        self.concurrency = int(config.get("concurrency", 10))
+        if self.concurrency < 1:
+            raise ValueError("evaluation.concurrency must be at least 1")
         self._session: Optional[aiohttp.ClientSession] = None
 
     async def _get_session(self) -> aiohttp.ClientSession:
@@ -170,7 +173,7 @@ class LLMJudge(BaseEvaluator):
         )
         print(f"{'=' * 60}")
 
-        semaphore = asyncio.Semaphore(10)
+        semaphore = asyncio.Semaphore(self.concurrency)
         pbar = tqdm(total=len(answer_results), desc="Evaluate")
 
         async def eval_one(ar):

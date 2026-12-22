@@ -28,6 +28,7 @@ output/
 results/
 origin/
 .cognee/
+pilot_memory/
 
 
 # Project subdirectories

@@ -21,3 +21,4 @@ evaluation:
     api_key: "${LLM_API_KEY}"
     base_url: "${LLM_BASE_URL:https://openrouter.ai/api/v1}"
   num_runs: 3
+  concurrency: 20

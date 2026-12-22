@@ -1,0 +1,13 @@
+name: hybrid
+adapter: hybrid
+llm:
+  model: "${LLM_MODEL}"
+  api_key: "${LLM_API_KEY}"
+  base_url: "${LLM_BASE_URL:https://openrouter.ai/api/v1}"
+add:
+  num_workers: 1
+search:
+  num_workers: 1
+  top_k: 40
+  depth: 100
+  rrf_k: 60

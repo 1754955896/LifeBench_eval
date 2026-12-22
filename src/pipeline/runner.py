@@ -318,6 +318,8 @@ class Pipeline:
                             async def search_one(qa):
                                 async with search_semaphore:
                                     search_kwargs = self._get_search_kwargs(qa)
+                                    if getattr(self.adapter, "requires_as_of", False):
+                                        search_kwargs["as_of"] = date_str
                                     if self.per_op_tracker:
                                         with self.per_op_tracker.track("search") as ctx:
                                             sr = await self.adapter.search(
@@ -711,7 +713,7 @@ class Pipeline:
     ) -> List[AnswerResult]:
         """Run answer with progress bar and incremental save."""
         pbar = tqdm(total=len(qa_pairs), desc="💬 ANSWER", leave=True)
-        concurrency = 1 if self._serial else 10
+        concurrency = 1 if self._serial else int(self.adapter.config.get("answer", {}).get("num_workers", 10))
         semaphore = asyncio.Semaphore(concurrency)
 
         all_results: List[AnswerResult] = []
@@ -930,12 +932,16 @@ class Pipeline:
         )
 
     def _apply_smoke_test(self, dataset: Dataset, num_messages: int, num_questions: int) -> Dataset:
+        from dataclasses import replace
+
         trimmed_samples = []
         trimmed_qa = []
 
         for sample in dataset.samples:
-            trimmed_samples.append(sample)
-            for qa in sample.qa_pairs[:num_questions] if num_questions > 0 else sample.qa_pairs:
+            # The date-ordered runner consumes sample.qa_pairs, not just dataset.qa_pairs.
+            questions = sample.qa_pairs[:num_questions] if num_questions > 0 else sample.qa_pairs
+            trimmed_samples.append(replace(sample, qa_pairs=questions))
+            for qa in questions:
                 qa.conversation_id = sample.conversation_id
                 trimmed_qa.append(qa)
 
