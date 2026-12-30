@@ -1,0 +1,1221 @@
+{
+  "total_questions": 50,
+  "correct": 46,
+  "accuracy": 0.92,
+  "weighted_score": 0.8640000000000001,
+  "detailed_results": [
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa13",
+      "question": "（提问时间：2025-06-15）嗨，助手，今年3月底我在万绿园放风筝时，遇到一个风筝爱好者，他跟我推荐了一种风筝骨架材料，说是比竹条轻便，我记得他告诉我在哪里能买来着？具体是哪家店？",
+      "golden_answer": "他说可以在网上买，具体店铺叫‘翔龙风筝配件’（淘宝店）。",
+      "generated_answer": "您说的风筝骨架材料是碳纤维杆。根据记录，今年3月29日您在万绿园与陈杰交流时，他推荐的购买渠道是淘宝店“翔龙风筝配件”，约50元/套。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "识别出推荐的骨架材料是碳纤维杆",
+          "hit": true
+        },
+        {
+          "description": "指出推荐人是陈杰",
+          "hit": true
+        },
+        {
+          "description": "说明购买渠道是网上（淘宝）",
+          "hit": true
+        },
+        {
+          "description": "准确给出店铺名称'翔龙风筝配件'",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa14",
+      "question": "（提问时间：2025-06-15）还记得2月6号晚上六点左右，我转账成功后，有没有在家庭群里@娟子说一声？",
+      "golden_answer": "有的，你在家庭群里发了缴费截图并@王丽娟，告知编程班报名已缴费。",
+      "generated_answer": "是的，您在2025年2月6日18:02左右转账成功后，在家庭群里@了娟子（王丽娟），发送了转账截图并留言“@娟子 子轩编程班报名费已交，收到回复”。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "指出转账成功且时间吻合（约2月6日18:00）",
+          "hit": true
+        },
+        {
+          "description": "指出在家庭群中发送了缴费截图",
+          "hit": true
+        },
+        {
+          "description": "指出@了王丽娟（娟子）",
+          "hit": true
+        },
+        {
+          "description": "指出告知了编程班报名已缴费",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa41",
+      "question": "（提问时间：2025-06-15）今年3月份，有个同事急匆匆跟我说他母亲摔伤住院急需用钱，我当时答应晚上回去跟老婆商量。我记不太清他具体要借多少钱了，你能帮我查查吗？",
+      "golden_answer": "一万元",
+      "generated_answer": "1万元（10,000元）",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "正确回答借款金额为一万元",
+          "hit": true
+        },
+        {
+          "description": "识别出借款对象为同事陈建国，且事由为母亲摔伤手术",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa48",
+      "question": "（提问时间：2025-06-15）对了，上次去红城湖商业广场做配电柜年检那次，我记得中间发现了一个挺隐蔽的隐患来着，具体是什么问题？我当时是怎么处理的？",
+      "golden_answer": "发现一个控制回路接线端子松动，我压紧后加装了弹簧垫圈。",
+      "generated_answer": "2025年2月17日在红城湖商业广场进行配电柜年度检修时，发现控制回路接线端子松动，处理方式是压紧接线端子并加装弹簧垫圈。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出隐患是控制回路接线端子松动",
+          "hit": true
+        },
+        {
+          "description": "正确指出处理方式包括压紧端子",
+          "hit": true
+        },
+        {
+          "description": "正确指出处理方式包括加装弹簧垫圈",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa51",
+      "question": "（提问时间：2025-06-15）还记得除夕那天，我爸讲他以前在华侨农场架电线的事，说他们当时有多少个工人一起干的来着？",
+      "golden_answer": "20多个工人",
+      "generated_answer": "20多人",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答中提及了工人的数量信息",
+          "hit": true
+        },
+        {
+          "description": "准确指出工人数量为20多个",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa379",
+      "question": "（提问时间：2025-06-15）截至目前，我在技术学习与专业交流方面做了哪些事情？",
+      "golden_answer": "下载了喜马拉雅APP，开始收听《工业记忆》系列节目。",
+      "generated_answer": "根据记忆，2025年1月至6月15日，你在技术学习与专业交流方面主要做了以下事情：\n\n【2025年1月】\n- 1月1日：研读电工技术论坛“解决伺服电机定位不准”帖子和《电路图识读十法》，并记笔记。\n- 1月4日：提前下载《电工技术》论坛精华帖PDF和《伺服电机定位故障案例》视频，为次日学习做准备。\n- 1月5日：在网易云课堂完成《伺服电机定位故障案例》课程（45分钟，进度100%），做了3页笔记（E001编码器异常、E002过载、E003位置偏差超限等）。\n- 1月9日：完成网易云课堂《电力系统继电保护》进阶课程第5章（1.5小时），整理距离保护、零序电流保护笔记。\n- 1月17日：晚间学习安全生产平台第五章“高压系统接地故障计算”，放慢观看两遍并抄写公式、画简图；在技术论坛回复求助帖、阅读高级技师证书分享。\n- 1月23日：用30分钟番茄钟专注学习《电工高级技师理论教程》。\n- 1月31日：制定高级技师“百日冲刺计划”：前30天刷理论题库，中间40天准备实操论文，最后30天准备答辩；并收到论坛论文答辩经验帖回复。\n\n【2025年2月】\n- 2月2日：学习继电保护，拍摄过电流保护时限配合曲线图，完成15题专题练习，正确率85%。\n- 2月4日：学习《电力系统故障分析》接地短路处理，绘制电流流向图和保护逻辑，计划次日与赵强探讨。\n- 2月5日：利用午餐时间向赵强等工友讲解接地短路判断方法（先测绝缘电阻、比对历史数据、检查受潮痕迹），分享抢修经验。\n- 2月6日：陪同儿子子轩观看Scratch入门课第一集。\n- 2月7日：晚上与子轩一起学编程；记录“变压器保护学习笔记”，结合当天检修情况复习差动保护；看完教材后对考高级技师更有信心。\n- 2月8日：安排学习继电保护实战案例（整理继电保护）。\n- 2月9日：学习高级技师继电保护45分钟，涵盖距离保护阻抗计算、常见接线方式，标注零序补偿问题待请教李师傅。\n- 2月13日：午休和晚间分别记录继电保护三段式电流保护、电机星三角启动PLC控制的复习笔记。\n- 2月14日：在线完成继电保护第二章综合测试，得分86分，截图保存并整理错题，发现距离保护阻抗计算待强化。\n- 2月20日：库房整理后与陈建国、赵强在休息室技术交流，用冼夫人文化节八音队视频比喻故障排查要像八音旋律一样有序，讨论配电柜自动切换失败案例。\n- 2月21日：收到师父李师傅寄来的《电工手册》和考技师笔记，致电感谢并交流关键知识点近20分钟；晚间在书房汇总本周学习笔记，结合师父资料标注疑难知识点。\n- 2月26日：自学PLC自锁电路梯形图，用废旧继电器模块观察触点动作，成功记忆逻辑，并计划用仿真软件验证。\n\n【2025年3月】\n- 3月3日：学习交流电路第二章，因积分符号理解困难、公式推导思路混乱感到挫败，决定找视频讲解。\n- 3月8日：安排学习高级技师理论电路公式，对照笔记推导复杂电路公式、画电路图、做练习题。\n- 3月14日：学习高低压开关柜检修与调试，掌握10kV高压柜断路器额定电流常见为1250A；下午给徒弟示范打磨接点和涂导电膏。\n- 3月15日：自学高级技师理论教材第三章“高低压开关柜检修与调试”，理解电气控制逻辑，并自编两道故障分析题解答。\n\n【2025年4月】\n- 4月16日：参加高级技师辅导班集训（18:30-20:30），课后拍摄变压器并联运行接线图，记录两个关于环流控制的疑问点准备问老师。\n- 4月22日：参加高级技师集训晚课，练习冷缩电缆终端头制作（剥切尺寸精准但虎口磨出水泡）；课后遇雨，与学制冷维修的李哥在门廊避雨交流实操技巧，聊电缆头和压缩机故障。\n- 截至4月25日：在集训中取得显著进步，从记不住参数到能独立分析故障。\n\n【2025年5月】\n- 5月2日：在电工论坛学习老旧线路负荷计算，为次日老旧小区配电线路巡查做准备。\n- 5月12日：在班组会上主动分享碎片时间学习经验，坦诚模拟考只考了58分，获张班长带头鼓掌表扬。\n- 5月22日：听完《电工安全口诀》音频，复习高压作业的停电、验电、挂地线步骤。\n- 5月25日：学习西林电桥反接线公式，已推导通但想加深理解，并希望获得针对高级技师考试的典型错题练习。\n\n【2025年6月】\n- 6月9日：带领学徒赵强研习：对照真空断路器图纸与实物讲解操作机构、灭弧室、二次控制回路，解答赵强关于联锁保护的问题，并准备下午配电房实操（领取铜排和绝缘子）。\n- 6月11日：按计划完成晨跑、工作和夜练，对未来考取高级技师证和自驾游目标更有信心。",
+      "question_types": [
+        "Single_hop",
+        "Pattern_recognition(Non-declarative)",
+        "Knowledge_update"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "提及下载了喜马拉雅APP",
+          "hit": false
+        },
+        {
+          "description": "提及开始收听《工业记忆》系列节目",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa4",
+      "question": "（提问时间：2025-06-15）今年1月，我在招行贵宾室见过理财经理张伟，他当时给我展示的方案里，那款货币基金的年化收益率是多少来着？",
+      "golden_answer": "年化2.5%",
+      "generated_answer": "2.5%",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别产品为T+0货币基金或货币基金，并指出年化收益率为2.5%",
+          "hit": true
+        },
+        {
+          "description": "准确回答年化收益率为2.5%，数值无误",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa8",
+      "question": "（提问时间：2025-06-15）我3月8号下午陪哥们儿张伟去试他结婚穿的西服，是在哪家店来着？我只记得好像在曹庄那边一个写字楼里。",
+      "golden_answer": "The King西服定制店（天津市西青区中北镇万卉路8号新城市中心写字楼B座1层）",
+      "generated_answer": "是“The King西服定制店”，位于天津市西青区中北镇万卉路8号新城市中心写字楼B座1层。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "正确识别事件为陪同张伟试新郎礼服，得出店名The King西服定制店",
+          "hit": true
+        },
+        {
+          "description": "正确提取完整地址：天津市西青区中北镇万卉路8号新城市中心写字楼B座1层",
+          "hit": true
+        },
+        {
+          "description": "正确指出事件发生在2025年3月8日下午",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa16",
+      "question": "（提问时间：2025-06-15）前几个月我陪一个发小去试新郎礼服，在店里等的时候他推荐了一款车让我去试驾，说底盘质感特别好，是哪款车来着？",
+      "golden_answer": "特斯拉Model Y",
+      "generated_answer": "特斯拉Model Y（Model Y）",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答出汽车品牌为特斯拉",
+          "hit": true
+        },
+        {
+          "description": "回答出具体车型为Model Y",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa17",
+      "question": "（提问时间：2025-06-15）我年初去招商银行调整首付资金那次，理财经理建议我换成一种偏保守的流动策略，具体那个策略叫什么名字来着？我记得他还给我看了个PPT。",
+      "golden_answer": "保守流动型策略",
+      "generated_answer": "保守流动型策略（具体操作为赎回20万偏股基金，转入T+0货币基金，年化约2.5%）",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答中准确提及“保守流动型”这个组合",
+          "hit": true
+        },
+        {
+          "description": "回答完整写出“保守流动型策略”",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa19",
+      "question": "（提问时间：2025-06-15）我3月底那次一季度职业发展面谈，高工给我指出的改进方向是什么？我记得他让我学某个仿真软件，还要提升跨团队协作？具体是哪些来着？",
+      "golden_answer": "主管高志远指出需要掌握ANSYS仿真软件，并加强沟通能力。",
+      "generated_answer": "高工（高志远）在2025年3月27日的一季度职业发展面谈中指出的改进方向是：1. 必须掌握ANSYS等仿真软件；2. 加强跨部门沟通能力（即跨团队协作）。后续还建议你每周至少4小时学习ANSYS，并主动承担跨部门协调工作。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出需要掌握ANSYS仿真软件",
+          "hit": true
+        },
+        {
+          "description": "正确指出需要加强沟通能力",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa26",
+      "question": "（提问时间：2025-06-15）对了，三月份我陪发小去试新郎礼服那天，我们在店里坐着等的时候聊了挺多关于职业规划的事。他当时是不是刚跳槽了？都聊了些什么来着？我记得他好像还建议我试驾什么车。",
+      "golden_answer": "张伟详细讲了跳槽到特斯拉后的经历，包括薪资涨了30%、培训体系完善，认为新能源赛道前景很好。他还建议你有空去试驾Model Y感受新平台底盘质感。",
+      "generated_answer": "是的，2025年3月8日那天（在The King西服定制店陪张伟试新郎礼服）他刚跳槽到特斯拉。张伟发短信说“跳槽特斯拉后薪资涨了30%”，并对新能源赛道越来越有信心。你们聊天内容主要围绕他的职业规划：从汽车销售转到特斯拉、公司培训体系完善、新能源行业前景好，你还祝贺并鼓励他抓住机会。他建议你有空去试驾Model Y，感受新平台底盘质感。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出发小张伟跳槽到了特斯拉",
+          "hit": true
+        },
+        {
+          "description": "正确指出薪资涨了30%和培训体系完善",
+          "hit": true
+        },
+        {
+          "description": "正确指出对新能源赛道前景有信心或认为前景好",
+          "hit": true
+        },
+        {
+          "description": "正确指出建议试驾Model Y并感受新平台底盘质感",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa30",
+      "question": "（提问时间：2025-06-15）我记得今年2月16号那个周日下午，大概四点半左右，我和我妈一起去中北镇永旺超市大采购。出发前我用手机备忘录列过一张购物清单，但具体买了啥现在有点模糊了，尤其是我当时特意记的那个沙拉类的东西。你能帮我翻翻那个备忘录吗？",
+      "golden_answer": "根据你在2025年2月16日16:00创建的备忘录“永旺采购清单”，购物清单包括：虾仁、牛排、鸡胸肉、西兰花、混合蔬菜沙拉包、0脂肪沙拉汁。另外有一条17:30的备注提到：妈妈挑了老字号酱油和料酒，准备做健康版红烧肉。",
+      "generated_answer": "你2月16日16:00记录的“永旺采购清单”备忘录内容为：虾仁、牛排、鸡胸肉、西兰花、混合蔬菜沙拉包、0脂肪沙拉汁。其中沙拉类的是“混合蔬菜沙拉包”和“0脂肪沙拉汁”。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.7,
+      "point_hits": [
+        {
+          "description": "正确识别出备忘录创建日期为2025年2月16日，并关联到问题中的时间（2月16日下午）",
+          "hit": true
+        },
+        {
+          "description": "完整列出沙拉类物品：'混合蔬菜沙拉包'和'0脂肪沙拉汁'",
+          "hit": true
+        },
+        {
+          "description": "列出购物清单中的其他主要物品：虾仁、牛排、鸡胸肉、西兰花",
+          "hit": true
+        },
+        {
+          "description": "提及17:30的备注内容：妈妈挑了老字号酱油和料酒，准备做健康版红烧肉",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa32",
+      "question": "（提问时间：2025-06-15）哎，那个连接件项目专项会，会上王经理说的交付日期和成本上限，我只记得是4月份和三百多，具体是几号和多少钱来着？",
+      "golden_answer": "交付节点是4月25日，成本控制上限为单件不超过350元。",
+      "generated_answer": "交付日期是2025年4月25日，单件成本上限是350元。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确回答交付节点为4月25日",
+          "hit": true
+        },
+        {
+          "description": "正确回答成本控制上限为单件不超过350元",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa33",
+      "question": "（提问时间：2025-06-15）对了，那次TL-37传动基座轻量化项目启动会之后，我跟李想在走廊分工完，之后约了什么时候第一次碰头来着？我记不清了，是第二天还是第三天？上午还是下午？",
+      "golden_answer": "第二天上午10点第一次方案对碰。",
+      "generated_answer": "是第二天（2025年3月11日）上午10点，在李想工位碰头，讨论拓扑优化初步思路。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出第一次碰头时间为第二天（2025年3月11日）上午10点",
+          "hit": true
+        },
+        {
+          "description": "指出碰头地点为李想的工位",
+          "hit": true
+        },
+        {
+          "description": "说出碰头内容为初步方案对碰（过拓扑优化初步思路）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa34",
+      "question": "（提问时间：2025-06-15）还记得四月中旬我发小张伟邀请我去试驾他店里的那辆Model 3嘛，我记得试到一半还试了一下它的自动辅助驾驶功能，但具体测试了哪几个项目来着？",
+      "golden_answer": "你测试了自动辅助驾驶的跟车和车道保持功能。",
+      "generated_answer": "你四月中旬（2025年4月12日）在西青大寺特斯拉中心试驾Model 3时，辅助驾驶功能具体测试了跟车和车道保持两个项目。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答正确指出测试了跟车功能",
+          "hit": true
+        },
+        {
+          "description": "回答正确指出测试了车道保持功能",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa40",
+      "question": "（提问时间：2025-06-15）我今年春天报了个木工班，记得上第一节课时老师发了张工具单，上面列了好些东西，我拍照存手机里了。你帮我查查，那张单子上到底写了多少件工具？",
+      "golden_answer": "16件",
+      "generated_answer": "16件",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "识别出证据中的木工工具清单照片，并定位到总数量信息",
+          "hit": true
+        },
+        {
+          "description": "从OCR文本中准确提取出数量为16件",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa46",
+      "question": "（提问时间：2025-06-15）我今年3月4号第一次上私教课那天，王教练除了让我做深蹲和卧推，还练了哪些动作来着？我记得好像还有别的。",
+      "golden_answer": "还练了划船，以及课后在椭圆机上做了30分钟有氧。",
+      "generated_answer": "除了深蹲和卧推，王教练还让你做了划船（划船等力量训练），以及30分钟的椭圆机有氧。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别出划船作为除深蹲和卧推外的力量训练动作",
+          "hit": true
+        },
+        {
+          "description": "正确指出课后在椭圆机上做了30分钟有氧",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa67",
+      "question": "（提问时间：2025-06-15）我记得有次晚上在家整理古币，发现一枚有问题的镍币，当时拍了照片发给了哪个朋友帮忙看？他好像是玩古币的行家。",
+      "golden_answer": "赵建国",
+      "generated_answer": "赵建国",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.6,
+      "point_hits": [
+        {
+          "description": "正确指出朋友是赵建国",
+          "hit": true
+        },
+        {
+          "description": "指出事件发生在晚上（或21:05左右）",
+          "hit": false
+        },
+        {
+          "description": "指出镍币特征（民国二十五年孙像镍币，正面A字横笔缺失）或拍照求助",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa8",
+      "question": "（提问时间：2025-06-15）年初有一次和发小在陆家嘴吃火锅，我记得当时手机收到一条关于火锅优惠的推送，它推荐的是什么锅底来着？",
+      "golden_answer": "鸳鸯锅底",
+      "generated_answer": "应该是牛油红汤锅底（老重庆风味）。你年初（2025年1月11日）和发小张伟约在老重庆洞子火锅吃火锅，结合这家店是重庆老火锅，优惠推送推荐的锅底大概率是招牌牛油红汤锅底。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "从证据中的推送通知提取关键信息：推送来自大众点评，内容为‘马厂老火锅陆家嘴店，鸳鸯锅底人气推荐，您有优惠券待领取’",
+          "hit": false
+        },
+        {
+          "description": "根据推送内容，正确得出推荐的锅底是‘鸳鸯锅底’",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa9",
+      "question": "（提问时间：2025-06-15）年初跟陈浩、刘洋聚餐那次，我们到底喝了多少酒啊？我记得喝了不少但没醉，具体是几瓶啤酒和什么酒来着？",
+      "golden_answer": "近两瓶啤酒和几杯黄酒，脸微红但脑子清醒。",
+      "generated_answer": "年初（2025年1月31日）和陈浩、刘洋聚餐时，你喝了近两瓶雪花啤酒和三小杯绍兴黄酒，当时脸微红但脑子清醒。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出饮用了啤酒和黄酒两种酒类",
+          "hit": true
+        },
+        {
+          "description": "正确说出啤酒数量为近两瓶（约两瓶）",
+          "hit": true
+        },
+        {
+          "description": "正确说出黄酒数量为三小杯（或类似表述）",
+          "hit": true
+        },
+        {
+          "description": "提到饮酒后状态（脸微红但脑子清醒）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa16",
+      "question": "（提问时间：2025-06-15）嗨，我今年3月4号下午从健身房回店里后，在收银台上画了张春季陈列改造手绘效果图，上面标了一个展示区的尺寸，我本来记得是多大来着，但现在想不起来了，你能帮我查查吗？就是那个用假草皮和椅子做的城市轻户外主题区。",
+      "golden_answer": "城市轻户外主题区的尺寸是2米×3米。",
+      "generated_answer": "正门展示区（城市轻户外主题区）的尺寸标注为2m×3m。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "理解问题所指的展示区是城市轻户外主题区，并定位到相关证据（照片OCR中的尺寸信息）。",
+          "hit": true
+        },
+        {
+          "description": "从证据中准确提取尺寸数值为2m×3m。",
+          "hit": true
+        },
+        {
+          "description": "答案与证据一致，输出格式正确。",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa25",
+      "question": "（提问时间：2025-06-15）之前和发小吃午饭聊店铺转型那次，他除了建议我改成买手店，还推荐我增加点什么餐饮服务来着？",
+      "golden_answer": "精品咖啡",
+      "generated_answer": "张伟（发小）在2025年4月9日午餐时建议你改成买手制品牌集合店，同时推荐增加“精品咖啡”作为餐饮服务。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "能识别出讨论对象是张伟（发小），并对应到证据中与张伟的午餐讨论",
+          "hit": true
+        },
+        {
+          "description": "能准确回忆起推荐的餐饮服务是精品咖啡，与证据中'买手制品牌集合店 + 精品咖啡'一致",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa26",
+      "question": "（提问时间：2025-06-15）哎，今年清明节去界龙古园扫墓那次，我记得我特意带了块湿布和一把旧牙刷，到底是做什么用的来着？后来好像还用红漆描了什么东西？",
+      "golden_answer": "那天你先是用了那块湿布和旧牙刷，仔细地把墓碑上的灰尘和苔藓擦拭干净，然后拿出红漆把已经褪色的碑文重新描了一遍。",
+      "generated_answer": "湿布和旧牙刷是用来仔细擦拭墓碑上的灰尘与苔藓的；之后你用红漆重新描摹了褪色的碑文。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "指出湿布和旧牙刷用于擦拭墓碑上的灰尘与苔藓",
+          "hit": true
+        },
+        {
+          "description": "指出红漆用于描摹褪色的碑文",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa40",
+      "question": "（提问时间：2025-06-15）今年3月底那个周末，在家吃晚饭时闹别扭，我到底说了啥让气氛那么僵？我就记得我语气很冲，但具体内容记不清了。",
+      "golden_answer": "你说的是‘我的事不用您操心’。",
+      "generated_answer": "你当时说的是：“我的事不用您操心。”",
+      "question_types": [
+        "Single_hop",
+        "Hidden_info"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "准确说出原话：'我的事不用您操心'",
+          "hit": true
+        },
+        {
+          "description": "识别出这句话是在吃晚饭时对妈妈回应念叨和催婚而说的",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa45",
+      "question": "（提问时间：2025-06-15）有一天下午，店里来了个常来的女顾客，她看到新到的防晒服给我提了个创意，我当时觉得挺不错，后来是不是记在备忘录里了？那个创意具体是说做什么来着？",
+      "golden_answer": "建议做一期“早春户外防晒”的穿搭短视频。",
+      "generated_answer": "是的，记在备忘录里了。2025年3月26日下午，熟客钱多多到店看到新挂的防晒服后，建议你做一期“早春户外防晒”穿搭短视频。你当时觉得点子不错，记录在当天的笔记里，考虑后续拍摄。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "指出女顾客为熟客钱多多",
+          "hit": true
+        },
+        {
+          "description": "指出创意内容是‘早春户外防晒’穿搭短视频",
+          "hit": true
+        },
+        {
+          "description": "指出该创意被记录在备忘录（笔记）中",
+          "hit": true
+        },
+        {
+          "description": "指出当时认为点子不错，后续考虑拍摄",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa47",
+      "question": "（提问时间：2025-06-15）我之前和球友韩东闹了点不愉快，后来约在台球俱乐部见面和好。我特意带了点东西过去，他看到包装袋就明白我示好的意思了。我那天带的是什么来着？",
+      "golden_answer": "自己烘的哥伦比亚咖啡豆",
+      "generated_answer": "哥伦比亚咖啡豆（带去现场手冲的哥伦比亚咖啡）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.6,
+      "point_hits": [
+        {
+          "description": "回答出咖啡豆这一核心物品，得3分",
+          "hit": true
+        },
+        {
+          "description": "回答出产地为哥伦比亚，得3分",
+          "hit": true
+        },
+        {
+          "description": "回答出是自己烘焙的，得4分",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa48",
+      "question": "（提问时间：2025-06-15）嘿，今年三月份我跟宋佳他们去滨江夜滑那次，后来我们是不是拉了个群？群名我记不太清了，好像有个‘轮滑’啥的，你帮我看看叫啥来着？",
+      "golden_answer": "沪上轮滑旅行小分队",
+      "generated_answer": "你们拉的那个群叫“沪上轮滑旅行小分队”。根据记忆，2025年3月21日你和宋佳、阿杰、小鹿等8人夜滑滨江后，创建了“沪上轮滑旅行小分队”微信群，当时还在群里讨论五一去安吉峡谷漂流还是千岛湖环湖。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别出群名为'沪上轮滑旅行小分队'",
+          "hit": true
+        },
+        {
+          "description": "理解该群是三月份夜滑后建立的，与证据中3月21日匹配",
+          "hit": true
+        },
+        {
+          "description": "理解群名中包含'轮滑'，与问题描述一致",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa52",
+      "question": "（提问时间：2025-06-15）今年春天和朋友去世纪汇那个攀岩馆，我挑战了一条什么难度的线路？当时朋友在旁边帮我记录来着，记得挺刺激的。",
+      "golden_answer": "V2（或V2线路）",
+      "generated_answer": "V2线路",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.5,
+      "point_hits": [
+        {
+          "description": "识别出攀岩馆为世纪汇的岩点攀岩馆",
+          "hit": false
+        },
+        {
+          "description": "识别出挑战的线路难度为V2",
+          "hit": true
+        },
+        {
+          "description": "识别出朋友（赵敏）帮忙记录/录像",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa58",
+      "question": "（提问时间：2025-06-15）1月23号下午在正大广场检查完照明和挂烫机之后，我给物业经理发了个消息说一切正常，那人叫什么来着？",
+      "golden_answer": "郑凯",
+      "generated_answer": "郑凯",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "识别出短信中提到的'凯哥'即指郑凯",
+          "hit": true
+        },
+        {
+          "description": "准确回答出物业经理姓名为郑凯",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa61",
+      "question": "（提问时间：2025-06-15）我记得年初跟深圳一个游戏公司的朋友聊IP联名的事情，他当时说那个授权金大概什么价位来着？我完全记不清了，好像是几万块钱吧？",
+      "golden_answer": "授权金门槛是3-8万元。",
+      "generated_answer": "你朋友刘洋（深圳游戏公司）当时说的是授权金门槛3-8万元；另外你在3月1日的笔记中记的是5-10万元，但备注了“记忆可能有误”。之前1月31日同学聊的国风IP授权费是1-5万起，这可能不是同一个来源。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "答案明确指出授权金数额为3-8万元的范围",
+          "hit": true
+        },
+        {
+          "description": "答案正确使用'授权金门槛'表述，与证据中的术语一致",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa317",
+      "question": "（提问时间：2025-06-15）2025年5月7日母亲节促销方案中，赠品定制香薰蜡烛的规格和香味是什么？",
+      "golden_answer": "无法回答",
+      "generated_answer": "记忆中未查到定制香薰蜡烛的具体规格和香味；仅记载2025-05-07母亲节促销方案为“全场满500减50，赠送定制香薰蜡烛”，未写明规格（如尺寸/容量）与香型。",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "确认证据中未提及任何关于赠品定制香薰蜡烛的规格和香味的信息",
+          "hit": true
+        },
+        {
+          "description": "基于缺乏信息，得出无法回答的结论",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa326",
+      "question": "（提问时间：2025-06-15）2025年1月11日晚与发小张伟吃火锅时，张伟提到他妻子新入职的公司名称是什么？",
+      "golden_answer": "无法回答",
+      "generated_answer": "未提及",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确判断无法从给定信息中回答该问题",
+          "hit": true
+        },
+        {
+          "description": "没有编造或猜测公司名称",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa3",
+      "question": "（提问时间：2025-06-15）今年2月28日上午我向李老师请教SPSS做Cox回归的时候，他推荐了一本统计学的教材，是哪本来着？",
+      "golden_answer": "李老师推荐的是《医学统计学（第4版）》，人民卫生出版社出版。",
+      "generated_answer": "李老师推荐的是《医学统计学（第4版）》，人民卫生出版社。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确回答教材名称为《医学统计学（第4版）》",
+          "hit": true
+        },
+        {
+          "description": "正确回答出版社为人民卫生出版社",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa9",
+      "question": "（提问时间：2025-06-15）嘿，我记得搬家退租那天，宋阿姨来的时候好像给我带了什么热乎的吃的东西，是用什么装的来着？我记不清了，你能帮我查查那天的情况吗？",
+      "golden_answer": "宋阿姨带的是胡辣汤，用碗装的。",
+      "generated_answer": "宋阿姨那天（2025-03-12傍晚）是用碗装的胡辣汤，就是“一碗胡辣汤”，在退租协商结束后塞给你带走的。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "指出宋阿姨带的是胡辣汤",
+          "hit": true
+        },
+        {
+          "description": "指出是用碗装的",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa17",
+      "question": "（提问时间：2025-06-15）4月份那次读书会，我分享了一个临终患者的故事，当时觉得特别有感触。后来我好像跟你聊过怎么把这种陪伴的感悟用到工作中，你还记得你给我的建议吗？",
+      "golden_answer": "你建议我尝试‘四步沟通法’：先倾听患者对病情的理解，然后表达我的观察，再询问他们的未了心愿，最后共同制定行动计划。还提到《最好的告别》中‘从治疗转向关怀’的视角值得结合临床实践。",
+      "generated_answer": "你是指在4月13日读书会结束后我们的那次对话吧。当时我给你的建议是：可以尝试“四步沟通法”——先倾听患者对病情的理解，然后表达你的观察，再询问他们的未了心愿，最后共同制定行动计划。同时，结合《最好的告别》中“从治疗转向关怀”的视角，在临床实践中更注重陪伴和开放沟通，帮助患者和家人减少遗憾。",
+      "question_types": [
+        "Knowledge_update",
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确提及‘四步沟通法’并给出其步骤：先倾听患者对病情的理解，然后表达观察，再询问未了心愿，最后共同制定行动计划。",
+          "hit": true
+        },
+        {
+          "description": "正确提及《最好的告别》中‘从治疗转向关怀’的视角，并与临床实践结合。",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa22",
+      "question": "（提问时间：2025-06-15）上个月我参加了个科室病例讨论，我上去分享了病例，结束后主任觉得不错，让我整理成文章发出去。他说了推荐写哪种类型的文章来着？我现在想整理但忘了具体建议。",
+      "golden_answer": "个案报道",
+      "generated_answer": "主任建议你整理成个案报道，并争取年内投稿。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.7,
+      "point_hits": [
+        {
+          "description": "回答明确指出主任建议的文章类型为'个案报道'",
+          "hit": true
+        },
+        {
+          "description": "回答能正确关联病例内容（如脑梗死后遗症合并抑郁）与文章类型",
+          "hit": false
+        },
+        {
+          "description": "回答体现对主任建议背景的准确回忆（如病例讨论后主任的推荐）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa24",
+      "question": "（提问时间：2025-06-15）今年年初我爸在洛阳住院那次，医生交代的后续护理安排我记得挺多，后来我整理发到家庭群了，现在想不起来具体几点吃药、几点做康复了，你能帮我从聊天记录里找找吗？",
+      "golden_answer": "根据当时发送到家庭群的短信记录：阿司匹林每天早8点，氯吡格雷每天晚6点；言语治疗每天上午10点；肢体被动训练每天下午3点；一周后（1月28日下午2点）去神经内科复查。",
+      "generated_answer": "2025-01-21发到家庭群的消息里写的是：阿司匹林每天早8点，氯吡格雷每天晚6点；言语治疗每天上午10点；肢体被动训练每天下午3点；1月28日下午2点神经内科复查。另外，同日的康复笔记还记录了：被动关节活动度训练每日上下午各15分钟，坐位平衡训练每日2次每次10分钟。还有一条1月22日的笔记提到“用药时间早8点/晚8点”，与家庭群版本略有差异，建议以家庭群发送的版本为主要参考。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出阿司匹林每天早8点服用",
+          "hit": true
+        },
+        {
+          "description": "正确指出氯吡格雷每天晚6点服用",
+          "hit": true
+        },
+        {
+          "description": "正确指出言语治疗每天上午10点",
+          "hit": true
+        },
+        {
+          "description": "正确指出肢体被动训练每天下午3点",
+          "hit": true
+        },
+        {
+          "description": "正确指出一周后（1月28日下午2点）去神经内科复查",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa34",
+      "question": "（提问时间：2025-06-15）嘿，助手，我情人节那天收到我爸医保报销款，在家庭群发了通知，我哥当时回了句什么来着？能帮我查一下吗？",
+      "golden_answer": "效率",
+      "generated_answer": "未找到你哥哥于晓峰在情人节当天对医保报销通知的具体回复。现有记忆只显示当天你和母亲、父亲的交流：母亲说‘心里松了一大截’，父亲说‘有钱了……不发愁’；你哥哥当时的回复没有记录。另外，报销到账金额存在两个版本：7800元和8078元。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.2,
+      "point_hits": [
+        {
+          "description": "正确识别事件发生时间为情人节（2025-02-14）并关联到爸爸医保报销到账事件",
+          "hit": true
+        },
+        {
+          "description": "正确回答哥哥在家庭群回复的内容为“效率”",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa36",
+      "question": "（提问时间：2025-06-15）我之前在今年2月份跟理财顾问视频聊过投资方案，他当时建议我怎么调整定投来着？我记不清是调高还是调低了，还有没有其他建议？",
+      "golden_answer": "建议将每月定投从2000元提升至2500元，并新增一只偏债型基金。",
+      "generated_answer": "根据记忆，2025年2月20日您与招商银行理财顾问王明远视频沟通时，他建议将基金月定投从每月2000元调高至2500元，并新增偏债型基金；2月21日短信确认自下月扣款日起执行。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确回答调整方向为调高，并指明具体金额提升至2500元",
+          "hit": true
+        },
+        {
+          "description": "正确回答新增了一只偏债型基金",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa44",
+      "question": "（提问时间：2025-06-15）今年4月2日中午我帮爸妈弄医保电子凭证，我爸那边后来怎么样了？他不太会用手机，最后成功了吗？",
+      "golden_answer": "成功了。您父亲于当天中午12:32发来短信，确认他已按您的指导在医保平台上完成了亲情账户授权，成功绑定到了您的名下。",
+      "generated_answer": "成功了。4月2日中午你帮父母激活医保电子凭证后，当天12:32你收到父亲发来的短信，说他已经按你的说明在医保平台上完成了亲情账户授权，并绑定到你名下，还向你道谢。虽然他不太会用手机，但最终在你的指导下顺利完成了。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别出父亲发来确认成功的短信（短信内容显示已完成亲情账户授权并绑定），并得出成功的结论",
+          "hit": true
+        },
+        {
+          "description": "准确指出父亲成功的时间和具体操作（于12:32发短信确认按指导在医保平台完成亲情账户授权）",
+          "hit": true
+        },
+        {
+          "description": "正确回答父亲最终成功绑定的事实（成功）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa57",
+      "question": "（提问时间：2025-06-15）我几个月前调整过一次投资方案，好像跟理财顾问聊了之后改了定投？我记不清具体加了什么东西了，就是新增了啥来着？",
+      "golden_answer": "新增了一只偏债型基金",
+      "generated_answer": "您新增了偏债型基金（2025年2月20日与理财顾问王明远沟通后，定投从每月2000元提升至2500元时新增）；另外，2025年3月10日又新增了股票型基金（定投从2000元提高至3000元）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出新增的是一只基金（例如回答“基金”或类似表述）",
+          "hit": true
+        },
+        {
+          "description": "明确指出新增的基金类型为偏债型（例如“偏债型基金”或类似表述）",
+          "hit": true
+        },
+        {
+          "description": "回答与理财顾问沟通中提到的调整一致（例如提及调整定投方案或与理财顾问沟通）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa285",
+      "question": "（提问时间：2025-06-15）2025年4月11日晚餐后与父亲散步时，父亲提到的那位身体不适的老朋友的姓名是什么？",
+      "golden_answer": "无法回答",
+      "generated_answer": "无法确定（所给记忆中未提及父亲提到的那位身体不适的老朋友的姓名）",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别无法根据已有证据回答问题，并给出'无法回答'的结论",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa4",
+      "question": "（提问时间：2025-06-15）哎，帮我查一下，我年初做的一月份财务复盘，当时我算了半天，最后结余是多少钱来着？还有我大姐给了我多少资助？",
+      "golden_answer": "一月份结余约1093元；大姐赠款500元。",
+      "generated_answer": "1月财务复盘结余约1093元；大姐给了500元资助。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确回答一月份结余金额为约1093元",
+          "hit": true
+        },
+        {
+          "description": "正确回答大姐赠款金额为500元",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa15",
+      "question": "（提问时间：2025-06-15）我爸过生日那天，我给他测完血压后，是不是从你这问过一些关于他饮食上要注意什么的事情？当时你具体是怎么建议的来着？",
+      "golden_answer": "当时建议：135/85属于正常高值血压，暂时不用就医但需监测。饮食上要低盐（每日<5克）、多吃蔬菜水果、肉选鱼禽、避免腌制食品。可以用木糖醇代替白糖做菜，水果推荐香蕉、苹果、猕猴桃等，避免高糖水果。",
+      "generated_answer": "是的。2025年3月22日（您父亲生日）当天，您给他测完饭后血压为135/85，属于正常高值（临界高血压）。当时我建议：每日盐摄入量控制在5克以下，每周至少进行150分钟运动，并每半年检查一次血脂和心电图，同时需密切监测血压。",
+      "question_types": [
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.7,
+      "point_hits": [
+        {
+          "description": "正确判断血压135/85为正常高值（临界高血压）",
+          "hit": true
+        },
+        {
+          "description": "指出暂时不需要立即就医但需监测",
+          "hit": true
+        },
+        {
+          "description": "正确给出低盐饮食建议：每日食盐<5克，避免腌制食品",
+          "hit": true
+        },
+        {
+          "description": "正确给出具体食物建议：肉类优选鱼禽，可用木糖醇代替白糖",
+          "hit": false
+        },
+        {
+          "description": "正确给出水果推荐：推荐香蕉、苹果、猕猴桃等高钾低钠水果，避免高糖水果",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa35",
+      "question": "（提问时间：2025-06-15）大年初五那天，我从我妈家回来学支付宝绑卡，当时从钱包里翻出来的那张卡，我平时是买啥用的来着？",
+      "golden_answer": "买菜用的银行卡",
+      "generated_answer": "那张卡是您平时买菜用的银行卡。",
+      "question_types": [
+        "Single_hop",
+        "Pattern_recognition(Non-declarative)"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出该卡是买菜用的银行卡",
+          "hit": true
+        },
+        {
+          "description": "正确关联到支付宝绑卡场景（大年初五学绑卡）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa41",
+      "question": "（提问时间：2025-06-15）秀兰，3月底那天我们去社区小花园散步，我记得那天刚下过雨，空气特别清新，路边花坛里有一片特别鲜艳的花，颜色很扎眼，是什么花来着？我记得当时还用手机拍了照，你帮我查查？",
+      "golden_answer": "是月季，当时还拍了一张照片呢。",
+      "generated_answer": "查了记录，3月底没有找到完全对应的“社区小花园散步拍照”记录。最接近的是3月20日早上8点您与王桂兰约在老地方散步，但当时记忆中没有提到花坛的花。之后4月25日您拍了自家庭院里盛开的太阳花并分享到家庭群，凤仙花也开了；另外6月5日您还让我辨认过一株花，当时判断是波斯菊或百日草。所以您说的“颜色很扎眼的花”更有可能是太阳花（或凤仙花），也可能是指波斯菊/百日草；从日期看，很可能是4月25日那次的太阳花。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别花为月季",
+          "hit": false
+        },
+        {
+          "description": "提及有拍照记录",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa49",
+      "question": "（提问时间：2025-06-15）之前我在社区市集卖酱菜那次，我记得我发小特意换班过来帮我，一上午结束我总共赚了多少毛收入来着？",
+      "golden_answer": "260元",
+      "generated_answer": "260元",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "正确关联问题中的‘我’指马秀兰，并引用到社区市集事件（证据中的‘社区手工市集’）",
+          "hit": false
+        },
+        {
+          "description": "准确回答毛收入为260元",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa53",
+      "question": "（提问时间：2025-06-15）四月初，大概是4月1号早上9点半左右，我接了个退货电话后给发小打了个电话诉苦。后来她给我发了条短信，短信里具体怎么说的？",
+      "golden_answer": "她发短信说：“我说你就是太粗心了，别上火，下次注意啊。安心吧！”",
+      "generated_answer": "你发小刘春梅给你发的短信内容是：“我说你就是太粗心了，别上火，下次注意啊。安心吧！”",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "短信内容包含'你就是太粗心了'",
+          "hit": true
+        },
+        {
+          "description": "短信内容包含'别上火'",
+          "hit": true
+        },
+        {
+          "description": "短信内容包含'下次注意啊'",
+          "hit": true
+        },
+        {
+          "description": "短信内容包含'安心吧'",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa64",
+      "question": "（提问时间：2025-06-15）今年春天有天晚上，我跟孩子他爸因为教育储蓄的事吵得很厉害，他说想先停一停。具体他是嫌什么开销太大来着？是车贷还是别的？",
+      "golden_answer": "他当时提到车贷和油费压力大，所以想暂停孩子的教育储蓄。",
+      "generated_answer": "是车贷和油费（他嫌车贷和油费开销大，家里经济压力大，所以想先停掉教育储蓄）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出嫌车贷开销大",
+          "hit": true
+        },
+        {
+          "description": "明确指出嫌油费开销大",
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "question_type_stats": {
+    "Single_hop": {
+      "name": "Single_hop",
+      "count": 47,
+      "correct": 43,
+      "accuracy": 0.9148936170212766,
+      "weighted_score": 0.8553191489361702
+    },
+    "Pattern_recognition(Non-declarative)": {
+      "name": "Pattern_recognition(Non-declarative)",
+      "count": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "weighted_score": 0.5
+    },
+    "Knowledge_update": {
+      "name": "Knowledge_update",
+      "count": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "weighted_score": 0.5666666666666667
+    },
+    "Hidden_info": {
+      "name": "Hidden_info",
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "weighted_score": 0.8
+    },
+    "Unanswerable": {
+      "name": "Unanswerable",
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "weighted_score": 1.0
+    }
+  }
+}

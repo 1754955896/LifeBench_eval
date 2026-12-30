@@ -1,0 +1,252 @@
+[
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa13",
+    "conversation_id": "陆明强",
+    "latency_seconds": 110.342
+  },
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa14",
+    "conversation_id": "陆明强",
+    "latency_seconds": 147.875
+  },
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa41",
+    "conversation_id": "陆明强",
+    "latency_seconds": 143.675
+  },
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa48",
+    "conversation_id": "陆明强",
+    "latency_seconds": 180.489
+  },
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa51",
+    "conversation_id": "陆明强",
+    "latency_seconds": 163.467
+  },
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa379",
+    "conversation_id": "陆明强",
+    "latency_seconds": 139.476
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa4",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 151.798
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa8",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 161.341
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa16",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 162.11
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa17",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 129.865
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa19",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 122.008
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa26",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 146.414
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa30",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 143.854
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa32",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 178.51
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa33",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 126.585
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa34",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 193.879
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa40",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 138.809
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa46",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 146.019
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa67",
+    "conversation_id": "叶明轩",
+    "latency_seconds": 173.75
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa8",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 127.605
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa9",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 166.321
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa16",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 148.868
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa25",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 175.992
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa26",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 148.278
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa40",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 158.901
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa45",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 166.652
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa47",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 148.911
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa48",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 149.809
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa52",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 161.424
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa58",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 149.879
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa61",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 164.292
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa317",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 149.391
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa326",
+    "conversation_id": "雷明轩",
+    "latency_seconds": 141.763
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa3",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 165.578
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa9",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 148.445
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa17",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 181.555
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa22",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 147.822
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa24",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 160.735
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa34",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 119.436
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa36",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 157.371
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa44",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 149.576
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa57",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 139.828
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa285",
+    "conversation_id": "于晓雯",
+    "latency_seconds": 181.58
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa4",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 153.296
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa15",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 159.639
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa35",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 176.805
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa41",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 256.572
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa49",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 162.779
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa53",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 152.971
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa64",
+    "conversation_id": "马秀兰",
+    "latency_seconds": 156.595
+  }
+]

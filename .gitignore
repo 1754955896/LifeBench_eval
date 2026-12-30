@@ -29,6 +29,7 @@ results/
 origin/
 .cognee/
 pilot_memory/
+lifebench_analysis/
 
 
 # Project subdirectories
@@ -60,7 +61,12 @@ docs/
 systems/*/.env
 systems/*/*.log
 systems/*/api*.log
-experimental_results/*/
+
+# Experimental results: keep summaries and small raw folders, upload large folders as zip
+experimental_results/01_lifebench/lifebench-*/
+experimental_results/02_models/backbone/lifebench-*/
+experimental_results/02_models/scale/lifebench-*/
+experimental_results/07_evidence_loss/
 
 # Optional / one-off analysis scripts
 src/utils/narrative_answerability_baseline.py

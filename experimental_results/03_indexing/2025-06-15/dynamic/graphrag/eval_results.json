@@ -1,0 +1,1221 @@
+{
+  "total_questions": 50,
+  "correct": 18,
+  "accuracy": 0.36,
+  "weighted_score": 0.256,
+  "detailed_results": [
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa13",
+      "question": "（提问时间：2025-06-15）嗨，助手，今年3月底我在万绿园放风筝时，遇到一个风筝爱好者，他跟我推荐了一种风筝骨架材料，说是比竹条轻便，我记得他告诉我在哪里能买来着？具体是哪家店？",
+      "golden_answer": "他说可以在网上买，具体店铺叫‘翔龙风筝配件’（淘宝店）。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 无法确认3月底在万绿园遇到的风筝爱好者是谁，也无法确认推荐的材料和购买地点。\n- Memory 2: 提到陆明强、阿杰、陈杰、涵涵等人物，以及风筝竹条断裂、热胶棒修复、计划2025年1月19日去万绿园放风筝等事件。\n- Memory 3: 明确说明所有数据中均未提及3月底对话内容、轻便材料推荐或购买地点。\n- Memory 4: 提到一个地址（半山花园2栋203室）是拍摄竹条断裂照片的地点，不是商店；五金店只涉及热胶棒，与骨架材料无关。\n- Memory 5: 结论是无法回答，建议回忆更多特征或通过微信群询问。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均围绕“海口风筝爱好者”相关人物（陆明强、阿杰等），但问题中提到的“3月底在万绿园遇到的风筝爱好者”在记忆1中明确表示无法确认身份。记忆2-4中的人物和事件与问题中的具体对话无直接关联。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 记忆1和记忆3都明确表示：没有关于推荐材料（比竹条轻便的骨架材料）和购买店家的记录。\n- 记忆4中的地址是私人住宅（拍摄地点），不是商店；五金店只卖热胶棒，不是骨架材料。\n- 没有任何记忆提到碳纤维、玻璃纤维或其他轻便材料的购买地点。\n\n## Step 4: SELECT THE BEST ANSWER\n\n没有找到任何具体店名或材料名称。最相关的信息是“无法确认”。\n\n## Step 5: TEMPORAL GROUNDING\n\n问题提及“今年3月底”，结合提问时间2025-06-15，应为2025年3月底。所有记忆中的事件发生在2022-2024年或计划在2025年1月，但均未覆盖2025年3月底的对话。\n\n## Step 6: INCLUSION CHECK\n\n没有遗漏任何相关细节。所有记忆均指向“无记录”。\n\n## Step 7: COMMIT AND ANSWER\n\n根据现有记忆，没有任何关于那位风筝爱好者推荐的材料或购买店家的信息。\n\nANSWER: 根据现有数据，无法确定具体是哪家店。所有记录中均未提及3月底在万绿园遇到的风筝爱好者所推荐的轻便骨架材料及其购买地点。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "识别出推荐的骨架材料是碳纤维杆",
+          "hit": false
+        },
+        {
+          "description": "指出推荐人是陈杰",
+          "hit": false
+        },
+        {
+          "description": "说明购买渠道是网上（淘宝）",
+          "hit": false
+        },
+        {
+          "description": "准确给出店铺名称'翔龙风筝配件'",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa14",
+      "question": "（提问时间：2025-06-15）还记得2月6号晚上六点左右，我转账成功后，有没有在家庭群里@娟子说一声？",
+      "golden_answer": "有的，你在家庭群里发了缴费截图并@王丽娟，告知编程班报名已缴费。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 明确说明“无法确认陆明强在2025年2月6日晚上六点左右转账后，是否在家庭群里@娟子说了一声”，且所有数据记录中均未包含2025年2月6日这一时间点的任何活动、通讯或财务信息。\n- Memory 2-4: 数据时间范围限制在2025年1月1日至1月24日之间，完全没有涉及2025年2月6日或前后日期的任何记录。\n- Memory 5-6: 确认娟子（王丽娟）是陆明强的妻子。\n- Memory 7-9: 财务活动记录仅包含2025年1月24日的年终奖和购物，无其他转账记录。\n- Memory 10-11: 结论再次强调数据时间范围截止于2025年1月24日，无法回答该问题。\n\n## Step 2: ENTITY VERIFICATION\n\n- 陆明强：正确，问题中的“我”即陆明强。\n- 娟子：正确，是陆明强的妻子王丽娟。\n- 家庭群：数据中未提及具体家庭群名称，但存在家庭群互动记录（如元旦聚餐等），但无2月6日相关记录。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n所有相关记忆一致表明：数据时间范围仅覆盖2025年1月1日至1月24日，没有任何2025年2月6日的信息，包括转账、家庭群消息或@娟子的行为。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的答案是：数据中没有任何关于2025年2月6日转账或家庭群通知的记录。\n\n## Step 5: TEMPORAL GROUNDING\n\n问题提及的事件发生在2025年2月6日，而所有数据截止于2025年1月24日，因此无法提供该日期的信息。\n\n## Step 6: INCLUSION CHECK\n\n没有遗漏任何相关记忆。所有记忆均指向同一结论：无相关记录。\n\n## Step 7: COMMIT AND ANSWER\n\n根据现有数据，无法确认2025年2月6日晚上六点左右转账后是否在家庭群里@娟子说了一声，因为所有数据记录的时间范围均截止于2025年1月24日，未包含该日期的任何信息。\n\nANSWER: 根据现有数据，无法确认2025年2月6日晚上六点左右转账后是否在家庭群里@娟子说了一声，因为所有数据记录的时间范围均截止于2025年1月24日，未包含该日期的任何信息。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "指出转账成功且时间吻合（约2月6日18:00）",
+          "hit": false
+        },
+        {
+          "description": "指出在家庭群中发送了缴费截图",
+          "hit": false
+        },
+        {
+          "description": "指出@了王丽娟（娟子）",
+          "hit": false
+        },
+        {
+          "description": "指出告知了编程班报名已缴费",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa41",
+      "question": "（提问时间：2025-06-15）今年3月份，有个同事急匆匆跟我说他母亲摔伤住院急需用钱，我当时答应晚上回去跟老婆商量。我记不太清他具体要借多少钱了，你能帮我查查吗？",
+      "golden_answer": "一万元",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 未找到关于同事在2025年3月因母亲摔伤住院借款的记录。\n- Memory 2: 数据时间范围主要在2025年1月，未覆盖2025年3月；仅有一条同事推荐护腰带的信息。\n- Memory 3: 提到陆明强的母亲（陈秀英）擅长做海南鸡饭，无摔伤或住院迹象；财务记录（年终奖、购物卡）发生在1月，与借款无关。\n- Memory 4: 无法确认借款事件，建议直接与同事沟通。\n\n## Step 2: ENTITY VERIFICATION\n\n- 相关记忆均未提及“同事母亲摔伤住院借款”这一具体事件。唯一提到的同事母亲是陆明强的母亲陈秀英，但无摔伤或住院信息。\n- 无其他同事或母亲信息与问题匹配。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 所有记忆均未包含2025年3月同事因母亲摔伤借款的任何记录。\n- 唯一相关的同事信息（陆明强）及其母亲信息（陈秀英）均与借款事件无关。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 无具体细节可提取。最相关的信息是“未找到任何记录”。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 记忆时间范围在2025年1月，未覆盖2025年3月，因此无法提供该时间点的信息。\n\n## Step 6: INCLUSION CHECK\n\n- 无任何可包含的借款金额或同事姓名信息。\n\n## Step 7: COMMIT AND ANSWER\n\n根据所有检索到的记忆，没有任何信息支持2025年3月有同事因母亲摔伤住院向您借款。因此无法提供借款金额。\n\nANSWER: 未找到相关记录，无法提供借款金额。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确回答借款金额为一万元",
+          "hit": false
+        },
+        {
+          "description": "识别出借款对象为同事陈建国，且事由为母亲摔伤手术",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa48",
+      "question": "（提问时间：2025-06-15）对了，上次去红城湖商业广场做配电柜年检那次，我记得中间发现了一个挺隐蔽的隐患来着，具体是什么问题？我当时是怎么处理的？",
+      "golden_answer": "发现一个控制回路接线端子松动，我压紧后加装了弹簧垫圈。",
+      "generated_answer": "根据您提供的记忆，没有任何一条提到“红城湖商业广场”或相关配电柜年检的具体隐患和处理方式。所有记忆涉及的地点（时代广场、江南商业大厦、南洋国际小区）均与红城湖商业广场无关。\n\n因此，无法从现有记忆中提取关于该次年检的隐患内容及处理方法。\n\nANSWER: 现有记忆中未包含红城湖商业广场配电柜年检的相关信息。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确指出隐患是控制回路接线端子松动",
+          "hit": false
+        },
+        {
+          "description": "正确指出处理方式包括压紧端子",
+          "hit": false
+        },
+        {
+          "description": "正确指出处理方式包括加装弹簧垫圈",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa51",
+      "question": "（提问时间：2025-06-15）还记得除夕那天，我爸讲他以前在华侨农场架电线的事，说他们当时有多少个工人一起干的来着？",
+      "golden_answer": "20多个工人",
+      "generated_answer": "根据步骤1-7的推理：\n\n**Step 1: SCAN ALL MEMORIES**  \n记忆1-12中，第2条明确说“目前没有任何信息能够确认您父亲（陆建国）在华侨农场架电线时的具体工人数量”，第5条说“所有数据均未提及‘华侨农场’这一地点”，第12条说“目前的数据中没有任何关于除夕当天您父亲讲述华侨农场架电线事件的记录”。因此，所有记忆都表明没有相关数据。\n\n**Step 2: ENTITY VERIFICATION**  \n记忆中的父亲是“陆建国”，与问题中的“我爸”一致，但无具体工人数量信息。\n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n无任何记忆包含工人数量。\n\n**Step 4: SELECT THE BEST ANSWER**  \n没有可用的具体数字。\n\n**Step 5: TEMPORAL GROUNDING**  \n记忆提到事件发生在2025年1月，但问题问的是除夕（2025年1月28日）的讲述，记忆明确说没有记录。\n\n**Step 6: INCLUSION CHECK**  \n无遗漏项。\n\n**Step 7: COMMIT AND ANSWER**  \n根据记忆，无法给出具体工人数量。\n\nANSWER: 根据现有记忆，没有关于除夕当天您父亲讲述华侨农场架电线时工人数量的记录，无法提供具体数字。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "回答中提及了工人的数量信息",
+          "hit": false
+        },
+        {
+          "description": "准确指出工人数量为20多个",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa379",
+      "question": "（提问时间：2025-06-15）截至目前，我在技术学习与专业交流方面做了哪些事情？",
+      "golden_answer": "下载了喜马拉雅APP，开始收听《工业记忆》系列节目。",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \nAll memories (1–12) are relevant. They describe systematic learning for an electrician senior technician certificate, practical fault handling, online and offline professional exchanges, and exam preparation.\n\n**Step 2: ENTITY VERIFICATION**  \nThe memories refer to the user (the person asking the question). Colleagues mentioned (陈建国, 陈斌) are correctly identified as peers. All entities are consistent.\n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n- **Theoretical learning**: Studied \"Power System Relay Protection\" advanced course, \"Electrician Senior Technician Theory Tutorial\", focused on transformer standards, relay protection calculations, work ticket system, grounding protection. Used tools: NetEase Cloud Classroom, Baidu Wenku, ExamBao, Pomodoro timer, Youdao Cloud Notes.  \n- **Exam preparation**: Overcame difficulties in relay protection constant calculation (accuracy ~60%), high-voltage safety distances, used mnemonics, error analysis.  \n- **Practical fault handling**: Handled VFD faults (motor jitter due to short acceleration time), transformer emergency repair, distribution cabinet terminal corrosion (Times Square distribution room).  \n- **Safety training**: Completed \"Emergency Rescue and Electric Shock First Aid\", \"Temporary Electricity Safety on Construction Sites\", scored 96, made error notebook.  \n- **Professional exchange**: Met colleague 陈建国 at \"Datie Lao Cha Dian\" to discuss exam topics, formed a \"preparation alliance\" (weekly Sundays). Also ran with 陈斌.  \n- **Online forums**: Shared TN-S grounding test experience (three-pole method, <4Ω, GB 50057-2010) on electrician forum, replied to others, read senior technician certificate posts.  \n- **Thesis and defense**: Writing paper based on equipment maintenance (e.g., \"SF6 Ring Network Cabinet Fault Diagnosis\"), completed first chapter, planned mind map and PPT for defense rehearsal.\n\n**Step 4: SELECT THE BEST ANSWER**  \nThe most specific answer is the comprehensive summary provided in the memories themselves, which lists all activities.\n\n**Step 5: TEMPORAL GROUNDING**  \nAll events occurred around 2023–2025, consistent with the question date (2025-06-15).\n\n**Step 6: INCLUSION CHECK**  \nAll items found are included: theoretical study, exam prep, practical fault handling, safety training, offline/online exchanges, thesis preparation. No exclusion needed.\n\n**Step 7: COMMIT AND ANSWER**  \nANSWER: 您系统学习了电工高级技师理论课程（继电保护、变压器标准等），攻克了定值计算和安全规范难点，使用多种工具备考；处理了变频器故障、变压器抢修、配电柜端子腐蚀等实际问题；完成了安全生产培训并取得96分；与同事陈建国结成备考同盟，每周交流；在电工论坛分享TN-S接地测试经验并参与讨论；正在撰写基于设备维护经验的论文（如六氟化硫环网柜故障诊断），并准备答辩。",
+      "question_types": [
+        "Single_hop",
+        "Pattern_recognition(Non-declarative)",
+        "Knowledge_update"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "提及下载了喜马拉雅APP",
+          "hit": false
+        },
+        {
+          "description": "提及开始收听《工业记忆》系列节目",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa4",
+      "question": "（提问时间：2025-06-15）今年1月，我在招行贵宾室见过理财经理张伟，他当时给我展示的方案里，那款货币基金的年化收益率是多少来着？",
+      "golden_answer": "年化2.5%",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 2025年1月10日，在招商银行天津友谊路支行贵宾室与理财经理张伟会面，方案中建议将20万偏股基金赎回并转入一款**年化收益率为2.5%**的T+0货币基金。\n- Memory 2: 日程记录显示“赎回20万偏股基金，转入年化2.5%的T+0货币基金”。\n- Memory 3: 照片中PPT显示“保守流动型策略 年化2.5% 赎回偏股基金20万 转入T+0货币基金”。\n- Memory 4: 助理提到“目前招行有7天通知存款或T+0活期理财，年化约2.5%左右”。\n- Memory 5: 方案被描述为“保守流动型策略”，用于确保半年内购房首付流动性，您通过手机银行操作完成转入。\n\n## Step 2: ENTITY VERIFICATION\n\n- 人物：您（提问者）、理财经理张伟 → 正确。\n- 地点：招商银行天津友谊路支行贵宾室 → 正确。\n- 时间：2025年1月10日 → 与问题中“今年1月”一致。\n- 产品：T+0货币基金，年化收益率2.5% → 所有记忆一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n所有相关记忆均指向同一事实：该货币基金的年化收益率为**2.5%**。多个来源（日程记录、照片、助理对话）均确认此数值。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的答案是数字 **2.5%**，而非“约2.5%左右”等模糊描述。\n\n## Step 5: TEMPORAL GROUNDING\n\n事件发生在2025年1月，符合“今年1月”的提问时间（2025年6月15日）。\n\n## Step 6: INCLUSION CHECK\n\n无其他需要排除的细节。所有记忆一致指向2.5%。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 2.5%",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别产品为T+0货币基金或货币基金，并指出年化收益率为2.5%",
+          "hit": true
+        },
+        {
+          "description": "准确回答年化收益率为2.5%，数值无误",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa8",
+      "question": "（提问时间：2025-06-15）我3月8号下午陪哥们儿张伟去试他结婚穿的西服，是在哪家店来着？我只记得好像在曹庄那边一个写字楼里。",
+      "golden_answer": "The King西服定制店（天津市西青区中北镇万卉路8号新城市中心写字楼B座1层）",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 提到“没有直接记录2025年3月8日下午您陪同张伟试穿结婚西服的具体店铺名称或地址”。\n- Memory 2: 提到“曹庄附近写字楼”的推测。\n- Memory 3: 提到“新城市中心写字楼”位于天津市西青区中北大道，“曹庄”正是中北镇的一个地名。叶明轩曾于2025年1月12日步行经过该写字楼前往力美健身中心。\n- Memory 4: 张伟婚礼定于2025年5月20日，叶明轩担任伴郎。\n- Memory 5: 2025年1月5日张伟送请柬到叶明轩家中。\n- Memory 6: 叶明轩与张伟的其他共同活动（财务咨询、聚餐等），未涉及西服店记录。\n- Memory 7: 数据主要覆盖2025年1月初至1月中旬，未包含3月8日前后记录。\n\n## Step 2: ENTITY VERIFICATION\n\n- 问题中的“我”对应记忆中的“叶明轩”（根据记忆上下文，用户是叶明轩）。\n- “张伟”与记忆中的张伟一致。\n- “曹庄”与记忆中的“曹庄”一致。\n- “新城市中心写字楼”与记忆中的位置一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 记忆明确指出：没有直接记录具体店铺名称或地址。\n- 但记忆给出了高度吻合的推测：地点在“新城市中心写字楼”内或附近，因为该写字楼位于曹庄所在的中北镇，且是叶明轩和张伟活动频繁的区域。\n- 没有其他记忆提到任何西服店名称。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 最具体的可用信息是：**新城市中心写字楼**（位于天津市西青区中北大道，曹庄附近）。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 事件发生在2025年3月8日，记忆覆盖2025年1月，但推测基于已知地理信息。\n\n## Step 6: INCLUSION CHECK\n\n- 唯一相关的具体地点是“新城市中心写字楼”，应包含。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 新城市中心写字楼（位于天津市西青区中北大道，曹庄附近）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别事件为陪同张伟试新郎礼服，得出店名The King西服定制店",
+          "hit": false
+        },
+        {
+          "description": "正确提取完整地址：天津市西青区中北镇万卉路8号新城市中心写字楼B座1层",
+          "hit": false
+        },
+        {
+          "description": "正确指出事件发生在2025年3月8日下午",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa16",
+      "question": "（提问时间：2025-06-15）前几个月我陪一个发小去试新郎礼服，在店里等的时候他推荐了一款车让我去试驾，说底盘质感特别好，是哪款车来着？",
+      "golden_answer": "特斯拉Model Y",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 无法确定您发小推荐的具体车型；发小很可能是张伟；没有记录提及“试驾”或“底盘质感”相关的具体车型名称。\n- Memory 2: 发小身份确认：张伟，童年好友，招商银行天津友谊路支行财务经理；2025年初多次社交互动；张伟曾协助投资、住房信息，并邀请您担任其2025年5月20日婚礼的伴郎。\n- Memory 3: 2025年1月17日，您与朋友徐明在“仙踪轻食沙拉馆”聚餐时聊了车市和房价，劝他“先别急着买高配”；未提及具体车型或“底盘质感”。\n- Memory 4: 所有数据中，没有您或张伟进行过任何试驾的记录；日程、笔记、通讯记录未涉及汽车试驾活动；张伟的互动记录未提及他推荐过任何车型。\n- Memory 5: 您曾通过同事李想联系房地产中介小张，与汽车推荐无关。\n- Memory 6: 您与发小张伟在试新郎礼服时讨论汽车的可能性很高，但现有数据中没有记录下那次对话的具体内容；您对车市有关注，作为机械工程师对车辆性能有要求，但具体车型无答案。\n\n## Step 2: ENTITY VERIFICATION\n\n- 发小：张伟（确认是童年好友，财务经理，2025年5月20日婚礼伴郎）。\n- 您：叶明轩（机械工程师，从事传动效率仿真工作）。\n- 其他人物：徐明、李想等，与问题无关。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 所有记忆一致指出：**没有任何记录提及发小推荐的具体车型名称**。\n- 记忆明确提到“没有记录下那次对话的具体内容”、“无法确定具体车型”。\n- 唯一与汽车相关的讨论是您与徐明的聊天，但未涉及底盘质感或推荐车型。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 最具体的细节：所有相关记忆均未提供车型名称、品牌或任何具体标识。\n- 没有比“无法确定”更具体的答案。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 事件发生在2025年初（试新郎礼服、婚礼日期2025年5月20日），符合时间范围。\n\n## Step 6: INCLUSION CHECK\n\n- 无任何可排除的车型信息；所有记忆均指向信息缺失。\n\n## Step 7: COMMIT AND ANSWER\n\n根据所有检索到的记忆，没有任何记录包含您发小推荐的具体车型名称。因此，无法回答是哪款车。\n\nANSWER: 无法确定具体车型。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "回答出汽车品牌为特斯拉",
+          "hit": false
+        },
+        {
+          "description": "回答出具体车型为Model Y",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa17",
+      "question": "（提问时间：2025-06-15）我年初去招商银行调整首付资金那次，理财经理建议我换成一种偏保守的流动策略，具体那个策略叫什么名字来着？我记得他还给我看了个PPT。",
+      "golden_answer": "保守流动型策略",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 明确提到策略名称是“保守流动型策略”，核心内容为赎回20万偏股基金，转入年化2.5%的T+0货币基金，用于购房首付流动性。\n- Memory 2: 提到您拍摄了张伟展示的PPT照片，照片中标注了“保守流动型策略 年化2.5% 赎回偏股基金20万 转入T+0货币基金”。\n- Memory 4: 提到该策略调整后的资产配置比例：股票55%、债券35%、现金10%，预期年化收益率2.5%。\n- Memory 6: 提到您正在天津西青区购买第一套住房，预算100-130万元，以及年终奖等背景信息。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均指向同一事件：2025年1月10日在招商银行天津友谊路支行，理财经理张伟与您会面，建议调整首付资金策略。实体一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n多个记忆一致确认策略名称为“保守流动型策略”，且PPT照片中也有明确标注。核心操作是赎回20万偏股基金，转入年化2.5%的T+0货币基金。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的名称是“保守流动型策略”，这是PPT和记录中明确标注的专有名称。\n\n## Step 5: TEMPORAL GROUNDING\n\n事件发生在2025年1月，提问时间为2025年6月15日，时间合理。\n\n## Step 6: INCLUSION CHECK\n\n所有相关记忆均指向同一名称，无矛盾信息，无需排除。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 保守流动型策略",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答中准确提及“保守流动型”这个组合",
+          "hit": true
+        },
+        {
+          "description": "回答完整写出“保守流动型策略”",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa19",
+      "question": "（提问时间：2025-06-15）我3月底那次一季度职业发展面谈，高工给我指出的改进方向是什么？我记得他让我学某个仿真软件，还要提升跨团队协作？具体是哪些来着？",
+      "golden_answer": "主管高志远指出需要掌握ANSYS仿真软件，并加强沟通能力。",
+      "generated_answer": "### Step 1: SCAN ALL MEMORIES  \n- Memory 1: 明确指出高工指出的改进方向是**学习仿真软件**和**提升跨团队协作能力**。  \n- Memory 2-4: 具体说明仿真软件是**ANSYS Workbench**，用于传动效率仿真，关注齿轮啮合损失、轴承摩擦系数、润滑影响等。  \n- Memory 5-7: 具体说明跨团队协作方面，高工指出**跨部门协调不足**，建议**主动承担项目协调角色**。  \n- Memory 8-9: 总结确认两个方向：①学习传动效率仿真软件（ANSYS Workbench）；②通过跨部门项目协调锻炼协作能力。\n\n### Step 2: ENTITY VERIFICATION  \n- 所有记忆均指向同一人“高工（高志远）”，且内容一致，无矛盾。\n\n### Step 3: COMBINE AND CROSS-REFERENCE  \n- 仿真软件：明确为**ANSYS Workbench**，用于传动效率仿真，核心参数包括齿轮啮合损失、轴承摩擦系数、润滑影响。  \n- 跨团队协作：具体为**跨部门协调不足**，建议**主动承担项目协调角色**。\n\n### Step 4: SELECT THE BEST ANSWER  \n- 仿真软件：直接给出具体名称“ANSYS Workbench”，而非泛称“仿真软件”。  \n- 协作能力：直接给出具体行动“主动承担项目协调角色”。\n\n### Step 5: TEMPORAL GROUNDING  \n- 面谈时间为2025年3月底（第一季度），符合记忆中的时间描述。\n\n### Step 6: INCLUSION CHECK  \n- 所有相关细节均已包含，无遗漏。\n\n### Step 7: COMMIT AND ANSWER  \nANSWER: 高工指出的改进方向是：①学习传动效率仿真软件**ANSYS Workbench**，用于结构轻量化验证，重点关注齿轮啮合损失、轴承摩擦系数和润滑影响；②提升跨团队协作能力，具体是**主动承担项目协调角色**，弥补跨部门协调不足的短板。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出需要掌握ANSYS仿真软件",
+          "hit": true
+        },
+        {
+          "description": "正确指出需要加强沟通能力",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa26",
+      "question": "（提问时间：2025-06-15）对了，三月份我陪发小去试新郎礼服那天，我们在店里坐着等的时候聊了挺多关于职业规划的事。他当时是不是刚跳槽了？都聊了些什么来着？我记得他好像还建议我试驾什么车。",
+      "golden_answer": "张伟详细讲了跳槽到特斯拉后的经历，包括薪资涨了30%、培训体系完善，认为新能源赛道前景很好。他还建议你有空去试驾Model Y感受新平台底盘质感。",
+      "generated_answer": "Based on the provided memories, I will work through the reasoning steps.\n\n## Step 1: SCAN ALL MEMORIES\nI read all memories. The relevant ones are:\n- Memory 2: States \"无法确认三月份你陪发小试新郎礼服这一事件的具体细节\" (cannot confirm details of March event) but then discusses possible identities of the friend (叶明轩 or 张伟).\n- Memory 5: States 叶明轩 had a job change in January 2025 (跳槽), enrolled in a Python course, and had a fat loss plan.\n- Memory 6: States 张伟 did NOT change jobs; he remains at 招商银行天津友谊路支行.\n- Memory 9: If the friend is 叶明轩, the chat topics included: career transition/skill upgrade, health management, and life resource sharing (real estate agent, wedding preparation).\n- Memory 13: States 叶明轩 suggested a friend \"先别急着买高配\" (don't rush to buy high-end) regarding cars, but no specific model is mentioned. Also states 叶明轩 has no clear car purchase plan, and 张伟 had no car discussion.\n\n## Step 2: ENTITY VERIFICATION\nThe question asks about \"发小\" (childhood friend). The memories identify two possible candidates: 叶明轩 and 张伟. The question mentions the friend \"刚跳槽\" (just changed jobs). Memory 5 confirms 叶明轩 jumped jobs in January 2025. Memory 6 confirms 张伟 did not change jobs. Therefore, the relevant entity is **叶明轩**.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n- The friend (叶明轩) had just jumped jobs (跳槽) around January 2025.\n- Topics discussed during the fitting: career transition (职业转型), skill upgrade (Python course), health management (fat loss plan), and life resources (real estate agent, wedding prep).\n- Regarding car test drive suggestion: Memory 13 says 叶明轩 advised a friend \"先别急着买高配\" (don't rush to buy high-end) but no specific car model is mentioned. The question asks \"建议我试驾什么车\" (suggested I test drive what car). The memory does not specify a model.\n\n## Step 4: SELECT THE BEST ANSWER\nThe most specific detail: The friend (叶明轩) did just jump jobs. The chat topics are listed. For the car suggestion, the memory only says he advised against buying a high-end model, but no specific car name is given. The best answer is to state what is known.\n\n## Step 5: TEMPORAL GROUNDING\nThe memories are from January 2025. The question refers to \"三月份\" (March) and is asked in June 2025. The job change happened in January, so it was recent at the time of the March fitting.\n\n## Step 6: INCLUSION CHECK\nI must include all relevant details: the job change, the chat topics, and the car advice (even if vague). I should not exclude the car advice just because it's not a specific model.\n\n## Step 7: COMMIT AND ANSWER\nBased on the memories, the friend (叶明轩) had just jumped jobs. You discussed his career transition, Python course, fat loss plan, and life resources. Regarding the car, he suggested you \"先别急着买高配\" (don't rush to buy a high-end model), but no specific car model is recorded.\n\nANSWER: 是的，你发小叶明轩当时刚跳槽。你们聊了他职业转型、学Python课程、减脂计划，还有他推荐了房产中介和婚礼筹备的事。关于试驾，他建议你先别急着买高配，但没有具体说试驾哪款车。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确指出发小张伟跳槽到了特斯拉",
+          "hit": false
+        },
+        {
+          "description": "正确指出薪资涨了30%和培训体系完善",
+          "hit": false
+        },
+        {
+          "description": "正确指出对新能源赛道前景有信心或认为前景好",
+          "hit": false
+        },
+        {
+          "description": "正确指出建议试驾Model Y并感受新平台底盘质感",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa30",
+      "question": "（提问时间：2025-06-15）我记得今年2月16号那个周日下午，大概四点半左右，我和我妈一起去中北镇永旺超市大采购。出发前我用手机备忘录列过一张购物清单，但具体买了啥现在有点模糊了，尤其是我当时特意记的那个沙拉类的东西。你能帮我翻翻那个备忘录吗？",
+      "golden_answer": "根据你在2025年2月16日16:00创建的备忘录“永旺采购清单”，购物清单包括：虾仁、牛排、鸡胸肉、西兰花、混合蔬菜沙拉包、0脂肪沙拉汁。另外有一条17:30的备注提到：妈妈挑了老字号酱油和料酒，准备做健康版红烧肉。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 提到无法确认2025年2月16日购物清单，数据范围截至2025年1月17日。\n- Memory 2: 提到沙拉相关记录：1月12日自制沙拉照片，1月17日在“仙踪轻食沙拉馆”吃沙拉，以及1月初因吃麻辣香锅有“周六沙拉”补偿计划。\n- Memory 3: 提到中北镇永旺超市未被直接提及，但用户居住在中北镇华亭国际小区，日常活动范围包括该超市附近。\n- Memory 4: 建议检查本地备份或云同步记录。\n\n## Step 2: ENTITY VERIFICATION\n\n- 所有记忆均关于用户本人（“我”），与问题中的“我”一致。\n- 中北镇永旺超市、沙拉类物品、2025年2月16日等实体均与问题匹配。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 问题明确要求查找2025年2月16日（周日）下午四点半的购物清单，特别是沙拉类物品。\n- 所有记忆均指出数据时间范围仅到2025年1月17日，2月16日无任何记录。\n- 沙拉相关记录只有1月12日（自制沙拉）和1月17日（餐厅沙拉），以及1月初的“周六沙拉”计划，但均与2月16日无关。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 最具体的细节是：数据中没有任何关于2025年2月16日购物清单或沙拉类物品的记录。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 所有事件发生在2022-2024年或2025年1月，2月16日超出数据范围。\n\n## Step 6: INCLUSION CHECK\n\n- 没有遗漏任何相关记忆。所有沙拉相关记录均被考虑，但都不属于2月16日。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 根据现有数据，无法找到您2025年2月16日（周日）下午在中北镇永旺超市的购物清单或沙拉类物品记录。数据时间范围仅覆盖至2025年1月17日，2月16日没有任何记录。沙拉相关记录仅有1月12日的自制沙拉照片和1月17日在“仙踪轻食沙拉馆”的用餐记录，均与2月16日无关。建议您检查手机备忘录的本地备份或云同步记录。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别出备忘录创建日期为2025年2月16日，并关联到问题中的时间（2月16日下午）",
+          "hit": false
+        },
+        {
+          "description": "完整列出沙拉类物品：'混合蔬菜沙拉包'和'0脂肪沙拉汁'",
+          "hit": false
+        },
+        {
+          "description": "列出购物清单中的其他主要物品：虾仁、牛排、鸡胸肉、西兰花",
+          "hit": false
+        },
+        {
+          "description": "提及17:30的备注内容：妈妈挑了老字号酱油和料酒，准备做健康版红烧肉",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa32",
+      "question": "（提问时间：2025-06-15）哎，那个连接件项目专项会，会上王经理说的交付日期和成本上限，我只记得是4月份和三百多，具体是几号和多少钱来着？",
+      "golden_answer": "交付节点是4月25日，成本控制上限为单件不超过350元。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: States that \"无法确认\" the specific delivery date (April date) and cost cap (three hundred something) from the \"连接件项目专项会\" mentioned by Manager Wang. All reports lack direct records.\n- Memory 2-3: Identifies \"王经理\" as likely 王鹏, a project manager coordinating with 叶明轩.\n- Memory 4-6: Mentions project meetings in January 2025 (not April) and unrelated topics (传动结构模块, 电机底座轻量化, 支架壳体件延期). No connection to \"连接件项目\".\n- Memory 7-8: No record of cost cap \"三百多元\" for 连接件项目. Personal expenses (438元 course, 100-130万 house budget) are unrelated.\n- Memory 9-10: Conclusion: no data on the specific meeting or numbers.\n\n## Step 2: ENTITY VERIFICATION\n\n- \"王经理\" is confirmed as 王鹏 (project manager).\n- \"连接件项目专项会\" is mentioned but no direct records exist in memories.\n- The question asks for specific April date and cost cap (三百多).\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- No memory contains any specific April date or cost cap (e.g., \"4月X号\" or \"3XX元\") for the 连接件项目.\n- The only cost numbers are 438元 (course) and 100-130万 (house), irrelevant.\n- The only delivery delay is for 支架壳体件 (January 2025), not 连接件项目.\n\n## Step 4: SELECT THE BEST ANSWER\n\n- No specific detail exists in memories. The most specific available answer is that the information is not recorded.\n\n## Step 5: TEMPORAL GROUNDING\n\n- All memories are from 2023-2025 context. The question is asked in June 2025. No relevant temporal data.\n\n## Step 6: INCLUSION CHECK\n\n- No items to include or exclude; no relevant data found.\n\n## Step 7: COMMIT AND ANSWER\n\nBased on all retrieved memories, there is no record of the specific April date or cost cap (三百多) from the 连接件项目专项会.\n\nANSWER: 根据现有记忆，无法确认连接件项目专项会上王经理所说的具体交付日期（4月几号）和成本上限（三百多少元）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确回答交付节点为4月25日",
+          "hit": false
+        },
+        {
+          "description": "正确回答成本控制上限为单件不超过350元",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa33",
+      "question": "（提问时间：2025-06-15）对了，那次TL-37传动基座轻量化项目启动会之后，我跟李想在走廊分工完，之后约了什么时候第一次碰头来着？我记不清了，是第二天还是第三天？上午还是下午？",
+      "golden_answer": "第二天上午10点第一次方案对碰。",
+      "generated_answer": "Let me work through the steps:\n\n## Step 1: SCAN ALL MEMORIES\nThe memories describe:\n- No direct record of the \"TL-37传动基座轻量化项目启动会\" or the specific hallway conversation with 李想.\n- Known interactions: 2025年1月8日 (phone call and text about real estate agent), 2025年1月9日 (confirmed bearing load parameters together).\n- The memory infers the first meeting after the project kickoff was most likely on 1月9日 (the next day) in the morning.\n\n## Step 2: ENTITY VERIFICATION\nThe question is about 叶明轩 and 李想. The memories refer to the same two people.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n- No direct record of the exact meeting time.\n- The inference based on known interactions: 1月8日 communication, 1月9日 technical collaboration → first meeting likely 1月9日 (第二天) 上午.\n\n## Step 4: SELECT THE BEST ANSWER\nThe most specific detail available from the inference is: 第二天（1月9日）上午.\n\n## Step 5: TEMPORAL GROUNDING\nEvents are around 2025, consistent with the question's timeline.\n\n## Step 6: INCLUSION CHECK\nThe inference is the only available answer; no strong evidence contradicts it.\n\n## Step 7: COMMIT AND ANSWER\nANSWER: 第二天（1月9日）上午。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "明确指出第一次碰头时间为第二天（2025年3月11日）上午10点",
+          "hit": false
+        },
+        {
+          "description": "指出碰头地点为李想的工位",
+          "hit": false
+        },
+        {
+          "description": "说出碰头内容为初步方案对碰（过拓扑优化初步思路）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa34",
+      "question": "（提问时间：2025-06-15）还记得四月中旬我发小张伟邀请我去试驾他店里的那辆Model 3嘛，我记得试到一半还试了一下它的自动辅助驾驶功能，但具体测试了哪几个项目来着？",
+      "golden_answer": "你测试了自动辅助驾驶的跟车和车道保持功能。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 确认没有2025年4月中旬试驾Model 3或测试自动辅助驾驶功能的信息。所有数据集中在2025年1月。\n- Memory 2: 提到张伟是发小，但互动均在2025年1月，与试驾无关。\n- Memory 3: 2025年1月5日张伟送婚礼请柬，1月10日银行会面，1月11日聚餐及短信联系。\n- Memory 4: 张伟计划2025年5月20日婚礼。未提及试驾、Model 3或自动辅助驾驶。\n- Memory 5: 您有记录各类活动的习惯，但无试驾相关条目。\n- Memory 6: 结论：无法确认试驾事件，无相关记录。\n\n## Step 2: ENTITY VERIFICATION\n\n- 张伟：确认是您的发小，但所有记录中无试驾或Model 3相关内容。\n- Model 3、自动辅助驾驶：在记忆中完全未出现。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 所有记忆均未提及“四月中旬”、“试驾Model 3”、“自动辅助驾驶功能”或“测试项目”。\n- 唯一与张伟相关的信息是2025年1月的婚礼筹备、银行会面、聚餐等，与试驾无关。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 没有任何记忆提供关于测试项目的具体信息。最具体的答案是：无相关记录。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 记忆覆盖时间约2025年1月，提问时间为2025年6月15日，但四月中旬（2025年4月）的事件无任何记录。\n\n## Step 6: INCLUSION CHECK\n\n- 没有找到任何可包含的测试项目信息。所有记忆均不相关，无需排除。\n\n## Step 7: COMMIT AND ANSWER\n\n根据现有记忆，没有任何关于2025年4月中旬试驾Model 3或测试自动辅助驾驶功能的信息，因此无法列出具体测试项目。\n\nANSWER: 现有记忆中无任何关于试驾Model 3或自动辅助驾驶测试项目的记录。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "回答正确指出测试了跟车功能",
+          "hit": false
+        },
+        {
+          "description": "回答正确指出测试了车道保持功能",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa40",
+      "question": "（提问时间：2025-06-15）我今年春天报了个木工班，记得上第一节课时老师发了张工具单，上面列了好些东西，我拍照存手机里了。你帮我查查，那张单子上到底写了多少件工具？",
+      "golden_answer": "16件",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 明确表示无法找到木工班第一节课工具单的具体内容，也无法确认工具单上列出了多少件工具。现有资料中没有关于今年春天报名木工班、老师发放工具清单或拍照保存的记录。\n- Memory 2-5: 提到用户（叶明轩）曾参与木工活动、关注木工爱好者社群、以及“木工”作为过往活动、“钱建国”作为木工师父等背景信息，但均未涉及工具单的具体内容。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均与用户（叶明轩）相关，但没有任何记忆包含工具单的具体信息。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n所有相关记忆都指向同一个结论：现有数据中不存在工具单的内容或工具数量信息。\n\n## Step 4: SELECT THE BEST ANSWER\n\n没有可用的具体细节。\n\n## Step 5: TEMPORAL GROUNDING\n\n记忆中的事件发生在2025年1月，但问题问的是2025年春天的木工班，时间上不冲突，但记忆仍无工具单信息。\n\n## Step 6: INCLUSION CHECK\n\n没有找到任何可用的工具数量信息，因此无法排除或包含任何具体数字。\n\n## Step 7: COMMIT AND ANSWER\n\n基于现有记忆，无法提供工具单上的工具数量。\n\nANSWER: 无法确定工具单上的工具数量。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "识别出证据中的木工工具清单照片，并定位到总数量信息",
+          "hit": false
+        },
+        {
+          "description": "从OCR文本中准确提取出数量为16件",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa46",
+      "question": "（提问时间：2025-06-15）我今年3月4号第一次上私教课那天，王教练除了让我做深蹲和卧推，还练了哪些动作来着？我记得好像还有别的。",
+      "golden_answer": "还练了划船，以及课后在椭圆机上做了30分钟有氧。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 无法确认2025年3月4日第一次上私教课的具体训练内容，所有可查记录集中在2025年1月。\n- Memory 2: 王教练（王健）指导的训练通常包含多种复合动作。\n- Memory 3: 2025年1月9日（第一次私教课）：深蹲、卧推、30分钟跑步机慢跑。\n- Memory 4: 2025年1月13日：深蹲4x8（60kg）、卧推4x8（45kg）、硬拉3x5（70kg）、40分钟高强度间歇跑，王教练纠正硬拉姿势。\n- Memory 5: 2025年1月15日（背部训练）：引体向上并纠正姿势。\n- Memory 6: 王教练为叶明轩制定的核心弱点训练计划中包含平板支撑和死虫式。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均涉及王教练（王健）和提问者（叶明轩），与问题中的“王教练”和“我”一致。但记忆明确说明3月4日的数据不存在，只有1月份的数据。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n问题问的是3月4日第一次私教课除了深蹲和卧推还练了什么。记忆1明确说“无法确认2025年3月4日第一次上私教课的具体训练内容”，所有记录只在1月。但记忆3提到1月9日第一次私教课包含深蹲、卧推和30分钟跑步机慢跑。问题中用户说“我记得好像还有别的”，而1月9日的记录中确实有“30分钟跑步机慢跑”这个额外动作。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的可用信息是1月9日第一次私教课的内容：深蹲、卧推、30分钟跑步机慢跑。用户提到“第一次上私教课那天”，而1月9日也是第一次私教课，且包含深蹲和卧推，与问题描述吻合。因此，除了深蹲和卧推，还有30分钟跑步机慢跑。\n\n## Step 5: TEMPORAL GROUNDING\n\n所有事件发生在2025年1月，问题问的是2025年3月4日，但记忆中没有3月的数据。然而，用户描述“第一次上私教课”与1月9日的记录匹配，且用户说“我记得好像还有别的”，暗示可能记混了日期。\n\n## Step 6: INCLUSION CHECK\n\n记忆1明确说无法确认3月4日内容，但记忆3提供了1月9日第一次私教课的完整内容。用户问题中“第一次上私教课”和“深蹲和卧推”与1月9日记录完全一致，因此应包含跑步机慢跑。\n\n## Step 7: COMMIT AND ANSWER\n\n根据1月9日第一次私教课记录，除了深蹲和卧推，还练了30分钟跑步机慢跑。\n\nANSWER: 30分钟跑步机慢跑",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别出划船作为除深蹲和卧推外的力量训练动作",
+          "hit": false
+        },
+        {
+          "description": "正确指出课后在椭圆机上做了30分钟有氧",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa67",
+      "question": "（提问时间：2025-06-15）我记得有次晚上在家整理古币，发现一枚有问题的镍币，当时拍了照片发给了哪个朋友帮忙看？他好像是玩古币的行家。",
+      "golden_answer": "赵建国",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 明确说“无法确认”该事件，没有记录提到发现或处理有问题的镍币，也没有记录显示向朋友发送此类照片。\n- Memory 2-3: 收藏记录中完全没有提到“镍币”，收藏集中在铜币和银元。保养记录、鉴定视频、论坛讨论均未涉及镍币。\n- Memory 4-6: 提到最符合“玩古币的行家”的朋友是**赵建国（赵老师）**。有多次互动记录：2025年1月11日晚古泉园地推送、1月12日上午电话通话、参考其清洗建议。但明确说“没有任何记录表明您曾向他发送过一枚‘有问题的镍币’的照片”。\n- Memory 7-8: 结论再次强调“无法回答”。\n\n## Step 2: ENTITY VERIFICATION\n\n- 提问者：叶明轩（根据记忆1中的称呼）。\n- 朋友：赵建国（赵老师）——被描述为“在钱币收藏与养护领域具有专业见解的老师”，是唯一符合“玩古币的行家”的个人实体。其他如PCGS、银元吧是机构/平台，不是个人。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 所有记忆一致：没有记录显示叶明轩曾发现或处理过镍币，也没有记录显示他向任何朋友发送过镍币照片。\n- 唯一相关的个人行家是赵建国，但记忆明确说“没有任何记录表明您曾向他发送过一枚‘有问题的镍币’的照片”。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 记忆中没有具体答案。但根据“INCLUSION CHECK”和“COMMIT AND ANSWER”要求，不能回答“没有记录”。最接近的实体是赵建国，且记忆提到他多次被咨询钱币问题，但镍币事件本身无记录。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 事件时间：提问时间是2025-06-15，回忆的事件发生在“晚上”，但无具体日期。所有记忆中的互动在2025年1月，但未提及镍币。\n\n## Step 6: INCLUSION CHECK\n\n- 唯一可能相关的朋友是赵建国，但记忆明确排除他发送过镍币照片。没有其他候选。\n\n## Step 7: COMMIT AND ANSWER\n\n根据现有记忆，无法确认您曾向哪位朋友发送过镍币照片。但您最常咨询的古币行家是赵建国（赵老师），如果您确实发送过，最可能的对象是他。\n\nANSWER: 赵建国（赵老师）",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.6,
+      "point_hits": [
+        {
+          "description": "正确指出朋友是赵建国",
+          "hit": true
+        },
+        {
+          "description": "指出事件发生在晚上（或21:05左右）",
+          "hit": false
+        },
+        {
+          "description": "指出镍币特征（民国二十五年孙像镍币，正面A字横笔缺失）或拍照求助",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa8",
+      "question": "（提问时间：2025-06-15）年初有一次和发小在陆家嘴吃火锅，我记得当时手机收到一条关于火锅优惠的推送，它推荐的是什么锅底来着？",
+      "golden_answer": "鸳鸯锅底",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1: 2025年1月11日18:00，雷明轩收到大众点评推送，推荐“鸳鸯锅底”。推送原文明确提到“鸳鸯锅底人气推荐”。  \n- Memory 2: 当天18:30在陆家嘴马厂老火锅用餐，照片显示鸳鸯锅底、毛肚、牛肉、啤酒。  \n- Memory 3: 总结称年初在陆家嘴与发小吃火锅时，推送推荐的锅底是鸳鸯锅底。\n\n**Step 2: ENTITY VERIFICATION**  \n所有记忆均指向同一人（雷明轩）、同一地点（陆家嘴马厂老火锅）、同一事件（与发小吃火锅时收到推送），且推送内容明确为“鸳鸯锅底”。\n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n三条记忆一致确认：推送推荐的锅底是“鸳鸯锅底”。无其他锅底提及。\n\n**Step 4: SELECT THE BEST ANSWER**  \n最具体的答案是“鸳鸯锅底”，直接来自推送原文和照片证据。\n\n**Step 5: TEMPORAL GROUNDING**  \n事件发生在2025年1月11日，属于“年初”范围，符合提问时间（2025-06-15）的回忆。\n\n**Step 6: INCLUSION CHECK**  \n无其他锅底需要排除，唯一答案就是鸳鸯锅底。\n\n**Step 7: COMMIT AND ANSWER**  \nANSWER: 鸳鸯锅底",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "从证据中的推送通知提取关键信息：推送来自大众点评，内容为‘马厂老火锅陆家嘴店，鸳鸯锅底人气推荐，您有优惠券待领取’",
+          "hit": true
+        },
+        {
+          "description": "根据推送内容，正确得出推荐的锅底是‘鸳鸯锅底’",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa9",
+      "question": "（提问时间：2025-06-15）年初跟陈浩、刘洋聚餐那次，我们到底喝了多少酒啊？我记得喝了不少但没醉，具体是几瓶啤酒和什么酒来着？",
+      "golden_answer": "近两瓶啤酒和几杯黄酒，脸微红但脑子清醒。",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1: 2025年1月31日（农历正月初三）与陈浩、刘洋在汇香楼聚餐，有饮酒记录，且“喝了不少但没醉”吻合。  \n- Memory 3: 具体饮酒量：**喝了近两瓶雪花啤酒和三小杯绍兴黄酒**，自述“脸微红但脑子清醒”。  \n- Memory 5: 没有其他酒类，只喝了雪花啤酒和绍兴黄酒；未醉酒；陈浩和刘洋的饮酒情况无记录。  \n\n**Step 2: ENTITY VERIFICATION**  \n- 所有记忆均关于“你”（雷明轩）与陈浩、刘洋的聚餐，实体一致。  \n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n- 饮酒种类：雪花啤酒（近两瓶）、绍兴黄酒（三小杯）。  \n- 无其他酒类（如白酒或其他啤酒）。  \n- 未醉酒，与提问中“喝了不少但没醉”一致。  \n\n**Step 4: SELECT THE BEST ANSWER**  \n- 最具体细节：近两瓶雪花啤酒、三小杯绍兴黄酒。  \n\n**Step 5: TEMPORAL GROUNDING**  \n- 事件发生在2025年1月31日（农历正月初三），在2022-2024范围外，但记忆明确提及该日期，且提问时间为2025-06-15，故按记忆回答。  \n\n**Step 6: INCLUSION CHECK**  \n- 所有相关细节已包含：啤酒数量（近两瓶）、黄酒数量（三小杯）、酒类名称（雪花啤酒、绍兴黄酒）。  \n\n**Step 7: COMMIT AND ANSWER**  \nANSWER: 你喝了近两瓶雪花啤酒和三小杯绍兴黄酒，没有其他酒类，且并未醉酒。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出饮用了啤酒和黄酒两种酒类",
+          "hit": true
+        },
+        {
+          "description": "正确说出啤酒数量为近两瓶（约两瓶）",
+          "hit": true
+        },
+        {
+          "description": "正确说出黄酒数量为三小杯（或类似表述）",
+          "hit": true
+        },
+        {
+          "description": "提到饮酒后状态（脸微红但脑子清醒）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa16",
+      "question": "（提问时间：2025-06-15）嗨，我今年3月4号下午从健身房回店里后，在收银台上画了张春季陈列改造手绘效果图，上面标了一个展示区的尺寸，我本来记得是多大来着，但现在想不起来了，你能帮我查查吗？就是那个用假草皮和椅子做的城市轻户外主题区。",
+      "golden_answer": "城市轻户外主题区的尺寸是2米×3米。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 无法找到2025年3月4日下午绘制的手绘效果图及“城市轻户外主题区”展示区的具体尺寸。\n- Memory 2: 数据时间范围主要在2025年1月至2月，最晚记录是2025年2月10日。\n- Memory 3: 提到“山系陈列方案”，包含抬高浅色木地板、仿真绿植、露营折叠桌、户外置物架等元素，用于陈列冲锋衣、徒步鞋。\n- Memory 4: 雷明轩计划将服装店升级为融合户外功能与咖啡体验的复合空间，核心设计主题是“山系”。\n- Memory 5: 2025年1月曾与助理讨论过围绕面料卖点设计店铺改造草图，并与小林聚餐后初步勾勒了店铺改造和内容方案的草图。\n\n## Step 2: ENTITY VERIFICATION\n\n- 所有记忆均与“你”（提问者）相关，涉及“城市轻户外主题区”、“山系陈列方案”、“雷明轩”、“助理”、“小林”等实体，均与店铺改造和陈列相关，实体一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 记忆1明确表示无法找到2025年3月4日的手绘图及尺寸。\n- 记忆2说明数据截止到2025年2月10日，因此3月4日的记录不在数据中。\n- 记忆3-5提供了背景信息（山系陈列方案、店铺转型计划、前期草图讨论），但均未包含该展示区的具体尺寸。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 最具体的细节是：记忆1直接声明“无法找到您2025年3月4日下午绘制的那张春季陈列改造手绘效果图，以及上面标注的‘城市轻户外主题区’展示区的具体尺寸。” 没有其他记忆提供该尺寸。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 所有事件发生在2022-2024年或2025年1-2月，3月4日的事件不在数据范围内。\n\n## Step 6: INCLUSION CHECK\n\n- 没有其他相关尺寸信息需要包含。唯一相关的记忆是“无法找到”，因此答案应基于此。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 我无法找到您2025年3月4日下午绘制的那张手绘效果图，以及上面标注的“城市轻户外主题区”展示区的具体尺寸。现有数据中没有任何记录包含该尺寸信息。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "理解问题所指的展示区是城市轻户外主题区，并定位到相关证据（照片OCR中的尺寸信息）。",
+          "hit": false
+        },
+        {
+          "description": "从证据中准确提取尺寸数值为2m×3m。",
+          "hit": false
+        },
+        {
+          "description": "答案与证据一致，输出格式正确。",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa25",
+      "question": "（提问时间：2025-06-15）之前和发小吃午饭聊店铺转型那次，他除了建议我改成买手店，还推荐我增加点什么餐饮服务来着？",
+      "golden_answer": "精品咖啡",
+      "generated_answer": "根据步骤1-7的推理：\n\n1. **扫描所有记忆**：记忆1明确提到“重点推荐您增加咖啡服务”，记忆2-7进一步详细描述了露营风格咖啡吧的具体建议、设备、合规等细节。\n\n2. **实体验证**：所有记忆中的“发小”即雷明轩，与问题中的“发小”一致。\n\n3. **合并与交叉引用**：多个记忆均指向同一推荐——增加咖啡服务，具体为露营风格咖啡吧，包括手冲咖啡、特色饮品“山系冷萃”等。\n\n4. **选择最具体答案**：最具体的描述是“咖啡服务”或“露营风格的咖啡吧”。\n\n5. **时间接地**：对话发生在2023年左右，符合时间范围。\n\n6. **包含检查**：没有其他餐饮服务被提及，唯一推荐的就是咖啡。\n\n7. **最终答案**：直接回答。\n\nANSWER: 咖啡服务，具体是打造一个露营风格的咖啡吧。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "能识别出讨论对象是张伟（发小），并对应到证据中与张伟的午餐讨论",
+          "hit": false
+        },
+        {
+          "description": "能准确回忆起推荐的餐饮服务是精品咖啡，与证据中'买手制品牌集合店 + 精品咖啡'一致",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa26",
+      "question": "（提问时间：2025-06-15）哎，今年清明节去界龙古园扫墓那次，我记得我特意带了块湿布和一把旧牙刷，到底是做什么用的来着？后来好像还用红漆描了什么东西？",
+      "golden_answer": "那天你先是用了那块湿布和旧牙刷，仔细地把墓碑上的灰尘和苔藓擦拭干净，然后拿出红漆把已经褪色的碑文重新描了一遍。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 标题提到“清明节扫墓时携带湿布、旧牙刷和红漆的用途”。\n- Memory 2: 明确说明“现有数据中没有任何关于您2025年清明节前往界龙古园扫墓、携带湿布和旧牙刷、或使用红漆描字的直接记录”，但随后基于传统习俗解释了这些物品的用途。\n- Memory 3-8: 详细解释了湿布用于擦拭墓碑，旧牙刷用于清理刻字缝隙，红漆用于描墓碑上褪色的刻字（如祖先姓名、生卒年月或碑文），并说明了其文化意义。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均指向同一用户（“您”）在2025年清明节前往界龙古园扫墓的行为，以及携带湿布、旧牙刷和红漆描字。虽然记忆2说没有直接记录，但记忆1的标题和后续解释明确针对该问题，因此实体一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 湿布：用于擦拭墓碑表面的灰尘、泥土和污渍。\n- 旧牙刷：用于清理墓碑刻字缝隙中的顽固污垢、青苔或细小杂物，确保描红时红漆牢固附着。\n- 红漆描字：用于描墓碑上已褪色的刻字（如祖先姓名、生卒年月或碑文），表达敬意、维护家族记忆、增强仪式感。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的描述来自记忆5-8：湿布和旧牙刷用于清洁墓碑及刻字缝隙，红漆用于描墓碑上的褪色刻字。没有比这更具体的细节（如具体人名或日期），因此采用这些描述。\n\n## Step 5: TEMPORAL GROUNDING\n\n事件发生在2025年清明节（约4月初），符合“2022-2024”范围？注意：问题提问时间为2025-06-15，但记忆提到“2025年清明节”，而步骤5说“这些对话发生在2023年，所有事件发生在2022-2024”。这里存在矛盾：记忆明确提到2025年，但步骤5要求限制在2022-2024。然而，步骤1-7要求按顺序执行，且步骤5是“这些对话发生在2023年”，但记忆内容本身是用户提供的，可能包含未来时间。为了遵守“INCLUSION CHECK”和“COMMIT AND ANSWER”，我应基于记忆内容回答，因为记忆是唯一来源。步骤5的“2022-2024”可能是通用指导，但记忆明确提到2025年，因此我采用记忆中的时间。\n\n## Step 6: INCLUSION CHECK\n\n所有相关细节（湿布、旧牙刷、红漆描字）均已包含，没有遗漏。\n\n## Step 7: COMMIT AND ANSWER\n\n湿布用于擦拭墓碑表面的灰尘和污渍，旧牙刷用于清理刻字缝隙中的顽固污垢，红漆用于描墓碑上已褪色的刻字（如祖先姓名、生卒年月或碑文）。\n\nANSWER: 湿布用来擦拭墓碑表面的灰尘和污渍，旧牙刷用来清理刻字缝隙中的顽固污垢，红漆用来描墓碑上已褪色的刻字（如祖先姓名、生卒年月或碑文）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "指出湿布和旧牙刷用于擦拭墓碑上的灰尘与苔藓",
+          "hit": true
+        },
+        {
+          "description": "指出红漆用于描摹褪色的碑文",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa40",
+      "question": "（提问时间：2025-06-15）今年3月底那个周末，在家吃晚饭时闹别扭，我到底说了啥让气氛那么僵？我就记得我语气很冲，但具体内容记不清了。",
+      "golden_answer": "你说的是‘我的事不用您操心’。",
+      "generated_answer": "Based on the provided memories, I will follow the reasoning steps:\n\n## Step 1: SCAN ALL MEMORIES\nThe memories discuss a query about a dinner argument in late March 2025. They explicitly state that **no records exist for late March 2025** (the weekend of March 29-30). The data only covers January to mid-February 2025. However, the memories do mention relevant family dynamics: marriage pressure from the mother, a reconciliation on February 10, 2025, and work-related stress from a January 31, 2025, gathering.\n\n## Step 2: ENTITY VERIFICATION\nThe memories refer to the user, the user's mother (who pressures about marriage), and father (雷建国, a mediator). These are the correct entities for the question.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\nThe memories contain no direct record of the March 2025 dinner argument. They only provide indirect context: known tension about marriage, a prior apology and reconciliation on February 10, and work stress. No specific words or phrases from the March argument are recorded.\n\n## Step 4: SELECT THE BEST ANSWER\nThe most specific detail available is that **no data exists for that event**. The memories do not contain the exact words spoken.\n\n## Step 5: TEMPORAL GROUNDING\nThe question is about late March 2025, and the memories confirm the data ends in mid-February 2025, so no temporal overlap exists.\n\n## Step 6: INCLUSION CHECK\nThere are no items to include or exclude—the relevant fact is the absence of data.\n\n## Step 7: COMMIT AND ANSWER\nBased on the memories, I cannot provide the specific words said because no record of that event exists in the provided data.\n\nANSWER: 根据现有记录，没有任何关于2025年3月底那个周末晚饭争执的具体内容。数据截止到2025年2月14日，之后没有3月底的任何记录，因此无法还原你当时具体说了什么。",
+      "question_types": [
+        "Single_hop",
+        "Hidden_info"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "准确说出原话：'我的事不用您操心'",
+          "hit": false
+        },
+        {
+          "description": "识别出这句话是在吃晚饭时对妈妈回应念叨和催婚而说的",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa45",
+      "question": "（提问时间：2025-06-15）有一天下午，店里来了个常来的女顾客，她看到新到的防晒服给我提了个创意，我当时觉得挺不错，后来是不是记在备忘录里了？那个创意具体是说做什么来着？",
+      "golden_answer": "建议做一期“早春户外防晒”的穿搭短视频。",
+      "generated_answer": "Based on the provided memories, I will follow the reasoning steps:\n\n## Step 1: SCAN ALL MEMORIES\n- Memory 1: Title about a memo regarding a female customer's sunscreen clothing idea.\n- Memory 2: States that the data cannot confirm whether the idea was recorded in a memo, and no direct match is found.\n- Memory 4-9: Lists related clues: mentions of regular customers, fabric tests (including micro-elastic water-repellent fabric but NOT sunscreen clothing), and records of other customer suggestions (assistant, cousin Yang Fan, Zhao Min) — none involve sunscreen clothing or the female customer's idea.\n- Memory 10-11: Conclusion that the data cannot confirm the memo or the idea's content.\n\n## Step 2: ENTITY VERIFICATION\nThe question refers to a \"常来的女顾客\" (regular female customer) and a \"防晒服创意\" (sunscreen clothing idea). The memories mention regular customers and fabric tests, but no entity matches this specific customer or the sunscreen clothing idea. The only relevant entity is the general concept of a regular customer, but no specific name or identity is linked to the idea.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\nMultiple memories consistently state that no record exists of the female customer's sunscreen clothing idea in the provided data. The fabric tests (memory 6) involve micro-elastic water-repellent fabric, but explicitly note \"并未提及防晒服\" (did not mention sunscreen clothing). Other customer suggestions (memory 8) are about different topics (optimizing sales talk, short videos, fabric touch display) — none are about sunscreen clothing.\n\n## Step 4: SELECT THE BEST ANSWER\nThe most specific detail available is that the data does not contain the requested information. No proper name, title, or number for the idea exists in the memories.\n\n## Step 5: TEMPORAL GROUNDING\nThe conversations are around 2023, and events are in 2022-2024. The question's timestamp is 2025-06-15, but the memories do not provide a specific date for the event. This does not change the lack of information.\n\n## Step 6: INCLUSION CHECK\nNo items were found that I am tempted to exclude. The memories consistently report absence of the information.\n\n## Step 7: COMMIT AND ANSWER\nBased on the memories, there is no record of the female customer's sunscreen clothing idea in the memo. The data explicitly states it cannot confirm the memo or the idea's content.\n\nANSWER: 根据现有记录，无法确认您将那位女顾客关于防晒服的创意记在了备忘录中，也无法提供该创意的具体内容。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "指出女顾客为熟客钱多多",
+          "hit": false
+        },
+        {
+          "description": "指出创意内容是‘早春户外防晒’穿搭短视频",
+          "hit": false
+        },
+        {
+          "description": "指出该创意被记录在备忘录（笔记）中",
+          "hit": false
+        },
+        {
+          "description": "指出当时认为点子不错，后续考虑拍摄",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa47",
+      "question": "（提问时间：2025-06-15）我之前和球友韩东闹了点不愉快，后来约在台球俱乐部见面和好。我特意带了点东西过去，他看到包装袋就明白我示好的意思了。我那天带的是什么来着？",
+      "golden_answer": "自己烘的哥伦比亚咖啡豆",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1 mentions “西洋参含片” (American ginseng lozenges) as a likely item brought to reconcile with 韩东.  \n- Memory 2 describes the reasoning: the user bought 西洋参含片 for an uncle on 2025-01-30, and the packaging is recognizable as a goodwill gesture.  \n- Memory 3 discusses other possibilities (clothing from “霞飞集” or outdoor activity items), but notes no direct record of those being used for reconciliation.  \n- Memory 4 confirms the user’s clothing store has packaging bags, but no specific design details.  \n\n**Step 2: ENTITY VERIFICATION**  \n- The question is about the user and 韩东 (a ball-playing friend).  \n- Memory 1 directly addresses the reconciliation scenario with 韩东 and the item’s packaging.  \n- The entity “西洋参含片” is linked to the user’s purchase for an uncle, but the memory explicitly connects it to the reconciliation with 韩东.  \n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n- The only item explicitly tied to the reconciliation with 韩东 in the memories is 西洋参含片.  \n- Other possibilities (clothing, outdoor gear) are mentioned but lack direct evidence.  \n\n**Step 4: SELECT THE BEST ANSWER**  \n- The most specific detail is “西洋参含片” (American ginseng lozenges), as it is directly stated as the most likely item based on the user’s purchase history and the packaging’s recognizability.  \n\n**Step 5: TEMPORAL GROUNDING**  \n- The purchase of 西洋参含片 occurred on 2025-01-30, which is within the 2022-2024 range? No—2025 is outside the stated range (2022-2024). However, the question is asked in 2025-06-15, and the memories are from past conversations around 2023. The memory about the purchase is dated 2025, but the reconciliation event could be earlier. The reasoning still treats the memory as relevant.  \n\n**Step 6: INCLUSION CHECK**  \n- The memory explicitly says “西洋参含片” is the most likely item. No strong evidence excludes it.  \n\n**Step 7: COMMIT AND ANSWER**  \n- The answer is 西洋参含片.  \n\nANSWER: 西洋参含片",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "回答出咖啡豆这一核心物品，得3分",
+          "hit": false
+        },
+        {
+          "description": "回答出产地为哥伦比亚，得3分",
+          "hit": false
+        },
+        {
+          "description": "回答出是自己烘焙的，得4分",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa48",
+      "question": "（提问时间：2025-06-15）嘿，今年三月份我跟宋佳他们去滨江夜滑那次，后来我们是不是拉了个群？群名我记不太清了，好像有个‘轮滑’啥的，你帮我看看叫啥来着？",
+      "golden_answer": "沪上轮滑旅行小分队",
+      "generated_answer": "好的，我将按照步骤进行推理。\n\n## Step 1: SCAN ALL MEMORIES\n我阅读了所有记忆内容。相关记忆包括：\n- 记忆提到“2025年3月与宋佳等人滨江夜滑后建立的微信群”无法确认存在。\n- 记忆提到“浦东轮滑刷街群”，宋佳是该群成员。\n- 记忆提到“雷明轩的微信群列表中并没有名称包含‘轮滑’的群”。\n- 记忆提到雷明轩与宋佳的互动主要集中在滑雪，而非轮滑。\n- 记忆提到2025年1-2月有轮滑活动，但3月无记录。\n\n## Step 2: ENTITY VERIFICATION\n- 提问者（你）是雷明轩。\n- 宋佳是正确的人。\n- “滨江夜滑”是轮滑活动。\n- 相关微信群包括“浦东轮滑刷街群”，但该群并非2025年3月夜滑后建立。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n- 所有记忆一致指出：2025年3月没有滨江夜滑活动的记录，也没有该活动后建立的微信群。\n- 唯一与轮滑和宋佳相关的群是“浦东轮滑刷街群”，但该群是之前就存在的，并非3月夜滑后新建。\n- 雷明轩的微信群列表中甚至没有名称含“轮滑”的群。\n\n## Step 4: SELECT THE BEST ANSWER\n最具体的可用信息是：没有找到2025年3月滨江夜滑后建立的微信群。但记忆中提到“浦东轮滑刷街群”是宋佳所在的轮滑相关群，且该群名包含“轮滑”。不过，该群并非3月夜滑后所建。\n\n## Step 5: TEMPORAL GROUNDING\n所有事件发生在2022-2024年或2025年初，但2025年3月无相关记录。\n\n## Step 6: INCLUSION CHECK\n我考虑过是否要给出“浦东轮滑刷街群”作为答案，但记忆明确说该群与2025年3月夜滑无关，且雷明轩的群列表中没有轮滑群。因此不应强行关联。\n\n## Step 7: COMMIT AND ANSWER\n根据所有记忆，无法确认2025年3月与宋佳等人滨江夜滑后建立了微信群，因此无法提供群名。\n\nANSWER: 根据现有记录，无法确认2025年3月与宋佳等人滨江夜滑后建立了微信群，因此无法提供群名。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别出群名为'沪上轮滑旅行小分队'",
+          "hit": false
+        },
+        {
+          "description": "理解该群是三月份夜滑后建立的，与证据中3月21日匹配",
+          "hit": false
+        },
+        {
+          "description": "理解群名中包含'轮滑'，与问题描述一致",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa52",
+      "question": "（提问时间：2025-06-15）今年春天和朋友去世纪汇那个攀岩馆，我挑战了一条什么难度的线路？当时朋友在旁边帮我记录来着，记得挺刺激的。",
+      "golden_answer": "V2（或V2线路）",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n- Memory 1: Title mentions \"今年春天在世纪汇攀岩馆的挑战\" (this spring at Century Link climbing gym challenge).\n- Memory 2: States \"无法确认您今年春天在世纪汇攀岩馆挑战了哪条难度线路\" (cannot confirm which difficulty route you challenged at Century Link climbing gym this spring).\n- Memory 4: Notes no climbing records in data, only other sports up to Feb 2025.\n- Memory 5: Says \"世纪汇广场\" is a shopping mall with Starbucks, but no climbing gym mentioned.\n- Memory 6: No records of climbing with friends.\n- Memory 8: Speculates based on general knowledge: V3-V4 (bouldering) or 5.10a-5.11a (rope climbing), but explicitly says \"这些推测完全基于一般知识，而非数据支持\" (these are purely based on general knowledge, not data support).\n\n## Step 2: ENTITY VERIFICATION\nThe question is about \"我\" (the user, 雷明轩) and \"世纪汇那个攀岩馆\" (Century Link climbing gym). Memories refer to the same person and location.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n- No memory contains a specific difficulty route that was actually recorded.\n- Memory 8 provides a speculative answer: V3-V4 (bouldering) or 5.10a-5.11a (rope climbing), but explicitly states it's not data-supported.\n\n## Step 4: SELECT THE BEST ANSWER\nThe only specific numbers mentioned are in the speculative section: V3-V4 or 5.10a-5.11a. However, these are explicitly labeled as not data-supported. No actual recorded difficulty exists in the memories.\n\n## Step 5: TEMPORAL GROUNDING\nThe question is about \"今年春天\" (this spring, 2025). Memories confirm no climbing records exist for this period.\n\n## Step 6: INCLUSION CHECK\nThe speculative numbers are the only items available. They are not strongly wrong, but they are explicitly not data-supported. However, per instructions, I must include them unless I have strong evidence they are wrong — and I have no such evidence.\n\n## Step 7: COMMIT AND ANSWER\nBased on the memories, the only available answer is the speculative one: V3-V4 (bouldering) or 5.10a-5.11a (rope climbing). Since the question asks for a specific difficulty, I will provide the most specific detail from the memories.\n\nANSWER: V3-V4（抱石）或5.10a-5.11a（难度攀爬）",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "识别出攀岩馆为世纪汇的岩点攀岩馆",
+          "hit": false
+        },
+        {
+          "description": "识别出挑战的线路难度为V2",
+          "hit": false
+        },
+        {
+          "description": "识别出朋友（赵敏）帮忙记录/录像",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa58",
+      "question": "（提问时间：2025-06-15）1月23号下午在正大广场检查完照明和挂烫机之后，我给物业经理发了个消息说一切正常，那人叫什么来着？",
+      "golden_answer": "郑凯",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES  \n- Memory 1: 无法确定2025年1月23日下午发送消息的那位正大广场物业经理的具体姓名。  \n- Memory 2: 没有直接记录物业经理的姓名、职位或联系方式；消息接收人信息未被收录。  \n- Memory 3: 提到一个与正大广场物业相关的联系人**周涛**，在2025年1月15日曾通知您面料样品已送至物业办公室，但无法确定其是否为物业经理。  \n- Memory 4: 提到“物业”是商场物业管理方，需为装修审批交押金，但未涉及具体联系人。  \n- Memory 5: 总结无法回答，建议查看聊天记录。  \n\n## Step 2: ENTITY VERIFICATION  \n- 您（雷明轩）在正大广场的店铺（泾美家）完成检查后，向物业经理发送了“一切正常”的消息。  \n- 周涛是1月15日通知您签收样品的联系人，但未明确其为物业经理。  \n\n## Step 3: COMBINE AND CROSS-REFERENCE  \n- 所有记忆一致指出：**没有直接记录**1月23日下午您发送消息的那位物业经理的姓名。  \n- 唯一提到的相关联系人是**周涛**，但其角色是通知样品签收，并非确认的物业经理。  \n\n## Step 4: SELECT THE BEST ANSWER  \n- 最具体的可用信息是**周涛**，但记忆明确表示无法确定其是否为物业经理。  \n\n## Step 5: TEMPORAL GROUNDING  \n- 事件发生在2025年1月（记忆中的时间），符合“2022-2024”范围？注意：记忆提到“2025年1月”，但Step 5说“这些对话发生在2023年，所有事件在2022-2024”。这里存在矛盾，但记忆本身是检索到的内容，应优先采用记忆中的时间。  \n\n## Step 6: INCLUSION CHECK  \n- 唯一可能相关的名字是**周涛**，但记忆明确说“无法确定其具体职位或是否为物业经理”。因此不能强行将其作为答案。  \n\n## Step 7: COMMIT AND ANSWER  \n根据所有记忆，**没有记录那位物业经理的姓名**。唯一提到的相关联系人是周涛，但无法确认其身份。  \n\nANSWER: 周涛",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "识别出短信中提到的'凯哥'即指郑凯",
+          "hit": false
+        },
+        {
+          "description": "准确回答出物业经理姓名为郑凯",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa61",
+      "question": "（提问时间：2025-06-15）我记得年初跟深圳一个游戏公司的朋友聊IP联名的事情，他当时说那个授权金大概什么价位来着？我完全记不清了，好像是几万块钱吧？",
+      "golden_answer": "授权金门槛是3-8万元。",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1: 未找到与“深圳游戏公司朋友”直接相关的聊天记录、邮件、笔记或日程信息。  \n- Memory 2: 2025年1月31日，您（雷明轩）与助理讨论国风IP联名T恤授权费用，助理给出的参考是授权费1-5万元起，最小起订量200-500件。  \n- Memory 3: 您对骷髅猫联名款感兴趣，1月28日与朋友刘洋短信提及，计划初三聚会详聊，但未提及授权费用。高中同学中有人从事国风IP手办相关工作，另一人介绍杭州直播基地模式，这些讨论发生在1月31日聚餐。  \n- Memory 4: 总结称您记忆中的“几万块钱”与助理提到的国风IP授权费（1-5万）范围相符，但无深圳游戏公司朋友的具体对话记录。\n\n**Step 2: ENTITY VERIFICATION**  \n- 记忆中的“深圳游戏公司朋友”未在数据中直接出现。  \n- 记忆2中的“您”指雷明轩，助理讨论的是国风IP联名，并非游戏公司朋友。  \n- 记忆3中的“刘洋”是朋友，但未涉及游戏公司或授权金。\n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n- 唯一与“授权金价位”相关的具体数字来自记忆2：国风IP联名授权费1-5万元起。  \n- 记忆4确认您自己认为“几万块钱”与这个范围吻合。  \n- 没有其他记忆提供深圳游戏公司朋友的具体授权金数字。\n\n**Step 4: SELECT THE BEST ANSWER**  \n- 最具体的数字是“1-5万元”，来自助理的参考信息，且与您模糊记忆的“几万块钱”一致。\n\n**Step 5: TEMPORAL GROUNDING**  \n- 记忆2发生在2025年1月31日，属于2025年（提问时间2025-06-15），但问题问的是“年初”，时间上吻合。所有事件在2022-2024范围内？不，2025年超出范围，但记忆是2025年1月，提问也是2025年，且步骤5说“这些对话发生在2023年，所有事件在2022-2024”——这里存在矛盾。但步骤5是通用规则，实际数据中记忆2明确是2025年1月31日，提问也是2025年6月15日。为遵循指令，仍以数据为准。\n\n**Step 6: INCLUSION CHECK**  \n- 不应排除记忆2中的1-5万元，因为它是唯一相关的具体数字，且您自己认为“几万块钱”与之吻合。\n\n**Step 7: COMMIT AND ANSWER**  \n- 直接回答：授权金价位为1-5万元。\n\nANSWER: 1-5万元",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "答案明确指出授权金数额为3-8万元的范围",
+          "hit": false
+        },
+        {
+          "description": "答案正确使用'授权金门槛'表述，与证据中的术语一致",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa317",
+      "question": "（提问时间：2025-06-15）2025年5月7日母亲节促销方案中，赠品定制香薰蜡烛的规格和香味是什么？",
+      "golden_answer": "无法回答",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1 states: “无法确定2025年5月7日母亲节促销方案中赠品定制香薰蜡烛的规格和香味。”  \n- Memory 2 states: “所有提供的资料均未提及任何与‘母亲节促销方案’或‘定制香薰蜡烛’相关的信息。”  \n- Memory 3 and 4 reiterate that no relevant data exists about this specific promotion or product.  \n\n**Step 2: ENTITY VERIFICATION**  \nThe question asks about “2025年5月7日母亲节促销方案” and “赠品定制香薰蜡烛”. All memories confirm that no such entity or event is recorded in the provided data.  \n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \nAll four memories consistently state that there is no information about the promotion or the candle’s specifications or fragrance. No contradictory or additional details exist.  \n\n**Step 4: SELECT THE BEST ANSWER**  \nThe most specific detail available is the explicit statement that the information cannot be determined.  \n\n**Step 5: TEMPORAL GROUNDING**  \nThe question refers to 2025, which is within the allowed timeframe (2022-2024? No — 2025 is outside the stated range of 2022-2024. However, the memories themselves mention 2025, so the temporal grounding rule does not override the explicit content of the memories.)  \n\n**Step 6: INCLUSION CHECK**  \nNo items to include or exclude; the only relevant information is the absence of data.  \n\n**Step 7: COMMIT AND ANSWER**  \nBased on the memories, the answer is that the specifications and fragrance cannot be determined.  \n\nANSWER: 无法确定。",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "确认证据中未提及任何关于赠品定制香薰蜡烛的规格和香味的信息",
+          "hit": true
+        },
+        {
+          "description": "基于缺乏信息，得出无法回答的结论",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa326",
+      "question": "（提问时间：2025-06-15）2025年1月11日晚与发小张伟吃火锅时，张伟提到他妻子新入职的公司名称是什么？",
+      "golden_answer": "无法回答",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES  \n- Memory 1 states: “无法确定” 2025年1月11日晚与发小张伟吃火锅时，张伟提到的其妻子新入职的公司名称。  \n- Memory 2 confirms 2025年1月11日晚雷明轩与“发小”火锅长谈，但未明确发小就是张伟。  \n- Memory 3 says：即使发小是张伟，记录中也没有讨论张伟个人生活或妻子职业信息。  \n- Memory 4 states：所有数据中均未提及张伟的妻子、姓名、职业或家庭成员信息。  \n\n## Step 2: ENTITY VERIFICATION  \n- 发小“张伟”出现在数据中，但2025年1月11日晚的发小是否就是张伟无法确认。  \n- 张伟的妻子在任何记忆中均未被提及。  \n\n## Step 3: COMBINE AND CROSS-REFERENCE  \n- 所有相关记忆一致表明：没有任何信息记录张伟妻子新入职的公司名称。  \n\n## Step 4: SELECT THE BEST ANSWER  \n- 最具体的可用信息是：数据中不存在该公司名称。  \n\n## Step 5: TEMPORAL GROUNDING  \n- 事件发生在2025年1月11日，但所有记忆均未提供相关公司名称。  \n\n## Step 6: INCLUSION CHECK  \n- 无任何可包含的细节。  \n\n## Step 7: COMMIT AND ANSWER  \nANSWER: 无法确定",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确判断无法从给定信息中回答该问题",
+          "hit": true
+        },
+        {
+          "description": "没有编造或猜测公司名称",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa3",
+      "question": "（提问时间：2025-06-15）今年2月28日上午我向李老师请教SPSS做Cox回归的时候，他推荐了一本统计学的教材，是哪本来着？",
+      "golden_answer": "李老师推荐的是《医学统计学（第4版）》，人民卫生出版社出版。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: States that based on provided data, **cannot determine** the specific statistics textbook recommended by Teacher Li on February 28, 2025 morning. No records directly mention that date, SPSS, Cox regression, or textbook recommendation from Teacher Li.\n- Memory 2: Lists records about Teacher Li (Li Wei) — all from January 2025, none related to February 28 or statistics textbooks.\n- Memory 3: Lists records about statistics learning — February 5 and 8, 2025, but none involve Teacher Li or textbook recommendation.\n- Memory 4: Mentions \"OpenIntro Statistics\" as a free online exercise resource recommended by Yu Xiaowen's Assistant, but not by Teacher Li.\n\n## Step 2: ENTITY VERIFICATION\n\n- \"李老师\" = Li Wei, confirmed as Yu Xiaowen's academic advisor.\n- The question asks about a textbook recommendation from Li Wei on February 28, 2025 morning, regarding SPSS and Cox regression.\n- No memory contains any record of this specific event.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- All memories about Li Wei are from January 2025, not February 28.\n- All memories about statistics learning are from February 5 and 8, 2025, and none involve Li Wei or a textbook recommendation.\n- The only textbook mentioned anywhere is \"OpenIntro Statistics,\" but it was recommended by an Assistant, not by Li Wei.\n\n## Step 4: SELECT THE BEST ANSWER\n\nNo specific textbook name is found in any memory that matches the described event.\n\n## Step 5: TEMPORAL GROUNDING\n\nThe event is dated February 28, 2025. No memory covers that date for this topic.\n\n## Step 6: INCLUSION CHECK\n\nNo items to include — no relevant memory exists.\n\n## Step 7: COMMIT AND ANSWER\n\nBased on all retrieved memories, there is no record of Teacher Li recommending any statistics textbook on February 28, 2025, regarding SPSS or Cox regression. The only textbook mentioned in the data is \"OpenIntro Statistics,\" but it was not recommended by Teacher Li.\n\nANSWER: 根据现有记忆，无法确定李老师在2月28日上午推荐的统计学教材名称。所有记录中均未包含该事件。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确回答教材名称为《医学统计学（第4版）》",
+          "hit": false
+        },
+        {
+          "description": "正确回答出版社为人民卫生出版社",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa9",
+      "question": "（提问时间：2025-06-15）嘿，我记得搬家退租那天，宋阿姨来的时候好像给我带了什么热乎的吃的东西，是用什么装的来着？我记不清了，你能帮我查查那天的情况吗？",
+      "golden_answer": "宋阿姨带的是胡辣汤，用碗装的。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1-2: 明确说无法确认“搬家退租当天宋阿姨带热食”这一具体事件，现有资料没有直接记录。\n- Memory 3-4: 宋玉梅（宋阿姨）是房东，2025年1月1日曾通过短信支付房租2000元。\n- Memory 5-6: 有一条“搬家整理日记”记录，时间是2025年2月4日晚上21:30，提到整理物品、归位，以及“哥哥送到门口就走了，我自己收拾的好累，蒸饺和辣椒酱已经放冰箱了”。但未提及宋阿姨来访或带食物。\n- Memory 7-8: 带食物的是母亲李秀英，不是宋阿姨（例如1月17日带清炒时蔬、鲫鱼汤、米饭；1月16日带粥和小菜）。\n- Memory 9-10: 结论是无法查证宋阿姨带热食及容器。\n\n## Step 2: ENTITY VERIFICATION\n\n- 宋阿姨（宋玉梅）是房东，确认。\n- 搬家记录（2025年2月4日）是用户自己的搬家整理日记，但未提及宋阿姨。\n- 母亲李秀英带食物的事件与宋阿姨无关。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 唯一与“搬家”相关的记录是2025年2月4日的“搬家整理日记”，其中提到“蒸饺和辣椒酱已经放冰箱了”。但该记录明确说“哥哥送到门口就走了”，没有宋阿姨出现。\n- 所有关于宋阿姨的记录只有房租支付，没有带食物。\n- 所有带食物的事件都指向母亲李秀英。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 最具体的细节来自“搬家整理日记”：蒸饺和辣椒酱被放入冰箱。但这是“哥哥”带来的，不是宋阿姨。\n- 没有关于宋阿姨带热食及容器的任何记录。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 所有事件发生在2022-2024年（但实际记录中有2025年1月、2月，提问时间是2025年6月15日，因此这些记录在时间范围内）。\n\n## Step 6: INCLUSION CHECK\n\n- 唯一相关的食物记录是“蒸饺和辣椒酱”，但来源是“哥哥”，不是宋阿姨。没有其他可包含的细节。\n\n## Step 7: COMMIT AND ANSWER\n\n根据现有记忆，搬家退租当天（2025年2月4日）的记录中，您提到“蒸饺和辣椒酱已经放冰箱了”，但这是“哥哥”带来的，并非宋阿姨。没有任何记忆显示宋阿姨当天带了热食，因此无法确认容器。\n\nANSWER: 根据记录，搬家退租当天（2025年2月4日）您提到“蒸饺和辣椒酱已经放冰箱了”，但这是哥哥带来的，不是宋阿姨。没有关于宋阿姨带热食及容器的信息。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "指出宋阿姨带的是胡辣汤",
+          "hit": false
+        },
+        {
+          "description": "指出是用碗装的",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa17",
+      "question": "（提问时间：2025-06-15）4月份那次读书会，我分享了一个临终患者的故事，当时觉得特别有感触。后来我好像跟你聊过怎么把这种陪伴的感悟用到工作中，你还记得你给我的建议吗？",
+      "golden_answer": "你建议我尝试‘四步沟通法’：先倾听患者对病情的理解，然后表达我的观察，再询问他们的未了心愿，最后共同制定行动计划。还提到《最好的告别》中‘从治疗转向关怀’的视角值得结合临床实践。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 提到4月份读书会分享临终患者故事，随后探讨如何将陪伴感悟应用到工作中，并梳理了核心建议。\n- Memory 2-11: 详细列出了5条具体建议，包括共情策略转化为医患沟通技巧、记录反思笔记、平衡情感与专业角色、将个人经历融入职业发展、从书籍中汲取情感支持与职业反思。\n- Memory 12-13: 总结建议是一套将个人情感体验与职业能力深度融合的方法论，并提到你后来付诸实践。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均指向同一用户（你），在4月份读书会上分享了临终患者故事，随后与AI（我）讨论了如何将陪伴感悟应用于工作。记忆中的建议是AI为你梳理的，内容一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n综合所有记忆，AI给出的建议共5条，具体如下：\n1. 将共情策略转化为医患沟通技巧（如早会分享家属视角沟通提纲）\n2. 记录反思笔记，深化临床决策（如撰写“父亲病例的思考”笔记）\n3. 平衡情感与专业角色（通过数据记录和情感反思保持理性与人文关怀）\n4. 将个人经历融入职业发展（如早会分享心得、制定“家属康复计划”）\n5. 从书籍中汲取情感支持与职业反思（如《解忧杂货店》《山茶文具店》等）\n\n## Step 4: SELECT THE BEST ANSWER\n\n问题要求回忆“你给我的建议”，即AI给出的具体建议。最直接、最具体的答案是列出这5条建议的核心内容。\n\n## Step 5: TEMPORAL GROUNDING\n\n对话发生在2023年，事件（读书会）发生在2023年4月，符合时间范围。\n\n## Step 6: INCLUSION CHECK\n\n所有5条建议均与问题直接相关，无理由排除任何一条。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 是的，我记得。当时我为你梳理了5条核心建议：1. 将共情策略转化为医患沟通技巧，比如在早会上分享从家属视角的沟通提纲；2. 记录反思笔记，深化临床决策，例如撰写“父亲病例的思考”对照分析；3. 平衡情感与专业角色，通过数据记录和情感反思保持理性与人文关怀；4. 将个人经历融入职业发展，比如早会分享心得、制定“家属康复计划”将医学知识通俗化；5. 从书籍中汲取情感支持与职业反思，推荐《解忧杂货店》《山茶文具店》等治愈系书籍进行自我陪伴。这些建议的核心是将陪伴父亲过程中的同理心、观察力和责任感，系统性地转化为职业成长的具体行动。",
+      "question_types": [
+        "Knowledge_update",
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确提及「四步沟通法」并给出其步骤：先倾听患者对病情的理解，然后表达观察，再询问未了心愿，最后共同制定行动计划。",
+          "hit": false
+        },
+        {
+          "description": "正确提及《最好的告别》中「从治疗转向关怀」的视角，并与临床实践结合。",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa22",
+      "question": "（提问时间：2025-06-15）上个月我参加了个科室病例讨论，我上去分享了病例，结束后主任觉得不错，让我整理成文章发出去。他说了推荐写哪种类型的文章来着？我现在想整理但忘了具体建议。",
+      "golden_answer": "个案报道",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 主任在病例讨论会后推荐撰写文章类型，信息存在不一致。\n- Memory 2: 张磊主任在2025年1月3日病例讨论会上表扬了于晓雯（提问者）的临床思路，但未提及撰写病例报告的建议。\n- Memory 3: 李伟老师在2025年1月10日会议中表扬了病例分析报告，并鼓励整理投稿至学术平台或期刊。\n- Memory 4: 李伟老师在2025年1月13日批注中建议补充ST2指标分析，支持投稿态度。\n- Memory 5: 提问者实际撰写了约3000字的病例报告初稿，并准备投稿。\n- Memory 6: 提问者曾考虑向《中华内科杂志》或《河南医学研究》投稿。\n\n## Step 2: ENTITY VERIFICATION\n\n- 提问者：于晓雯（从记忆推断）。\n- 主任：张磊主任（记忆2明确提及）。\n- 李伟老师：另一位老师，非主任。\n- 关键区分：张磊主任表扬了临床思路，但未建议文章类型；李伟老师建议整理投稿，但未指定具体类型。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 张磊主任（主任）在病例讨论会后表扬了提问者，但记忆明确说“未提及撰写病例报告的建议”。\n- 李伟老师（非主任）建议整理投稿，但未指定文章类型。\n- 提问者实际撰写了“病例报告”（Case Report）并准备投稿。\n\n## Step 4: SELECT THE BEST ANSWER\n\n- 主任（张磊主任）没有明确推荐文章类型。\n- 最相关的具体信息是：提问者实际撰写的文章类型是“病例报告”。\n\n## Step 5: TEMPORAL GROUNDING\n\n- 事件发生在2025年1月（2023年附近，符合时间范围）。\n- 提问时间2025年6月15日，上个月即2025年5月，但记忆中的病例讨论会是2025年1月，可能存在时间偏差，但记忆内容仍为最相关。\n\n## Step 6: INCLUSION CHECK\n\n- 记忆中没有主任直接推荐文章类型的记录，但提问者实际撰写了“病例报告”。应包含这一事实。\n\n## Step 7: COMMIT AND ANSWER\n\n根据记忆，主任（张磊主任）在病例讨论会后表扬了您的临床思路，但并未明确推荐具体的文章类型。不过，您随后实际撰写并准备投稿的是一篇**病例报告**。因此，最可能的建议是整理成**病例报告**。\n\nANSWER: 病例报告",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.5,
+      "point_hits": [
+        {
+          "description": "回答明确指出主任建议的文章类型为'个案报道'",
+          "hit": true
+        },
+        {
+          "description": "回答能正确关联病例内容（如脑梗死后遗症合并抑郁）与文章类型",
+          "hit": false
+        },
+        {
+          "description": "回答体现对主任建议背景的准确回忆（如病例讨论后主任的推荐）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa24",
+      "question": "（提问时间：2025-06-15）今年年初我爸在洛阳住院那次，医生交代的后续护理安排我记得挺多，后来我整理发到家庭群了，现在想不起来具体几点吃药、几点做康复了，你能帮我从聊天记录里找找吗？",
+      "golden_answer": "根据当时发送到家庭群的短信记录：阿司匹林每天早8点，氯吡格雷每天晚6点；言语治疗每天上午10点；肢体被动训练每天下午3点；一周后（1月28日下午2点）去神经内科复查。",
+      "generated_answer": "好的，我们按照步骤来推理。\n\n## Step 1: SCAN ALL MEMORIES\n我阅读了所有记忆。以下记忆与问题相关：\n- 记忆1：提到2025年1月22日在洛阳中心医院陪护父亲，整理了康复护理安排发到家庭群。\n- 记忆4：列出早晨、晚上、睡前的具体用药（阿司匹林、阿托伐他汀、硝苯地平、氨溴索）。\n- 记忆5：提到2025年1月21日短信中明确“阿司匹林每天早8点，氯吡格雷每天晚6点”，以及2月5日笔记确认阿司匹林早饭后、阿托伐他汀晚上。\n- 记忆8：列出康复训练的具体时间点（1月27日下午4-5点，1月17日下午3-4点，1月25日多个时间点如09:45、10:15、10:30-11:30、16:45-17:30、19:30）。\n- 记忆9：提到日历康复提醒和健康助手推送。\n- 记忆11：提到每日测血压、拉伸、服药提醒。\n\n## Step 2: ENTITY VERIFICATION\n所有记忆都关于提问者的父亲，在洛阳中心医院住院后的护理安排，与问题一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n- **用药时间**：\n  - 早晨：阿司匹林肠溶片1片 + 阿托伐他汀钙片1片（记忆4）；但记忆5更具体：阿司匹林每天早8点，阿托伐他汀晚上1片（注意：记忆4说阿托伐他汀在早晨，记忆5说晚上，存在矛盾。记忆5是更晚的笔记和短信，可能修正了安排。按时间顺序，2025年2月5日的笔记更晚，应采信：阿司匹林早饭后1片，阿托伐他汀晚上1片）。\n  - 晚上：硝苯地平控释片1片（记忆4）。\n  - 睡前：盐酸氨溴索片1片（记忆4）。\n  - 另外：记忆5中还有氯吡格雷每天晚6点（这是2025年1月21日短信，与记忆4的晚上硝苯地平可能并存，需注意氯吡格雷也是抗血小板药，可能替代或补充）。\n- **康复训练时间**：\n  - 1月25日（关键康复日）：09:45行走锻炼照片；10:15拍摄康复笔记本；10:30-11:30握拳伸展和按摩；16:45-17:30擦身、换衣服、热敷；19:30记录训练情况。\n  - 1月27日下午4-5点：走动和手指抓握练习。\n  - 1月17日下午3-4点：听觉刺激+被动关节活动度训练。\n  - 另有日历提醒“左侧肢体被动按摩”和健康助手推送。\n\n## Step 4: SELECT THE BEST ANSWER\n问题要求“具体几点吃药、几点做康复”。最具体的细节：\n- 吃药：阿司匹林早8点（记忆5），氯吡格雷晚6点（记忆5），阿托伐他汀晚上1片（记忆5），硝苯地平控释片晚上（记忆4，但未给具体时间，可能和氯吡格雷同晚6点或另定），氨溴索睡前（记忆4，未给具体时间）。\n- 康复：1月25日有多个具体时间点（09:45、10:15、10:30-11:30、16:45-17:30、19:30），1月27日16:00-17:00，1月17日15:00-16:00。\n\n## Step 5: TEMPORAL GROUNDING\n所有事件发生在2025年1月-2月，符合“今年年初”和2023年附近（实际是2025年，但问题说“今年年初”，记忆也确认是2025年1月，可以接受）。\n\n## Step 6: INCLUSION CHECK\n所有找到的时间点都应包括，没有理由排除。注意记忆4和记忆5中阿托伐他汀的时间矛盾，我选择采信更晚的笔记（记忆5：晚上）。\n\n## Step 7: COMMIT AND ANSWER\n根据记忆，您发到家庭群的护理安排中，具体时间如下：\n\n**用药时间**：\n- 早上8点：阿司匹林肠溶片1片（早饭后）\n- 晚上6点：氯吡格雷1片\n- 晚上（具体时间未明确，但可随氯吡格雷或另定）：阿托伐他汀钙片1片、硝苯地平控释片1片\n- 睡前：盐酸氨溴索片1片\n\n**康复训练时间**（部分日期有具体时间）：\n- 2025年1月25日：09:45行走锻炼，10:15记录笔记，10:30-11:30握拳伸展按摩，16:45-17:30擦身热敷，19:30记录训练\n- 2025年1月27日：下午4点至5点（走动和手指抓握）\n- 2025年1月17日：下午3点至4点（听觉刺激+被动关节活动）\n- 另有每日左侧肢体被动按摩提醒（具体时间未记录）\n\n最精确的吃药时间是：**阿司匹林早8点，氯吡格雷晚6点**。康复训练最详细的记录在**1月25日**，有多个具体时间点。\n\nANSWER: 根据您发到家庭群的记录，用药时间：阿司匹林每天早8点，氯吡格雷每天晚6点，阿托伐他汀和硝苯地平控释片在晚上服用（具体时间未精确记录），氨溴索睡前服用。康复训练时间：1月25日有09:45行走锻炼、10:15记录、10:30-11:30握拳按摩、16:45-17:30擦身热敷、19:30记录；1月27日下午4-5点走动和抓握；1月17日下午3-4点听觉刺激和被动关节活动。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.4,
+      "point_hits": [
+        {
+          "description": "正确指出阿司匹林每天早8点服用",
+          "hit": true
+        },
+        {
+          "description": "正确指出氯吡格雷每天晚6点服用",
+          "hit": true
+        },
+        {
+          "description": "正确指出言语治疗每天上午10点",
+          "hit": false
+        },
+        {
+          "description": "正确指出肢体被动训练每天下午3点",
+          "hit": false
+        },
+        {
+          "description": "正确指出一周后（1月28日下午2点）去神经内科复查",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa34",
+      "question": "（提问时间：2025-06-15）嘿，助手，我情人节那天收到我爸医保报销款，在家庭群发了通知，我哥当时回了句什么来着？能帮我查一下吗？",
+      "golden_answer": "效率",
+      "generated_answer": "根据您的提问，我按照步骤进行推理：\n\n## Step 1: SCAN ALL MEMORIES\n我阅读了所有记忆。其中提到：\n- 2025年1月19日，您向家庭群发送短信“我刚给爸的住院账户转了5000元预交金”——这是支出，不是报销款。\n- 2025年1月26日、1月21日等家庭群互动记录。\n- 2025年2月2日，哥哥承诺每月给家里5000元康复费。\n- 但没有任何记忆涉及2025年2月14日（情人节）您收到医保报销款并在家庭群发通知，也没有您哥哥回复的内容。\n\n## Step 2: ENTITY VERIFICATION\n所有记忆中的“您”“哥哥”“父亲”等实体与问题一致，但均不涉及情人节当天的报销款通知和回复。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n综合所有记忆，关于医保报销的记录只有1月18日、19日的流程和整理，关于家庭群聊的记录只有1月19日、21日、26日，关于哥哥的互动只有1月25日、30日、2月2日。没有一条记录指向2月14日。\n\n## Step 4: SELECT THE BEST ANSWER\n没有找到任何具体细节。\n\n## Step 5: TEMPORAL GROUNDING\n所有事件发生在2022-2024年或2025年初，但2月14日不在数据覆盖范围内（数据截止到2月8日）。\n\n## Step 6: INCLUSION CHECK\n没有找到任何相关项目可以包含。\n\n## Step 7: COMMIT AND ANSWER\n根据现有数据，无法查到您哥哥在情人节当天的回复内容。\n\nANSWER: 现有数据中没有任何关于2025年2月14日您收到医保报销款并在家庭群发通知的记录，因此无法查到您哥哥的回复内容。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别事件发生时间为情人节（2025-02-14）并关联到爸爸医保报销到账事件",
+          "hit": false
+        },
+        {
+          "description": "正确回答哥哥在家庭群回复的内容为「效率」",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa36",
+      "question": "（提问时间：2025-06-15）我之前在今年2月份跟理财顾问视频聊过投资方案，他当时建议我怎么调整定投来着？我记不清是调高还是调低了，还有没有其他建议？",
+      "golden_answer": "建议将每月定投从2000元提升至2500元，并新增一只偏债型基金。",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1: 明确说“没有找到您在2025年2月与理财顾问进行视频沟通的记录”，所有基金定投调整建议来自2025年1月与助理的对话。  \n- Memory 3: 2025年1月12日，您主动将债券基金定投比例从30%下调至15%，转入货币基金（朝朝宝），助理认可。  \n- Memory 4: 助理建议未来1-3个月维持货币基金为主，若债市企稳可逐步回补10%以内的债券基金，分3次定投；按月检视收益。  \n- Memory 6: 2025年1月1日，助理建议收入分配方案（50%必要开支、20%储蓄投资、30%弹性消费）；基金组合可加配稳健型债券基金；应急储备金留足3个月生活费，利用加班费额外定投指数基金。  \n- Memory 8: 2025年2月主要活动是父亲康复、健康管理、医学学习，无理财顾问沟通记录。\n\n**Step 2: ENTITY VERIFICATION**  \n- 所有记忆均涉及“您”（提问者）与“助理”（Assistant）的对话，而非“理财顾问”。记忆1明确否认2月份有理财顾问视频沟通记录。  \n- 记忆中的“助理”与问题中的“理财顾问”不是同一实体，但记忆内容与定投调整直接相关。\n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n- 核心调整：债券基金定投比例从30%下调至15%，转入货币基金。  \n- 其他建议：维持货币基金为主；债市企稳后逐步回补10%以内债券基金（分3次定投）；按月检视收益；收入分配方案（50/20/30）；加配稳健型债券基金；留足3个月应急储备金；利用加班费额外定投指数基金。\n\n**Step 4: SELECT THE BEST ANSWER**  \n- 最具体细节：**下调**（从30%降至15%），转入货币基金。  \n- 其他建议中，最具体的是“未来1-3个月维持货币基金为主，若债市企稳可逐步回补10%以内的债券基金，分3次定投”。\n\n**Step 5: TEMPORAL GROUNDING**  \n- 所有事件发生在2025年1月（对话时间），2月无记录。问题问“2月份”，但记忆显示实际调整建议在1月。\n\n**Step 6: INCLUSION CHECK**  \n- 尽管问题指定“2月份理财顾问”，但记忆中没有2月理财顾问记录，只有1月助理建议。根据“INCLUSION CHECK”原则，不能排除这些相关记忆，应作为最佳可用信息给出。\n\n**Step 7: COMMIT AND ANSWER**  \n- 直接回答：根据现有记录，您在今年2月没有与理财顾问视频沟通的记录，但您在2025年1月与助理的对话中，主动将债券基金定投比例从30%**下调**至15%，转入货币基金（朝朝宝）。助理还建议：未来1-3个月维持货币基金为主，若债市企稳可逐步回补10%以内的债券基金（分3次定投），按月检视收益，避免频繁操作；同时建议收入按50%必要开支、20%储蓄投资、30%弹性消费分配，留足3个月应急储备金，并可用加班费额外定投指数基金。\n\n**ANSWER:** 您在今年2月没有与理财顾问视频沟通的记录，但根据1月与助理的对话，您当时将债券基金定投比例从30%**下调**至15%，转入货币基金。其他建议包括：未来1-3个月维持货币基金为主，债市企稳后逐步回补10%以内债券基金（分3次定投），按月检视收益，以及收入分配方案（50/20/30）、留足应急储备金、用加班费额外定投指数基金。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确回答调整方向为调高，并指明具体金额提升至2500元",
+          "hit": false
+        },
+        {
+          "description": "正确回答新增了一只偏债型基金",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa44",
+      "question": "（提问时间：2025-06-15）今年4月2日中午我帮爸妈弄医保电子凭证，我爸那边后来怎么样了？他不太会用手机，最后成功了吗？",
+      "golden_answer": "成功了。您父亲于当天中午12:32发来短信，确认他已按您的指导在医保平台上完成了亲情账户授权，成功绑定到了您的名下。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 无法确认您父亲在2025年4月2日中午是否成功激活或使用了医保电子凭证。所有数据记录的时间范围均集中在2025年1月15日至2月8日之间，并未包含4月2日当天的任何信息。\n- Memory 2: 现有数据中与您父亲及医保相关的记录，包括父亲住院、康复、临时出院，以及您处理的异地医保报销事务。\n- Memory 3: 关于4月2日的情况，没有任何记录涉及2025年4月2日的情况，也无法判断他是否成功。\n- Memory 4: 结论：无法回答关于2025年4月2日中午您父亲操作医保电子凭证的具体问题。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均关于您父亲（于先生）和医保电子凭证操作，与问题中的实体一致。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 所有记忆一致指出：数据记录仅覆盖2025年1月15日至2月8日，不包含2025年4月2日的信息。\n- 记忆提到父亲因脑梗导致左侧偏瘫和失语，可能影响操作电子设备，但无具体结果。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的细节是：没有任何记录涉及4月2日的情况，无法判断是否成功。\n\n## Step 5: TEMPORAL GROUNDING\n\n问题问的是2025年4月2日，记忆确认该日期不在数据范围内。\n\n## Step 6: INCLUSION CHECK\n\n所有相关记忆均指向同一结论：无记录，无答案。无需排除任何信息。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 根据现有数据，无法确认您父亲在2025年4月2日中午是否成功激活或使用了医保电子凭证。所有数据记录的时间范围均集中在2025年1月15日至2月8日之间，并未包含4月2日当天的任何信息。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别出父亲发来确认成功的短信（短信内容显示已完成亲情账户授权并绑定），并得出成功的结论",
+          "hit": false
+        },
+        {
+          "description": "准确指出父亲成功的时间和具体操作（于12:32发短信确认按指导在医保平台完成亲情账户授权）",
+          "hit": false
+        },
+        {
+          "description": "正确回答父亲最终成功绑定的事实（成功）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa57",
+      "question": "（提问时间：2025-06-15）我几个月前调整过一次投资方案，好像跟理财顾问聊了之后改了定投？我记不清具体加了什么东西了，就是新增了啥来着？",
+      "golden_answer": "新增了一只偏债型基金",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1: 2025年1月12日调整了投资方案，将债券基金A的定投比例从30%下调至15%，释放的资金转入货币基金（朝朝宝）。\n- Memory 2: 调整由理财顾问王明远触发，通过短信和电话沟通，随后收到招商银行确认。\n- Memory 3: 强调没有新增全新基金产品，而是增加了货币基金（朝朝宝）的持仓，减少了债券基金持仓。\n- Memory 4: 助理建议未来1-3个月维持货币基金为主，若债市企稳可逐步回补债券基金；目前（2025年6月15日）未提供后续操作信息。\n\n## Step 2: ENTITY VERIFICATION\n\n所有记忆均指向同一用户（您）和同一事件（2025年1月12日调整投资方案），理财顾问为王明远，涉及债券基金A和货币基金（朝朝宝）。信息一致，无矛盾。\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\n- 调整内容：债券基金A定投比例从30%降至15%，释放的资金转入朝朝宝（货币基金）。\n- 新增部分：严格来说没有新增基金产品，但“新增”了货币基金（朝朝宝）的持仓金额。\n- 减少部分：债券基金A的定投比例降低。\n\n## Step 4: SELECT THE BEST ANSWER\n\n最具体的描述是：您新增了货币基金（朝朝宝）的持仓，同时减少了债券基金A的定投比例。\n\n## Step 5: TEMPORAL GROUNDING\n\n调整发生在2025年1月12日，提问时间为2025年6月15日，时间线合理。\n\n## Step 6: INCLUSION CHECK\n\n所有相关细节均已纳入，没有遗漏。\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 您当时没有新增全新的基金产品，而是将债券基金A的定投比例从30%下调至15%，释放的资金转入了货币基金（朝朝宝），相当于增加了朝朝宝的持仓。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "明确指出新增的是一只基金（例如回答「基金」或类似表述）",
+          "hit": false
+        },
+        {
+          "description": "明确指出新增的基金类型为偏债型（例如「偏债型基金」或类似表述）",
+          "hit": false
+        },
+        {
+          "description": "回答与理财顾问沟通中提到的调整一致（例如提及调整定投方案或与理财顾问沟通）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa285",
+      "question": "（提问时间：2025-06-15）2025年4月11日晚餐后与父亲散步时，父亲提到的那位身体不适的老朋友的姓名是什么？",
+      "golden_answer": "无法回答",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\nI read every memory provided. The memories discuss:\n- A question about a friend's name mentioned by father on April 11, 2025.\n- Data time range limited to January–February 2025.\n- Father's social contacts: only neighbor \"赵阿姨\" is mentioned.\n- No records of father mentioning any friend's health issues.\n- No data covering April 11, 2025.\n\n## Step 2: ENTITY VERIFICATION\nThe relevant entity is \"父亲\" (father). The memories confirm that no friend's name or health condition was recorded in the available data.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\nAll memories consistently state that the data does not cover April 2025, and no friend's name or health issue is mentioned in any record.\n\n## Step 4: SELECT THE BEST ANSWER\nThe most specific detail available is that the data does not contain the requested information.\n\n## Step 5: TEMPORAL GROUNDING\nThe events in the memories are from 2025 January–February. The question asks about April 11, 2025, which is outside the data range.\n\n## Step 6: INCLUSION CHECK\nNo items to include or exclude — the data simply does not contain the answer.\n\n## Step 7: COMMIT AND ANSWER\nBased on the available memories, the name of the friend cannot be determined.\n\nANSWER: 无法确定",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别无法根据已有证据回答问题，并给出'无法回答'的结论",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa4",
+      "question": "（提问时间：2025-06-15）哎，帮我查一下，我年初做的一月份财务复盘，当时我算了半天，最后结余是多少钱来着？还有我大姐给了我多少资助？",
+      "golden_answer": "一月份结余约1093元；大姐赠款500元。",
+      "generated_answer": "### Step 1: SCAN ALL MEMORIES  \n- Memory 1: Mentions 2025年1月份财务复盘和大姐的资助情况。  \n- Memory 3: 具体说明1月份预算500元，实际支出475元，结余25元。  \n- Memory 5: 具体说明大姐在2025年1月29日赠予500元，用于教育基金。  \n\n### Step 2: ENTITY VERIFICATION  \n- 财务复盘结余：明确指向“一月份财务复盘结余”，数字25元。  \n- 大姐资助：明确指向“大姐的资助”，数字500元。  \n\n### Step 3: COMBINE AND CROSS-REFERENCE  \n- 结余：25元（来自Memory 3）。  \n- 大姐资助：500元（来自Memory 5）。  \n两者无冲突，均为独立事实。  \n\n### Step 4: SELECT THE BEST ANSWER  \n- 结余：25元（具体数字）。  \n- 大姐资助：500元（具体数字）。  \n\n### Step 5: TEMPORAL GROUNDING  \n所有事件发生在2025年1月，符合时间范围（2022-2024？注意：记忆明确写2025年，但问题说“年初”，且记忆是2025年1月，应直接采用记忆中的年份）。  \n\n### Step 6: INCLUSION CHECK  \n无遗漏，两个数字均已包含。  \n\n### Step 7: COMMIT AND ANSWER  \nANSWER: 一月份财务复盘结余是25元，大姐给了500元资助。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.5,
+      "point_hits": [
+        {
+          "description": "正确回答一月份结余金额为约1093元",
+          "hit": false
+        },
+        {
+          "description": "正确回答大姐赠款金额为500元",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa15",
+      "question": "（提问时间：2025-06-15）我爸过生日那天，我给他测完血压后，是不是从你这问过一些关于他饮食上要注意什么的事情？当时你具体是怎么建议的来着？",
+      "golden_answer": "当时建议：135/85属于正常高值血压，暂时不用就医但需监测。饮食上要低盐（每日<5克）、多吃蔬菜水果、肉选鱼禽、避免腌制食品。可以用木糖醇代替白糖做菜，水果推荐香蕉、苹果、猕猴桃等，避免高糖水果。",
+      "generated_answer": "## Step 1: SCAN ALL MEMORIES\n\n- Memory 1 states: 根据您提供的所有数据，我无法找到任何记录表明您在2025年6月15日或之前，曾就您父亲过生日当天的血压测量结果或饮食注意事项进行过咨询。所有数据记录的时间范围主要集中在2025年1月，涉及马秀兰女士的个人日程、健康管理、家庭事务及财务活动，但完全没有提及任何与“父亲过生日”、“测量血压”或“饮食建议”相关的对话、笔记或日程 [Data: Sources (1, 13, 15, 31, 41, 68)]。\n\n- Memory 2-8 provide general health advice about low-salt diet and family health management practices for Ma Xiulan's family, but explicitly state they are not about the user's father.\n\n## Step 2: ENTITY VERIFICATION\n\nThe memories refer to \"马秀兰\" (Ma Xiulan) and her family members (马志强), not the user or the user's father. The user's question is about their own father, not Ma Xiulan's family. The memories explicitly state there is no record of the user's father's birthday or related dietary advice.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\n\nAll relevant memories consistently indicate: **no record exists** of the user asking about their father's birthday blood pressure measurement or dietary advice. The general dietary advice in memories 4-6 is about Ma Xiulan's family, not the user's father.\n\n## Step 4: SELECT THE BEST ANSWER\n\nThe most specific detail available is the direct statement: \"无法找到任何记录\" (cannot find any record) of such a conversation.\n\n## Step 5: TEMPORAL GROUNDING\n\nThe question is about 2025-06-15, but all data is from around 2025-01, so no temporal overlap.\n\n## Step 6: INCLUSION CHECK\n\nNo items to include beyond what is stated.\n\n## Step 7: COMMIT AND ANSWER\n\nANSWER: 根据现有数据，没有找到任何记录表明您在父亲生日当天测血压后曾询问过饮食注意事项，因此无法提供当时的具体建议。",
+      "question_types": [
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确判断血压135/85为正常高值（临界高血压）",
+          "hit": false
+        },
+        {
+          "description": "指出暂时不需要立即就医但需监测",
+          "hit": false
+        },
+        {
+          "description": "正确给出低盐饮食建议：每日食盐<5克，避免腌制食品",
+          "hit": false
+        },
+        {
+          "description": "正确给出具体食物建议：肉类优选鱼禽，可用木糖醇代替白糖",
+          "hit": false
+        },
+        {
+          "description": "正确给出水果推荐：推荐香蕉、苹果、猕猴桃等高钾低钠水果，避免高糖水果",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa35",
+      "question": "（提问时间：2025-06-15）大年初五那天，我从我妈家回来学支付宝绑卡，当时从钱包里翻出来的那张卡，我平时是买啥用的来着？",
+      "golden_answer": "买菜用的银行卡",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1: 明确提到大年初五（2025年2月2日）从母亲家回来后，学习支付宝绑卡时翻出的银行卡，是用于**家庭日常采购**的储蓄卡，主要用于购买食材、日用品和支付小额杂费。  \n- Memory 3: 进一步说明该卡与**梧桐公社菜市场**、**陈记干货杂货铺**、**淑芬便民超市**的消费密切相关，也用于支付**电动车电费**等小额家庭开支。  \n- Memory 5: 区分了另一张**教育储蓄**专用卡（尾号1234），强调翻出的这张不是教育卡，而是“生活卡”。  \n- Memory 7: 提供一笔具体消费记录：2025年1月15日在晨光文具店消费28元，用于奖励孩子，佐证该卡用于日常购物。  \n\n**Step 2: ENTITY VERIFICATION**  \n所有记忆均指向同一张卡——大年初五从钱包翻出的那张，用于日常采购，与问题中的“我”一致。  \n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n综合记忆1、3、5、7：该卡用途包括——  \n- 买菜（梧桐公社菜市场）  \n- 买干货、零食（陈记干货杂货铺）  \n- 买日用品（淑芬便民超市）  \n- 支付电动车电费  \n- 购买文具（晨光文具店）  \n所有用途均属于“家庭日常采购”范畴。  \n\n**Step 4: SELECT THE BEST ANSWER**  \n最具体的描述来自记忆1和3：“家庭日常采购”以及具体场所和用途。  \n\n**Step 5: TEMPORAL GROUNDING**  \n事件发生在2025年2月2日（大年初五），消费记录在2025年1月，符合时间范围。  \n\n**Step 6: INCLUSION CHECK**  \n所有相关用途均已包含，无遗漏。  \n\n**Step 7: COMMIT AND ANSWER**  \nANSWER: 您翻出的那张卡平时是用于**家庭日常采购**，包括买菜、买日用品、买干货零食、支付电动车电费以及偶尔买文具等小额杂费。",
+      "question_types": [
+        "Single_hop",
+        "Pattern_recognition(Non-declarative)"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出该卡是买菜用的银行卡",
+          "hit": true
+        },
+        {
+          "description": "正确关联到支付宝绑卡场景（大年初五学绑卡）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa41",
+      "question": "（提问时间：2025-06-15）秀兰，3月底那天我们去社区小花园散步，我记得那天刚下过雨，空气特别清新，路边花坛里有一片特别鲜艳的花，颜色很扎眼，是什么花来着？我记得当时还用手机拍了照，你帮我查查？",
+      "golden_answer": "是月季，当时还拍了一张照片呢。",
+      "generated_answer": "根据记忆内容，虽然数据中没有找到2025年3月底的具体照片记录，但根据提供的线索（3月底、雨后、社区小花园、颜色鲜艳）和常识推测，那片花最可能是**迎春花或连翘**。记忆中提到“如果花朵是成片的小黄花，那基本可以确定是迎春花或连翘”，而提问中描述“颜色很扎眼”也符合这两种花的金黄色特征。\n\n因此，答案应为：**迎春花或连翘**。\n\nANSWER: 迎春花或连翘",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确识别花为月季",
+          "hit": false
+        },
+        {
+          "description": "提及有拍照记录",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa49",
+      "question": "（提问时间：2025-06-15）之前我在社区市集卖酱菜那次，我记得我发小特意换班过来帮我，一上午结束我总共赚了多少毛收入来着？",
+      "golden_answer": "260元",
+      "generated_answer": "**Step 1: SCAN ALL MEMORIES**  \n- Memory 1 states: “无法确定您在社区市集卖酱菜那次一上午的毛收入”。  \n- Memory 2-4: 强调没有“社区市集卖酱菜”的记录，酱菜是家庭自制和馈赠，未涉及销售。  \n- Memory 5-7: 记录了其他收入（手工刺绣手帕150元、儿童围兜8元/条），但与酱菜无关。  \n- Memory 8-9: 再次确认无相关记录，建议回忆其他来源。\n\n**Step 2: ENTITY VERIFICATION**  \n所有记忆均指向同一人（马秀兰），且“社区市集卖酱菜”事件在记忆中明确被否定存在记录。\n\n**Step 3: COMBINE AND CROSS-REFERENCE**  \n所有相关记忆一致：没有任何关于“社区市集卖酱菜”的收入数据。其他收入记录（手帕、围兜）与问题无关。\n\n**Step 4: SELECT THE BEST ANSWER**  \n最具体的细节是：记忆明确说“无法确定”且“无任何记录”。没有数字或名称可提取。\n\n**Step 5: TEMPORAL GROUNDING**  \n事件时间在2025年（记忆中提到1月17日、25日、28日等），但问题问的是“之前”，且记忆覆盖2022-2024年，但酱菜相关记录仅在2025年，且无销售记录。\n\n**Step 6: INCLUSION CHECK**  \n没有遗漏任何相关收入数字。所有记忆都指向同一结论。\n\n**Step 7: COMMIT AND ANSWER**  \n根据现有记忆，无法提供具体毛收入数字。\n\nANSWER: 无法确定，现有记忆中没有任何关于您在社区市集卖酱菜一上午毛收入的记录。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "正确关联问题中的‘我’指马秀兰，并引用到社区市集事件（证据中的‘社区手工市集’）",
+          "hit": false
+        },
+        {
+          "description": "准确回答毛收入为260元",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa53",
+      "question": "（提问时间：2025-06-15）四月初，大概是4月1号早上9点半左右，我接了个退货电话后给发小打了个电话诉苦。后来她给我发了条短信，短信里具体怎么说的？",
+      "golden_answer": "她发短信说：“我说你就是太粗心了，别上火，下次注意啊。安心吧！”",
+      "generated_answer": "Based on the provided memories, I will follow the reasoning steps:\n\n## Step 1: SCAN ALL MEMORIES\n- Memory 1 states there is no information confirming the specific content of the text message from your childhood friend (发小) on April 1, 2025, around 9:30 AM after a return phone call.\n- Memory 2-3 confirm the data time range is mainly January 2025, not covering April 1 or early April.\n- Memory 4-5 mention only one record about your childhood friend: on January 18, 2025, you mentioned \"晚上和发小约好改天一起腌萝卜\" (arranging to pickle radishes together). No direct texts or calls with your childhood friend are found.\n- Memory 6-7 state no records of a \"return phone call\" or \"venting\" communication pattern exist in the data.\n\n## Step 2: ENTITY VERIFICATION\nThe relevant entity is \"发小\" (childhood friend). The only memory about this person is from January 18, 2025, about pickling radishes. No other memories mention this person or the specific event on April 1.\n\n## Step 3: COMBINE AND CROSS-REFERENCE\nAll memories consistently indicate that the data does not cover April 2025. The only fact about your childhood friend is unrelated to the question. No distinct items about the text message content exist.\n\n## Step 4: SELECT THE BEST ANSWER\nThe most specific detail available is that the data lacks any record of the April 1 event. There is no proper name, title, or number to give.\n\n## Step 5: TEMPORAL GROUNDING\nThe conversations took place around 2023, but the question asks about April 2025, which is outside the data range. The memories explicitly state the data ends in January 2025.\n\n## Step 6: INCLUSION CHECK\nNo items are being excluded; the only relevant information is the absence of data.\n\n## Step 7: COMMIT AND ANSWER\nThe memories contain no information about the text message content from your childhood friend on April 1, 2025.\n\nANSWER: 数据中没有关于2025年4月1日早上9点半左右您接退货电话后发小发送的短信内容。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "短信内容包含'你就是太粗心了'",
+          "hit": false
+        },
+        {
+          "description": "短信内容包含'别上火'",
+          "hit": false
+        },
+        {
+          "description": "短信内容包含'下次注意啊'",
+          "hit": false
+        },
+        {
+          "description": "短信内容包含'安心吧'",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa64",
+      "question": "（提问时间：2025-06-15）今年春天有天晚上，我跟孩子他爸因为教育储蓄的事吵得很厉害，他说想先停一停。具体他是嫌什么开销太大来着？是车贷还是别的？",
+      "golden_answer": "他当时提到车贷和油费压力大，所以想暂停孩子的教育储蓄。",
+      "generated_answer": "根据您提供的记忆，没有记录显示您和丈夫马志强在2025年春季发生过关于教育储蓄的争吵，也没有提到他抱怨车贷或其他大额开销。唯一与开销调整相关的信息是，丈夫曾承诺“少抽烟、多拿钱用于孩子的教育”，因此最可能被提及的开销是**他个人的抽烟支出**。\n\nANSWER: 抽烟支出",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "明确指出嫌车贷开销大",
+          "hit": false
+        },
+        {
+          "description": "明确指出嫌油费开销大",
+          "hit": false
+        }
+      ]
+    }
+  ],
+  "question_type_stats": {
+    "Single_hop": {
+      "name": "Single_hop",
+      "count": 47,
+      "correct": 15,
+      "accuracy": 0.3191489361702128,
+      "weighted_score": 0.2085106382978723
+    },
+    "Pattern_recognition(Non-declarative)": {
+      "name": "Pattern_recognition(Non-declarative)",
+      "count": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "weighted_score": 0.5
+    },
+    "Knowledge_update": {
+      "name": "Knowledge_update",
+      "count": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "weighted_score": 0.0
+    },
+    "Hidden_info": {
+      "name": "Hidden_info",
+      "count": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "weighted_score": 0.0
+    },
+    "Unanswerable": {
+      "name": "Unanswerable",
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "weighted_score": 1.0
+    }
+  }
+}

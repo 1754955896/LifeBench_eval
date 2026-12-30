@@ -13,6 +13,7 @@ from typing import Any, Dict, List, Optional
 from src.adapters.base import BaseAdapter, ChunkedMessage
 from src.adapters.registry import register_adapter
 from src.models.search import SearchResult, RetrievedMemory
+from src.utils.source_trace import source_metadata
 
 logger = logging.getLogger(__name__)
 
@@ -63,6 +64,7 @@ class HindsightAdapter(BaseAdapter):
         super().__init__(config)
         self.output_dir = output_dir
         self.stats_collector = stats_collector
+        self.trace = config.get("_source_trace")
 
         # Bank configuration
         self.bank_id = config.get("bank_id", "default")
@@ -107,7 +109,8 @@ class HindsightAdapter(BaseAdapter):
 
     def _get_bank_id(self, conversation_id: str) -> str:
         """Get bank_id for a conversation."""
-        return f"{self.bank_id}_{conversation_id}"
+        name = self.trace.group(conversation_id) if self.trace else conversation_id
+        return f"{self.bank_id}_{name}"
 
     async def _get_memory(self):
         """Get MemoryEngine from builder's config (shared instance).
@@ -177,7 +180,10 @@ class HindsightAdapter(BaseAdapter):
         return budget_map.get(budget_str.lower(), Budget.MID)
 
     def _format_session_content(self, chunk: ChunkedMessage) -> str:
-        """Format ChunkedMessage messages into session content string.
+        return "\n".join(text for _, text in self._message_parts(chunk))
+
+    def _message_parts(self, chunk):
+        """Format messages while retaining raw record boundaries.
 
         Includes blip_caption and query fields for image context, matching the
         LoCoMo benchmark's data preservation approach.
@@ -201,8 +207,8 @@ class HindsightAdapter(BaseAdapter):
             if query:
                 content += f" [Image context: {query}]"
 
-            lines.append(f"{msg.speaker_name}: {content}")
-        return "\n".join(lines)
+            lines.append((getattr(msg, "dia_id", None), f"{msg.speaker_name}: {content}"))
+        return lines
 
     def _parse_session_time(self, chunk: ChunkedMessage) -> Optional[datetime]:
         """Parse session time from chunk timestamp or session_time_str."""
@@ -260,6 +266,7 @@ class HindsightAdapter(BaseAdapter):
 
         # Group chunks by conversation_id
         conv_sessions: Dict[str, List[Dict[str, Any]]] = {}
+        source_parts = {}
         for chunk in chunks:
             if not chunk.messages:
                 continue
@@ -274,6 +281,10 @@ class HindsightAdapter(BaseAdapter):
                 "event_date": self._parse_session_time(chunk),
             }
 
+            if self.trace:
+                doc = self.trace.input_id(chunk.conversation_id, chunk.session_id, content)
+                session["document_id"] = doc
+                source_parts[doc] = self._message_parts(chunk)
             conv_sessions.setdefault(chunk.conversation_id, []).append(session)
 
         # Ingest each conversation's sessions via retain_batch_async
@@ -301,7 +312,17 @@ class HindsightAdapter(BaseAdapter):
                             "RETAIN failed after %d attempts for bank_id=%s",
                             self.max_retries, bank_id
                         )
+                        if self.trace:
+                            raise
                         total_failed += 1
+
+            # Read the actual persisted chunk boundaries. Never retry ingestion
+            # just because a post-write trace query fails.
+            if self.trace:
+                for session in sessions:
+                    doc = session["document_id"]
+                    await self.trace.record_document(memory, bank_id, conversation_id, doc,
+                                                     source_parts[doc], RequestContext())
 
         return {
             "type": "hindsight",
@@ -346,6 +367,7 @@ class HindsightAdapter(BaseAdapter):
                     include_entities=True,
                     max_entity_tokens=2048,
                     include_chunks=True,
+                    **({"include_source_facts": True} if self.trace else {}),
                     request_context=RequestContext(),
                 )
 
@@ -384,6 +406,7 @@ class HindsightAdapter(BaseAdapter):
                             "occurred_start": getattr(r, "occurred_start", "") or "",
                             "occurred_end": getattr(r, "occurred_end", "") or "",
                             "chunk_id": getattr(r, "chunk_id", "") or "",
+                            "source_fact_ids": getattr(r, "source_fact_ids", None),
                         }
 
                     entry = RetrievedMemory(
@@ -396,6 +419,12 @@ class HindsightAdapter(BaseAdapter):
                 # Sort by score descending and limit to top_k
                 normalized.sort(key=lambda x: x.score, reverse=True)
                 normalized = normalized[:top_k]
+                if self.trace:
+                    for unit in normalized:
+                        row = self.trace.fact(conversation_id, unit.metadata)
+                        unit.metadata.update(source_metadata(row))
+                        if row["source_scope"] == "observation":
+                            self.trace.write("source_units", conversation_id, [dict(row, content=unit.content)])
 
                 return SearchResult(
                     question_id=question_id,
@@ -426,6 +455,8 @@ class HindsightAdapter(BaseAdapter):
                         "SEARCH failed after %d attempts for bank_id=%s",
                         self.max_retries, bank_id
                     )
+                    if self.trace:
+                        raise
                     return SearchResult(
                         question_id=question_id,
                         query=query,

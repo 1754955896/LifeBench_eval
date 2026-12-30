@@ -20,7 +20,7 @@ llm:
   api_key: "${LLM_API_KEY}"
   base_url: "${LLM_BASE_URL:https://openrouter.ai/api/v1}"
   temperature: 0.3
-  max_tokens: 32768
+  max_tokens: "${LLM_MAX_TOKENS:65536}"
 
 # Embedding model configuration (for vector search)
 vectorize:

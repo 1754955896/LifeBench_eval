@@ -1,0 +1,458 @@
+[
+  {
+    "user": "陆明强",
+    "question_id": "lifebench_v5_lumingqiang_qa13",
+    "question": "（提问时间：2025-06-15）嗨，助手，今年3月底我在万绿园放风筝时，遇到一个风筝爱好者，他跟我推荐了一种风筝骨架材料，说是比竹条轻便，我记得他告诉我在哪里能买来着？具体是哪家店？",
+    "golden_answer": "他说可以在网上买，具体店铺叫‘翔龙风筝配件’（淘宝店）。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "陆明强",
+    "question_id": "lifebench_v5_lumingqiang_qa14",
+    "question": "（提问时间：2025-06-15）还记得2月6号晚上六点左右，我转账成功后，有没有在家庭群里@娟子说一声？",
+    "golden_answer": "有的，你在家庭群里发了缴费截图并@王丽娟，告知编程班报名已缴费。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "陆明强",
+    "question_id": "lifebench_v5_lumingqiang_qa41",
+    "question": "（提问时间：2025-06-15）今年3月份，有个同事急匆匆跟我说他母亲摔伤住院急需用钱，我当时答应晚上回去跟老婆商量。我记不太清他具体要借多少钱了，你能帮我查查吗？",
+    "golden_answer": "一万元",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "陆明强",
+    "question_id": "lifebench_v5_lumingqiang_qa48",
+    "question": "（提问时间：2025-06-15）对了，上次去红城湖商业广场做配电柜年检那次，我记得中间发现了一个挺隐蔽的隐患来着，具体是什么问题？我当时是怎么处理的？",
+    "golden_answer": "发现一个控制回路接线端子松动，我压紧后加装了弹簧垫圈。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "陆明强",
+    "question_id": "lifebench_v5_lumingqiang_qa51",
+    "question": "（提问时间：2025-06-15）还记得除夕那天，我爸讲他以前在华侨农场架电线的事，说他们当时有多少个工人一起干的来着？",
+    "golden_answer": "20多个工人",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "陆明强",
+    "question_id": "lifebench_v5_lumingqiang_qa379",
+    "question": "（提问时间：2025-06-15）截至目前，我在技术学习与专业交流方面做了哪些事情？",
+    "golden_answer": "下载了喜马拉雅APP，开始收听《工业记忆》系列节目。",
+    "question_types": [
+      "Single_hop",
+      "Pattern_recognition(Non-declarative)",
+      "Knowledge_update"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa4",
+    "question": "（提问时间：2025-06-15）今年1月，我在招行贵宾室见过理财经理张伟，他当时给我展示的方案里，那款货币基金的年化收益率是多少来着？",
+    "golden_answer": "年化2.5%",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa8",
+    "question": "（提问时间：2025-06-15）我3月8号下午陪哥们儿张伟去试他结婚穿的西服，是在哪家店来着？我只记得好像在曹庄那边一个写字楼里。",
+    "golden_answer": "The King西服定制店（天津市西青区中北镇万卉路8号新城市中心写字楼B座1层）",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa16",
+    "question": "（提问时间：2025-06-15）前几个月我陪一个发小去试新郎礼服，在店里等的时候他推荐了一款车让我去试驾，说底盘质感特别好，是哪款车来着？",
+    "golden_answer": "特斯拉Model Y",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa17",
+    "question": "（提问时间：2025-06-15）我年初去招商银行调整首付资金那次，理财经理建议我换成一种偏保守的流动策略，具体那个策略叫什么名字来着？我记得他还给我看了个PPT。",
+    "golden_answer": "保守流动型策略",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa19",
+    "question": "（提问时间：2025-06-15）我3月底那次一季度职业发展面谈，高工给我指出的改进方向是什么？我记得他让我学某个仿真软件，还要提升跨团队协作？具体是哪些来着？",
+    "golden_answer": "主管高志远指出需要掌握ANSYS仿真软件，并加强沟通能力。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa26",
+    "question": "（提问时间：2025-06-15）对了，三月份我陪发小去试新郎礼服那天，我们在店里坐着等的时候聊了挺多关于职业规划的事。他当时是不是刚跳槽了？都聊了些什么来着？我记得他好像还建议我试驾什么车。",
+    "golden_answer": "张伟详细讲了跳槽到特斯拉后的经历，包括薪资涨了30%、培训体系完善，认为新能源赛道前景很好。他还建议你有空去试驾Model Y感受新平台底盘质感。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa30",
+    "question": "（提问时间：2025-06-15）我记得今年2月16号那个周日下午，大概四点半左右，我和我妈一起去中北镇永旺超市大采购。出发前我用手机备忘录列过一张购物清单，但具体买了啥现在有点模糊了，尤其是我当时特意记的那个沙拉类的东西。你能帮我翻翻那个备忘录吗？",
+    "golden_answer": "根据你在2025年2月16日16:00创建的备忘录“永旺采购清单”，购物清单包括：虾仁、牛排、鸡胸肉、西兰花、混合蔬菜沙拉包、0脂肪沙拉汁。另外有一条17:30的备注提到：妈妈挑了老字号酱油和料酒，准备做健康版红烧肉。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa32",
+    "question": "（提问时间：2025-06-15）哎，那个连接件项目专项会，会上王经理说的交付日期和成本上限，我只记得是4月份和三百多，具体是几号和多少钱来着？",
+    "golden_answer": "交付节点是4月25日，成本控制上限为单件不超过350元。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa33",
+    "question": "（提问时间：2025-06-15）对了，那次TL-37传动基座轻量化项目启动会之后，我跟李想在走廊分工完，之后约了什么时候第一次碰头来着？我记不清了，是第二天还是第三天？上午还是下午？",
+    "golden_answer": "第二天上午10点第一次方案对碰。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa34",
+    "question": "（提问时间：2025-06-15）还记得四月中旬我发小张伟邀请我去试驾他店里的那辆Model 3嘛，我记得试到一半还试了一下它的自动辅助驾驶功能，但具体测试了哪几个项目来着？",
+    "golden_answer": "你测试了自动辅助驾驶的跟车和车道保持功能。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa40",
+    "question": "（提问时间：2025-06-15）我今年春天报了个木工班，记得上第一节课时老师发了张工具单，上面列了好些东西，我拍照存手机里了。你帮我查查，那张单子上到底写了多少件工具？",
+    "golden_answer": "16件",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa46",
+    "question": "（提问时间：2025-06-15）我今年3月4号第一次上私教课那天，王教练除了让我做深蹲和卧推，还练了哪些动作来着？我记得好像还有别的。",
+    "golden_answer": "还练了划船，以及课后在椭圆机上做了30分钟有氧。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "叶明轩",
+    "question_id": "lifebench_v5_yemingxuan_qa67",
+    "question": "（提问时间：2025-06-15）我记得有次晚上在家整理古币，发现一枚有问题的镍币，当时拍了照片发给了哪个朋友帮忙看？他好像是玩古币的行家。",
+    "golden_answer": "赵建国",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa8",
+    "question": "（提问时间：2025-06-15）年初有一次和发小在陆家嘴吃火锅，我记得当时手机收到一条关于火锅优惠的推送，它推荐的是什么锅底来着？",
+    "golden_answer": "鸳鸯锅底",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa9",
+    "question": "（提问时间：2025-06-15）年初跟陈浩、刘洋聚餐那次，我们到底喝了多少酒啊？我记得喝了不少但没醉，具体是几瓶啤酒和什么酒来着？",
+    "golden_answer": "近两瓶啤酒和几杯黄酒，脸微红但脑子清醒。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa16",
+    "question": "（提问时间：2025-06-15）嗨，我今年3月4号下午从健身房回店里后，在收银台上画了张春季陈列改造手绘效果图，上面标了一个展示区的尺寸，我本来记得是多大来着，但现在想不起来了，你能帮我查查吗？就是那个用假草皮和椅子做的城市轻户外主题区。",
+    "golden_answer": "城市轻户外主题区的尺寸是2米×3米。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa25",
+    "question": "（提问时间：2025-06-15）之前和发小吃午饭聊店铺转型那次，他除了建议我改成买手店，还推荐我增加点什么餐饮服务来着？",
+    "golden_answer": "精品咖啡",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa26",
+    "question": "（提问时间：2025-06-15）哎，今年清明节去界龙古园扫墓那次，我记得我特意带了块湿布和一把旧牙刷，到底是做什么用的来着？后来好像还用红漆描了什么东西？",
+    "golden_answer": "那天你先是用了那块湿布和旧牙刷，仔细地把墓碑上的灰尘和苔藓擦拭干净，然后拿出红漆把已经褪色的碑文重新描了一遍。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa40",
+    "question": "（提问时间：2025-06-15）今年3月底那个周末，在家吃晚饭时闹别扭，我到底说了啥让气氛那么僵？我就记得我语气很冲，但具体内容记不清了。",
+    "golden_answer": "你说的是‘我的事不用您操心’。",
+    "question_types": [
+      "Single_hop",
+      "Hidden_info"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa45",
+    "question": "（提问时间：2025-06-15）有一天下午，店里来了个常来的女顾客，她看到新到的防晒服给我提了个创意，我当时觉得挺不错，后来是不是记在备忘录里了？那个创意具体是说做什么来着？",
+    "golden_answer": "建议做一期“早春户外防晒”的穿搭短视频。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa47",
+    "question": "（提问时间：2025-06-15）我之前和球友韩东闹了点不愉快，后来约在台球俱乐部见面和好。我特意带了点东西过去，他看到包装袋就明白我示好的意思了。我那天带的是什么来着？",
+    "golden_answer": "自己烘的哥伦比亚咖啡豆",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa48",
+    "question": "（提问时间：2025-06-15）嘿，今年三月份我跟宋佳他们去滨江夜滑那次，后来我们是不是拉了个群？群名我记不太清了，好像有个‘轮滑’啥的，你帮我看看叫啥来着？",
+    "golden_answer": "沪上轮滑旅行小分队",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa52",
+    "question": "（提问时间：2025-06-15）今年春天和朋友去世纪汇那个攀岩馆，我挑战了一条什么难度的线路？当时朋友在旁边帮我记录来着，记得挺刺激的。",
+    "golden_answer": "V2（或V2线路）",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa58",
+    "question": "（提问时间：2025-06-15）1月23号下午在正大广场检查完照明和挂烫机之后，我给物业经理发了个消息说一切正常，那人叫什么来着？",
+    "golden_answer": "郑凯",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa61",
+    "question": "（提问时间：2025-06-15）我记得年初跟深圳一个游戏公司的朋友聊IP联名的事情，他当时说那个授权金大概什么价位来着？我完全记不清了，好像是几万块钱吧？",
+    "golden_answer": "授权金门槛是3-8万元。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa317",
+    "question": "（提问时间：2025-06-15）2025年5月7日母亲节促销方案中，赠品定制香薰蜡烛的规格和香味是什么？",
+    "golden_answer": "无法回答",
+    "question_types": [
+      "Unanswerable"
+    ]
+  },
+  {
+    "user": "雷明轩",
+    "question_id": "lifebench_v5_leimingxuan_qa326",
+    "question": "（提问时间：2025-06-15）2025年1月11日晚与发小张伟吃火锅时，张伟提到他妻子新入职的公司名称是什么？",
+    "golden_answer": "无法回答",
+    "question_types": [
+      "Unanswerable"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa3",
+    "question": "（提问时间：2025-06-15）今年2月28日上午我向李老师请教SPSS做Cox回归的时候，他推荐了一本统计学的教材，是哪本来着？",
+    "golden_answer": "李老师推荐的是《医学统计学（第4版）》，人民卫生出版社出版。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa9",
+    "question": "（提问时间：2025-06-15）嘿，我记得搬家退租那天，宋阿姨来的时候好像给我带了什么热乎的吃的东西，是用什么装的来着？我记不清了，你能帮我查查那天的情况吗？",
+    "golden_answer": "宋阿姨带的是胡辣汤，用碗装的。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa17",
+    "question": "（提问时间：2025-06-15）4月份那次读书会，我分享了一个临终患者的故事，当时觉得特别有感触。后来我好像跟你聊过怎么把这种陪伴的感悟用到工作中，你还记得你给我的建议吗？",
+    "golden_answer": "你建议我尝试‘四步沟通法’：先倾听患者对病情的理解，然后表达我的观察，再询问他们的未了心愿，最后共同制定行动计划。还提到《最好的告别》中‘从治疗转向关怀’的视角值得结合临床实践。",
+    "question_types": [
+      "Knowledge_update",
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa22",
+    "question": "（提问时间：2025-06-15）上个月我参加了个科室病例讨论，我上去分享了病例，结束后主任觉得不错，让我整理成文章发出去。他说了推荐写哪种类型的文章来着？我现在想整理但忘了具体建议。",
+    "golden_answer": "个案报道",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa24",
+    "question": "（提问时间：2025-06-15）今年年初我爸在洛阳住院那次，医生交代的后续护理安排我记得挺多，后来我整理发到家庭群了，现在想不起来具体几点吃药、几点做康复了，你能帮我从聊天记录里找找吗？",
+    "golden_answer": "根据当时发送到家庭群的短信记录：阿司匹林每天早8点，氯吡格雷每天晚6点；言语治疗每天上午10点；肢体被动训练每天下午3点；一周后（1月28日下午2点）去神经内科复查。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa34",
+    "question": "（提问时间：2025-06-15）嘿，助手，我情人节那天收到我爸医保报销款，在家庭群发了通知，我哥当时回了句什么来着？能帮我查一下吗？",
+    "golden_answer": "效率",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa36",
+    "question": "（提问时间：2025-06-15）我之前在今年2月份跟理财顾问视频聊过投资方案，他当时建议我怎么调整定投来着？我记不清是调高还是调低了，还有没有其他建议？",
+    "golden_answer": "建议将每月定投从2000元提升至2500元，并新增一只偏债型基金。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa44",
+    "question": "（提问时间：2025-06-15）今年4月2日中午我帮爸妈弄医保电子凭证，我爸那边后来怎么样了？他不太会用手机，最后成功了吗？",
+    "golden_answer": "成功了。您父亲于当天中午12:32发来短信，确认他已按您的指导在医保平台上完成了亲情账户授权，成功绑定到了您的名下。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa57",
+    "question": "（提问时间：2025-06-15）我几个月前调整过一次投资方案，好像跟理财顾问聊了之后改了定投？我记不清具体加了什么东西了，就是新增了啥来着？",
+    "golden_answer": "新增了一只偏债型基金",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "于晓雯",
+    "question_id": "lifebench_v5_yuxiaowen_qa285",
+    "question": "（提问时间：2025-06-15）2025年4月11日晚餐后与父亲散步时，父亲提到的那位身体不适的老朋友的姓名是什么？",
+    "golden_answer": "无法回答",
+    "question_types": [
+      "Unanswerable"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa4",
+    "question": "（提问时间：2025-06-15）哎，帮我查一下，我年初做的一月份财务复盘，当时我算了半天，最后结余是多少钱来着？还有我大姐给了我多少资助？",
+    "golden_answer": "一月份结余约1093元；大姐赠款500元。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa15",
+    "question": "（提问时间：2025-06-15）我爸过生日那天，我给他测完血压后，是不是从你这问过一些关于他饮食上要注意什么的事情？当时你具体是怎么建议的来着？",
+    "golden_answer": "当时建议：135/85属于正常高值血压，暂时不用就医但需监测。饮食上要低盐（每日<5克）、多吃蔬菜水果、肉选鱼禽、避免腌制食品。可以用木糖醇代替白糖做菜，水果推荐香蕉、苹果、猕猴桃等，避免高糖水果。",
+    "question_types": [
+      "Single_hop",
+      "Knowledge_update"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa35",
+    "question": "（提问时间：2025-06-15）大年初五那天，我从我妈家回来学支付宝绑卡，当时从钱包里翻出来的那张卡，我平时是买啥用的来着？",
+    "golden_answer": "买菜用的银行卡",
+    "question_types": [
+      "Single_hop",
+      "Pattern_recognition(Non-declarative)"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa41",
+    "question": "（提问时间：2025-06-15）秀兰，3月底那天我们去社区小花园散步，我记得那天刚下过雨，空气特别清新，路边花坛里有一片特别鲜艳的花，颜色很扎眼，是什么花来着？我记得当时还用手机拍了照，你帮我查查？",
+    "golden_answer": "是月季，当时还拍了一张照片呢。",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa49",
+    "question": "（提问时间：2025-06-15）之前我在社区市集卖酱菜那次，我记得我发小特意换班过来帮我，一上午结束我总共赚了多少毛收入来着？",
+    "golden_answer": "260元",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa53",
+    "question": "（提问时间：2025-06-15）四月初，大概是4月1号早上9点半左右，我接了个退货电话后给发小打了个电话诉苦。后来她给我发了条短信，短信里具体怎么说的？",
+    "golden_answer": "她发短信说：“我说你就是太粗心了，别上火，下次注意啊。安心吧！”",
+    "question_types": [
+      "Single_hop"
+    ]
+  },
+  {
+    "user": "马秀兰",
+    "question_id": "lifebench_v5_maxiulan_qa64",
+    "question": "（提问时间：2025-06-15）今年春天有天晚上，我跟孩子他爸因为教育储蓄的事吵得很厉害，他说想先停一停。具体他是嫌什么开销太大来着？是车贷还是别的？",
+    "golden_answer": "他当时提到车贷和油费压力大，所以想暂停孩子的教育储蓄。",
+    "question_types": [
+      "Single_hop"
+    ]
+  }
+]

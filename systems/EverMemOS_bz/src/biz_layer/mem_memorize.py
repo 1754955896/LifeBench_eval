@@ -666,7 +666,7 @@ async def load_core_memories(
         logger.info(f"[mem_memorize] 没有用户CoreMemory数据，old_memory_list为空")
 
 
-async def memorize(request: MemorizeRequest) -> List[Memory]:
+async def memorize(request: MemorizeRequest, *, source_units=None) -> List[Memory]:
 
     # logger.info(f"[mem_memorize] request: {request}")
 
@@ -919,6 +919,20 @@ async def memorize(request: MemorizeRequest) -> List[Memory]:
             ):
                 episode_mem.event_id = str(saved_doc.event_id)
                 parent_docs_map[str(saved_doc.event_id)] = saved_doc
+                if source_units is not None:
+                    # A boundary may finalize messages from earlier writes.
+                    # Use the input actually selected by the extractor, never
+                    # the timestamp or the request that triggered extraction.
+                    source_units.append({
+                        "unit_id": str(saved_doc.event_id),
+                        "document_id": str(getattr(saved_doc, "id", None) or saved_doc.event_id),
+                        "memcell_ids": [str(memcell.event_id)],
+                        "message_ids": [
+                            str(item.get("data_id") or item.get("message_id") or "")
+                            for item in memcell.original_data
+                        ],
+                        "episode": episode_mem.episode or "",
+                    })
                 if group_parent_event_id is None and idx < len(group_episode_memories):
                     group_parent_event_id = str(saved_doc.event_id)
         else:

@@ -17,6 +17,7 @@ import httpx
 from src.adapters.base import BaseAdapter, ChunkedMessage
 from src.adapters.registry import register_adapter
 from src.models.search import SearchResult, RetrievedMemory
+from src.utils.source_trace import source_metadata
 
 logger = logging.getLogger(__name__)
 
@@ -128,14 +129,17 @@ class EverMemOSAdapter(BaseAdapter):
         super().__init__(config)
         self.output_dir = output_dir
         self.stats_collector = stats_collector
+        self.trace = config.get("_source_trace")
 
         # Setup file logging if output_dir is provided
+        self._file_handler = None
         if self.output_dir:
             output_path = Path(self.output_dir)
             output_path.mkdir(parents=True, exist_ok=True)
             log_file = output_path / "evermemos_add.log"
             file_handler = logging.FileHandler(log_file, mode="a", encoding="utf-8")
             file_handler.setFormatter(logging.Formatter("%(asctime)s - %(levelname)s - %(message)s"))
+            self._file_handler = file_handler
             logger.addHandler(file_handler)
             logger.setLevel(logging.INFO)
 
@@ -183,6 +187,10 @@ class EverMemOSAdapter(BaseAdapter):
         if self._client is not None and not self._client.is_closed:
             await self._client.aclose()
             self._client = None
+        if self._file_handler:
+            logger.removeHandler(self._file_handler)
+            self._file_handler.close()
+            self._file_handler = None
 
     def _format_timestamp(self, timestamp: Any) -> str:
         """Format timestamp to ISO format string."""
@@ -233,6 +241,9 @@ class EverMemOSAdapter(BaseAdapter):
             return "Assistant"
         return "User"
 
+    def _group(self, conv):
+        return self.trace.group(conv) if self.trace else conv
+
     async def _ensure_conversation_meta(self, conversation_id: str) -> bool:
         """Ensure conversation metadata is saved for this conversation."""
         if conversation_id in self._conversation_meta_saved:
@@ -244,7 +255,7 @@ class EverMemOSAdapter(BaseAdapter):
             "scene_desc": {},
             "name": conversation_id,
             "description": f"Evaluation conversation {conversation_id}",
-            "group_id": conversation_id,
+            "group_id": self._group(conversation_id),
             "created_at": datetime.now().isoformat(),
             "default_timezone": "Asia/Shanghai",
             "user_details": {
@@ -291,11 +302,13 @@ class EverMemOSAdapter(BaseAdapter):
             "sender_name": message.get("sender_name", message.get("sender", "")),
             "type": "text",
             "content": message.get("content", ""),
-            "group_id": conversation_id,
+            "group_id": self._group(conversation_id),
             "group_name": conversation_id,
             "scene": "assistant",
             "refer_list": message.get("refer_list", []),
         }
+        if self.trace:
+            payload["trace_sources"] = True
 
         for attempt in range(self.max_retries):
             try:
@@ -305,6 +318,8 @@ class EverMemOSAdapter(BaseAdapter):
                     result = resp.json()
                     saved_count = result.get("result", {}).get("count", 0)
                     status_info = result.get("result", {}).get("status_info", "unknown")
+                    if self.trace and result.get("status") == "ok":
+                        self.trace.record_episodes(conversation_id, result["result"])
 
                     if status_info == "accumulated":
                         logger.info(f"⏳ Queued: {payload['message_id']}")
@@ -328,6 +343,8 @@ class EverMemOSAdapter(BaseAdapter):
                 logger.warning(f"⚠ Timeout: Processing exceeded {self.timeout}s, skipping: {payload['message_id']}")
                 continue
             except Exception as exc:
+                if self.trace and isinstance(exc, RuntimeError):
+                    raise
                 error_detail = str(exc)[:200] if str(exc) else repr(exc)[:200]
                 logger.warning(
                     "memorize attempt %d/%d failed (msg=%s): %s - %s",
@@ -343,14 +360,8 @@ class EverMemOSAdapter(BaseAdapter):
     ) -> Dict[str, Any]:
         """Ingest message chunks via EverMemOS HTTP API (concurrent with rate limiting).
 
-        Messages are batched by dia_id: all messages with the same dia_id are
-        concatenated into a single message with format:
-        "speaker: xxx
-        text: xxx
-        ---
-        speaker: yyy
-        text: yyy"
-
+        Send one combined message per day, preserving all record IDs in
+        a separate trace when requested. No record labels enter the text.
         Args:
             chunks: List of ChunkedMessage objects
             **kwargs: Extra parameters
@@ -371,7 +382,9 @@ class EverMemOSAdapter(BaseAdapter):
             conversation_ids.add(conversation_id)
 
             # Ensure conversation metadata is saved first (sync, not parallelized)
-            await self._ensure_conversation_meta(conversation_id)
+            saved = await self._ensure_conversation_meta(conversation_id)
+            if self.trace and not saved:
+                raise RuntimeError("Failed to initialize EverMemOS conversation metadata")
 
             # Group messages by date (all messages from the same day = one API call)
             # This is critical: boundary detection needs the full day's messages together
@@ -418,6 +431,10 @@ class EverMemOSAdapter(BaseAdapter):
                     "scene": "assistant",
                     "refer_list": [],
                 }
+                if self.trace:
+                    mid = self.trace.input_id(conversation_id, group_key, combined_content)
+                    message_dict["message_id"] = mid
+                    self.trace.record_message(conversation_id, mid, [m.dia_id for m in msgs])
                 all_tasks.append((message_dict, conversation_id))
 
         # Get shared client for all requests
@@ -436,7 +453,7 @@ class EverMemOSAdapter(BaseAdapter):
         # Execute all memorize requests concurrently
         results = await asyncio.gather(
             *[bounded_memorize(msg_dict, conv_id) for msg_dict, conv_id in all_tasks],
-            return_exceptions=True
+            return_exceptions=not self.trace
         )
 
         # Count results
@@ -457,6 +474,8 @@ class EverMemOSAdapter(BaseAdapter):
                 else:
                     total_failed += 1
 
+        if self.trace and total_failed:
+            raise RuntimeError(f"EverMemOS failed to ingest {total_failed} messages")
         logger.info(f"Add chunks summary: total={total_messages}, added={total_added}, failed={total_failed}, extracted={total_extracted}")
         return {
             "type": "evermemos",
@@ -492,7 +511,7 @@ class EverMemOSAdapter(BaseAdapter):
             url = self.retrieve_agentic_url
             payload = {
                 "query": query,
-                "group_id": conversation_id,
+                "group_id": self._group(conversation_id),
                 "time_range_days": 365,
                 "top_k": top_k,
             }
@@ -509,7 +528,7 @@ class EverMemOSAdapter(BaseAdapter):
             search_config = self.config.get("search", {})
             payload = {
                 "query": query,
-                "group_id": conversation_id,
+                "group_id": self._group(conversation_id),
                 "top_k": top_k,
                 "retrieval_mode": search_config.get("lightweight_search_mode", "rrf"),
                 "data_source": "episode",
@@ -524,10 +543,18 @@ class EverMemOSAdapter(BaseAdapter):
                     if result.get("status") == "ok":
                         data = result.get("result", {})
                         memories = data.get("memories", [])
-                        metadata = data.get("metadata", {})
+                        metadata = data.get("metadata") or {}
+                        if self.trace and metadata.get("error"):
+                            raise RuntimeError(metadata["error"])
+                        if self.trace and self.search_mode == "agentic" and (
+                            metadata.get("retrieval_mode") == "agentic_fallback"
+                            or any(mem.get("score") == -100.0 for mem in memories)
+                        ):
+                            raise RuntimeError("Invalid EverMemOS retrieval: fallback or failed rerank")
 
-                        # If 0 results and extraction not triggered yet, trigger it and retry
-                        if not memories and not self._extraction_triggered.get(conversation_id):
+                        # A traced search must not add a synthetic trigger to the history.
+                        if (not memories and not self._extraction_triggered.get(conversation_id)
+                                and not self.trace):
                             self._extraction_triggered[conversation_id] = True
                             logger.info(f"0 results for conv {conversation_id}, triggering extraction...")
                             await self._trigger_extraction(conversation_id)
@@ -546,6 +573,9 @@ class EverMemOSAdapter(BaseAdapter):
                                     "user_id": mem.get("user_id", ""),
                                     "group_id": mem.get("group_id", ""),
                                     "subject": mem.get("subject", ""),
+                                    **({"retrieval_id": mem.get("id")} if self.trace else {}),
+                                    **(source_metadata(self.trace.episode(conversation_id, mem))
+                                       if self.trace else {}),
                                 },
                             ))
 
@@ -570,6 +600,8 @@ class EverMemOSAdapter(BaseAdapter):
                 )
                 if attempt < self.max_retries - 1:
                     await asyncio.sleep(self.retry_delay * (attempt + 1))
+                elif self.trace:
+                    raise
 
         return SearchResult(
             question_id=kwargs.get("question_id", ""),
@@ -593,7 +625,7 @@ class EverMemOSAdapter(BaseAdapter):
             "sender_name": "System",
             "type": "text",
             "content": "Please process accumulated messages.",
-            "group_id": conversation_id,
+            "group_id": self._group(conversation_id),
             "group_name": conversation_id,
             "scene": "assistant",
             "refer_list": [],

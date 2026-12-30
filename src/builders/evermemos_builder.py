@@ -210,6 +210,13 @@ class EverMemOSBuilder(BaseBuilder):
             # Set PYTHONIOENCODING=utf-8 to prevent GBK encoding crashes on Windows
             # (server log messages contain emoji like ✅, ❌ that crash with GBK encoding)
             server_env = os.environ.copy()
+            # The core entry point imports src.*, while run.py uses top-level
+            # imports from the src directory. Resolve both inside EverMemOS.
+            server_env["PYTHONPATH"] = os.pathsep.join(
+                [str(evermemos_src.parent), str(evermemos_src)]
+                + ([server_env["PYTHONPATH"]] if server_env.get("PYTHONPATH") else [])
+            )
+            server_env["PYTHONASYNCIODEBUG"] = ""
             server_env["PYTHONIOENCODING"] = "utf-8"
             server_env["PYTHONUTF8"] = "1"
 
@@ -228,7 +235,8 @@ class EverMemOSBuilder(BaseBuilder):
             self._server_log_handle = server_log_handle
 
             self._api_process = subprocess.Popen(
-                [str(venv_python), str(run_py), "--port", "8001", "--env-file", str(env_file_path)],
+                [str(venv_python), str(run_py), "--host", self.config.get("api_host", "0.0.0.0"),
+                 "--port", "8001", "--env-file", str(env_file_path)],
                 cwd=str(evermemos_src),
                 stdout=server_log_handle,
                 stderr=subprocess.STDOUT,

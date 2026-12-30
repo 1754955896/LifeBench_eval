@@ -82,15 +82,16 @@ class MemoryManager:
 
     # --------- Write path (raw data -> memorize) ---------
     @trace_logger(operation_name="agentic_layer 记忆存储")
-    async def memorize(self, memorize_request: MemorizeRequest) -> List[Memory]:
+    async def memorize(self, memorize_request: MemorizeRequest, *, source_units=None) -> List[Memory]:
         """Memorize a heterogeneous list of raw items.
 
         Accepts list[Any], where each item can be one of the typed raw dataclasses
         (ChatRawData / EmailRawData / MemoRawData / LincDocRawData) or any dict-like
         object. Each item is stored as a MemoryCell with a synthetic key.
         """
-        memories = await memorize(memorize_request)
-        return memories
+        if source_units is not None:
+            return await memorize(memorize_request, source_units=source_units)
+        return await memorize(memorize_request)
 
     # --------- Read path (query -> fetch_mem) ---------
     # 基于kv的记忆读取，包括静态与动态记忆
@@ -1401,7 +1402,9 @@ class MemoryManager:
                 for hit in hits:
                     source = hit.get('_source', {})
                     bm25_score = hit.get('_score', 0)
-                    metadata = source.get('extend', {})
+                    metadata = source.get('extend') or {}
+                    if isinstance(metadata, dict) and source.get('memcell_event_id_list'):
+                        metadata = {**metadata, 'memcell_event_id_list': source['memcell_event_id_list']}
                     result = {
                         'score': bm25_score,
                         'id': hit.get('_id', ''),
@@ -1692,6 +1695,8 @@ class MemoryManager:
                 data_source="episode",
             )
 
+            if round1_result.get("metadata", {}).get("error"):
+                metadata["error"] = round1_result["metadata"]["error"]
             round1_memories = round1_result.get("memories", [])
             metadata["round1_count"] = len(round1_memories)
             metadata["round1_latency_ms"] = round1_result.get("metadata", {}).get(

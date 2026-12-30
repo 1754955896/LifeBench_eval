@@ -182,11 +182,17 @@ class RerankService(RerankServiceInterface):
         for i, result in enumerate(batch_results):
             if isinstance(result, Exception):
                 logger.error(f"Rerank batch {i} failed: {result}")
+                if os.getenv("LIFEBENCH_STRICT_RERANK") == "1":
+                    raise RerankError(f"Rerank batch {i} failed") from result
                 batch_len = len(batches[i])
                 all_scores.extend([-100.0] * batch_len)
                 continue
 
             scores = result.get("scores", [])
+            if os.getenv("LIFEBENCH_STRICT_RERANK") == "1" and (
+                len(scores) != len(batches[i]) or not np.isfinite(scores).all()
+            ):
+                raise RerankError(f"Incomplete or invalid scores in batch {i}")
             all_scores.extend(scores)
             total_input_tokens += result.get("input_tokens", 0)
             last_response = result
@@ -233,7 +239,10 @@ class RerankService(RerankServiceInterface):
             }
         # SiliconFlow: model in body, query (singular), NOT in URL path
         elif self.config.provider == RerankProvider.SILICONFLOW:
-            url = f"{url}/rerank"
+            # Accept either the API root or a complete SiliconFlow endpoint.
+            url = url.rstrip("/")
+            if not url.endswith("/rerank"):
+                url += "/rerank"
             request_data = {
                 "model": self.config.model,
                 "query": queries[0] if queries else query,
@@ -370,6 +379,8 @@ class RerankService(RerankServiceInterface):
 
             except Exception as e:
                 logger.error(f"Rerank list failed: {e}")
+                if os.getenv("LIFEBENCH_STRICT_RERANK") == "1":
+                    raise
                 return all_hits
 
         # 2. Handle RetrieveMemResponse object

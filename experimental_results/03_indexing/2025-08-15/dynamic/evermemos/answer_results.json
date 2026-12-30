@@ -1,0 +1,750 @@
+[
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa26",
+    "question": "（提问时间：2025-08-15）儿童节那天和儿子修台灯的事你还记得吧？修好后我特意叮嘱妻子别让涵涵乱碰，那盏灯后来被郑重地放到了轩轩书桌的什么位置？",
+    "answer": "那盏灯被郑重地放到了轩轩书桌的右上角。",
+    "golden_answer": "放在了轩轩书桌的右上角。",
+    "category": [
+      0
+    ],
+    "conversation_id": "陆明强",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "准确回答出台灯被放在了轩轩书桌的右上角",
+          "score": 10
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_lumingqiang_qa62",
+    "question": "（提问时间：2025-08-15）几个月前我去爸妈家那次，中午吃完饭后我爸在阳台教我打理辣椒和生菜，我记得后来我还用手机问过你关于浇水施肥的注意事项，当时你是怎么说的来着？",
+    "answer": "当时（2025年3月23日）您问的是海口阳台盆栽辣椒和生菜的浇水频率与施肥方法。我的建议是：春季晴天时，每天早晚各浇一次水，必须浇透；复合肥每10-15天稀释1:800（即1份肥兑800份水）浇灌根部。另外还提醒了预防蚜虫和白粉病，可每周喷苦楝油，注意通风，或用小苏打溶液处理。",
+    "golden_answer": "建议每天早晚各浇一次水，要浇透至盆底出水，生菜需水量大辣椒稍耐旱；复合肥每10到15天一次，按1:800稀释后施用，也可以交替使用有机液肥。",
+    "category": [
+      0
+    ],
+    "conversation_id": "陆明强",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "回答中提到浇水频率为每天早晚各一次",
+          "score": 2
+        },
+        {
+          "description": "回答中提到浇水要浇透至盆底出水",
+          "score": 2
+        },
+        {
+          "description": "回答中提到生菜需水量大，辣椒稍耐旱",
+          "score": 2
+        },
+        {
+          "description": "回答中提到复合肥每10-15天一次，稀释至1:800",
+          "score": 2
+        },
+        {
+          "description": "回答中提到可以交替使用有机液肥",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa10",
+    "question": "（提问时间：2025-08-15）记得今年2月18号我跟你聊过一枚镍币，我当时好像提到上面有个什么特征来着？好像还挺值钱的？",
+    "answer": "On February 18, 2025, you discussed a 民国二十五年孙像镍币 (Republic of China 25th year Sun Yat-sen nickel coin) that you had discovered the day before. The key feature was a **“A字缺笔”** — the horizontal stroke of the letter 'A' on the coin was missing, identifying it as a rare error (错版). Your friend 赵建国 (赵哥) confirmed the misprint and gave it a market valuation of **5-8万 (50,000 to 80,000 yuan)**. You planned to send it to **PCGS or NGC** for grading, and indeed you submitted it for grading on February 19, 2025.",
+    "golden_answer": "特征是“A字缺笔”，你当时说这枚错版镍币市场估值在5-8万左右。",
+    "category": [
+      0
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确指出镍币特征是“A字缺笔”",
+          "score": 6
+        },
+        {
+          "description": "正确指出估值范围在5-8万左右",
+          "score": 4
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa20",
+    "question": "（提问时间：2025-08-15）我记得上回教爸妈用那个智能灯泡的时候，我爸表面上有点不屑，但最后还是夸了一句，他当时具体说了什么来着？我一点都想不起来了。",
+    "answer": "你爸当时说的是：“还有点用处。”",
+    "golden_answer": "父亲叶建国夸了一句“还有点用处”。",
+    "category": [
+      0
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确回答父亲夸的具体话语是“还有点用处”",
+          "score": 8
+        },
+        {
+          "description": "明确回答是父亲叶建国（或我爸）说的",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa22",
+    "question": "（提问时间：2025-08-15）我跟李想那次搞支付回调超时，最后定下来用什么方案解决的？",
+    "answer": "叶明轩与李想最终定下的解决方案是**异步回调队列和超时重试机制**。",
+    "golden_answer": "你提出了增加异步回调队列和超时重试机制。",
+    "category": [
+      0
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "明确指出解决方案包括引入异步回调队列机制",
+          "score": 5
+        },
+        {
+          "description": "明确指出解决方案包括引入超时重试机制",
+          "score": 5
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa28",
+    "question": "（提问时间：2025-08-15）之前电信师傅来家里升级千兆宽带，我记得当时师傅挺热心的，但就是想不起他叫啥了，帮我查查？",
+    "answer": "根据记录，2025年5月30日来家里升级千兆宽带的电信师傅姓李，但未提及全名。您可以称他为“李师傅”。",
+    "golden_answer": "李师傅",
+    "category": [
+      0
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确识别师傅姓氏为李",
+          "score": 5
+        },
+        {
+          "description": "正确称呼为‘李师傅’",
+          "score": 5
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa52",
+    "question": "（提问时间：2025-08-15）我记得那天办房产证，跟卖方签了一个很重要的审批表格，具体叫什么名字来着？我一时想不起来了。",
+    "answer": "您那天签署的审批表格是《不动产登记申请审批表》。",
+    "golden_answer": "《不动产登记申请审批表》",
+    "category": [
+      0
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确回答表格全称为《不动产登记申请审批表》",
+          "score": 8
+        },
+        {
+          "description": "回答中未出现其他无关或错误信息",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa55",
+    "question": "（提问时间：2025-08-15）跟发小去试驾特斯拉那天，我在备忘录里写了一段关于底盘悬挂的笔记，你能帮我找出来我写了什么吗？",
+    "answer": "你在备忘录里写的关于底盘悬挂的笔记内容如下：\n\n**“悬架（前双叉臂侧向支撑与后多连杆滤震）、电驱响应（急加速和能量回收线性度）以及车身刚性。试驾时注意胎压和轮胎规格（长续航版通常18寸）。长续航版与Performance版的底盘调校差异：长续航偏舒适，悬架初段软后段韧；Performance版弹簧刚度高20%、阻尼更硬。特斯拉电驱与丰田THS混动的差异——THS电机受行星齿轮耦合限制，响应有滞后，而特斯拉电机直接驱动车轮，可全油门体验瞬时扭矩爆发。”**",
+    "golden_answer": "你记录了试驾Model Y的悬挂感受：偏硬，路感清晰，过减速带有点颠，但整体可控，转向手感好评。",
+    "category": [
+      0
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确识别笔记涉及的事件为试驾Model Y",
+          "score": 2
+        },
+        {
+          "description": "正确指出悬挂偏硬、路感清晰",
+          "score": 2
+        },
+        {
+          "description": "正确指出过减速带有颠簸感但整体可控",
+          "score": 2
+        },
+        {
+          "description": "正确指出转向手感好评",
+          "score": 2
+        },
+        {
+          "description": "完整复述所有内容，无遗漏",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa61",
+    "question": "（提问时间：2025-08-15）我那天去公积金中心办完那个按月冲还贷，月供后来每个月变成多少了？我记得之前压力挺大的，办完是不是轻松了不少？",
+    "answer": "你（叶明轩）在2025年5月8日去天津市住房公积金管理中心西青分中心办完公积金按月冲还贷后，从下月起家庭月供从4200元降至1200元。之前月供占收入比例较高，压力较大，办理后每月只需自己掏1200元，确实轻松了不少。",
+    "golden_answer": "家庭现金月供从4200元降至1200元，每月少还3000元。",
+    "category": [
+      0,
+      8
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "score_points": [
+        {
+          "description": "正确指出办理后家庭现金月供为1200元",
+          "score": 4
+        },
+        {
+          "description": "正确指出每月现金少还3000元（或从4200元降至1200元）",
+          "score": 3
+        },
+        {
+          "description": "正确理解并表述为'现金月供'（区别于总月供或公积金部分）",
+          "score": 3
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa357",
+    "question": "（提问时间：2025-08-15）我在技术与编程领域参加过哪些课程、培训或认证？",
+    "answer": "截至2025年8月15日，叶明轩在技术与编程领域参加过的课程、培训或认证包括：\n- **CATIA高级曲面建模认证培训**（2025年7月22日）：由讲师张明远授课，涵盖G2连续性理论、曲率梳诊断等，并在下午进行了实践操作。\n- **CATIA逆向工程与G3连续课程及认证考核**（2025年7月23日）：上午学习逆向工程与G3连续课程，下午参加曲面重构认证考核，成功获得合格证书。\n- **Python第三课学习**（2025年1月23日）：自学性质，内容涵盖函数定义与调用、形参与实参、默认参数、模块导入，并实操封装了温度转换代码。\n- **Python线上课程**（2025年2月13日）：通过腾讯会议直播参加，主题为函数定义与参数传递，课后与徐明合作编写了加减乘除计算器模块。",
+    "golden_answer": "参加了Python全栈进阶实战课程（结业作品：Python机械零件设计项目），并获得了Python编程基础证书。",
+    "category": [
+      3,
+      0,
+      8
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Pattern_recognition(Non-declarative)",
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "score_points": [
+        {
+          "description": "明确提及参加了Python全栈进阶实战课程",
+          "score": 4
+        },
+        {
+          "description": "明确提及获得了Python编程基础证书",
+          "score": 3
+        },
+        {
+          "description": "明确提及了课程结业作品（如Python机械零件设计项目、PartGenerator等）",
+          "score": 3
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yemingxuan_qa360",
+    "question": "（提问时间：2025-08-15）我在技术与编程领域完成了哪些项目或获得了哪些认可？",
+    "answer": "截至2025年8月15日，你在技术与编程领域完成了以下项目并获得了相应认可：\n\n### 一、编程项目\n1. **SolidWorks Python宏脚本（2025-01-02）**：成功调试通过SolidWorks的Python宏脚本，实现一键改标题栏，提交至GitHub。\n2. **Python莲花灯程序（2025-02-12）**：使用Python的turtle库创作了一盏莲花灯，并分享至家庭群，获得父母好评。\n3. **Python网页解析与空气质量数据抓取（2025-02-20）**：参加Python网页解析课程，与学友徐明成功抓取空气质量数据，应对了反爬虫策略。\n4. **自动报表生成器（2025-02-27）**：完成Python线上课程项目实战，与徐明分工合作，你负责图表和PDF生成，最终生成示例PDF报告，计划用于机械设计工作自动生成测试报告。\n5. **螺栓类标准件参数计算函数（2025-03-18）**：编写了螺栓类标准件参数计算函数，测试通过并提交到GitHub。\n6. **古币爬虫脚本（2025-04-10）**：编写并优化了古币爬虫脚本，抓取近百条古币数据并保存为CSV文件，解决403错误，添加异常捕获模块，脚本稳定运行。\n7. **AncientCoinSpyder代理池优化（2025-04-14）**：为爬虫代理池添加响应超时判断，测试通过率提升30%，并计划全站数据抓取（使用Scrapy、Redis布隆过滤器、GitHub Actions等）。\n\n### 二、工程仿真与技术项目\n1. **支架减重12%拓扑优化方案（2025-03-18）**：在部门重点项目方案评审会上汇报支架减重方案，展示仿真数据，被高工当场采纳，进入细节设计阶段。\n2. **支架优化方案汇报（2025-03-20）**：向高志远工程师汇报支架优化方案，拓扑后应力值明显降低，高工认可并建议加斜向支撑。\n3. **轻量化项目设计贡献（2025-03-27）**：在一季度职业发展面谈中，高工肯定了你轻量化项目的设计贡献和主动学习Python的态度。\n4. **连接件项目仿真收敛（2025-04-10）**：向领导高志远汇报连接件项目仿真已收敛。\n5. **智能仓储子系统设计任务（2025-04-14）**：接手同事周涛离职后的智能仓储子系统设计任务，并制定内部预交接方案。\n6. **夹具项目成功解决偏差（2025-07-18）**：在生产车间全程盯守夹具上机打样，发现0.02mm偏差并指导调整，独立完成从打样到工艺报告的全流程，高工给予指导。\n\n### 三、技术认证与培训\n1. **CATIA认证考核合格证书（2025-07-23）**：参加CATIA逆向工程与G3连续课程学习，并通过认证考核，获得合格证书，与讲师合影留念。\n2. **红十字救护员证（2025-05-18）**：参加西青区红十字会救护员培训，通过理论及实操考核，获得红十字救护员证（有效期两年）。\n\n### 四、上级认可与肯定\n- **2025-01-02绩效评审**：高志远肯定你独立设计的核心部件通过验收。\n- **2025-02-27**：项目经理评价你提交的2月技术复盘文档数据详实。\n- **2025-03-20**：高工认可支架优化方案并建议斜向支撑。\n- **2025-03-27**：高工肯定轻量化项目设计贡献和主动学习Python态度，并分享ANSYS入门教程，鼓励掌握仿真软件。\n- **2025-07-18**：高工在夹具项目中对你的指导表示认可。\n\n以上所有项目及认可均发生在2025年8月15日之前。",
+    "golden_answer": "开发的Python零件参数化设计工具获部门认可；完成了Python结业项目（机械零件参数化设计工具PartGenerator）；获得了Python编程基础证书。",
+    "category": [
+      0,
+      8
+    ],
+    "conversation_id": "叶明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "score_points": [
+        {
+          "description": "回答中提及'开发的Python零件参数化设计工具获部门认可'，该得分点对应证据中的日历事件：演示获得高工认可并获服务器资源。",
+          "score": 3
+        },
+        {
+          "description": "回答中提及'完成了Python结业项目（机械零件参数化设计工具PartGenerator）'，该得分点对应证据中对话和笔记提到的结业项目PartGenerator。",
+          "score": 3
+        },
+        {
+          "description": "回答中提及'获得了Python编程基础证书'，该得分点对应证据中推送和日历事件中提到的证书。",
+          "score": 3
+        },
+        {
+          "description": "回答内容完整，未遗漏证据中的关键信息，且未添加证据中不存在的项目或认可。",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa17",
+    "question": "（提问时间：2025-08-15）嘿，帮我查一下，今年2月13号上午10点到11点15分，跟杭州那个供应商周涛视频聊面料的事，我们最后敲定并支付了定金的三种主料分别是什么？我记得有卡其色和黑色的，另一种我记不清了。",
+    "answer": "2025年2月13日上午10点到11点15分，您与杭州供应商周涛视频连线敲定并支付定金的三种主料分别是：\n1. **卡其色防泼水面料**\n2. **黑色耐磨尼龙**\n3. **军绿色涤纶帆布**（您记不清的第三种）",
+    "golden_answer": "卡其色防泼水面料、黑色耐磨尼龙和军绿色涤纶帆布",
+    "category": [
+      0
+    ],
+    "conversation_id": "雷明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "识别出事件是2025年2月13日上午10:00-11:15与杭州供应商周涛的视频会议，并正确提取出三种主料信息",
+          "score": 3
+        },
+        {
+          "description": "正确列出卡其色防泼水面料",
+          "score": 2
+        },
+        {
+          "description": "正确列出黑色耐磨尼龙",
+          "score": 2
+        },
+        {
+          "description": "正确列出军绿色涤纶帆布（即用户忘记的第三种主料）",
+          "score": 3
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa28",
+    "question": "（提问时间：2025-08-15）我记得五月份有天晚上在家吃饭，跟我爸说我计划去川西自驾，他说要赞助我一些钱，我当时是拒绝了还是接受了？具体多少来着？",
+    "answer": "You refused (婉拒) the sponsorship. Your father offered 5000元, but you politely declined, telling him you would ask for help if expenses went over budget.",
+    "golden_answer": "父亲提出赞助5000元，但你笑着婉拒了，说真超支了再开口。",
+    "category": [
+      0
+    ],
+    "conversation_id": "雷明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确指出父亲赞助的具体金额为5000元",
+          "score": 5
+        },
+        {
+          "description": "正确回答拒绝/婉拒了父亲的赞助",
+          "score": 5
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa34",
+    "question": "（提问时间：2025-08-15）对了，5月31号那天和宋佳还有她朋友参加完定向越野赛，跑完之后他们有没有约着后面再一起玩点别的？我记得有人提了一嘴，但忘了具体是什么了。",
+    "answer": "Based on the episodic memories available, there is no record of any specific plans being made on May 31 after the orienteering race with Song Jia and her friends. The day’s post-race activities included a 3v3 basketball game with Xie Fei and a confirmation of a late-June basketball tournament registration (also with Xie Fei), but no mention of any follow-up activity involving Song Jia or her group. Later interactions with Song Jia (e.g., night skating plans on June 16 and June 18) are unrelated to the May 31 event.",
+    "golden_answer": "赛后小陈发短信提议下次一起去玩室内轮滑。",
+    "category": [
+      0
+    ],
+    "conversation_id": "雷明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "指出提议人是小陈（证据中短信联系人姓名）",
+          "score": 3
+        },
+        {
+          "description": "指出提议活动是室内轮滑（短信内容明确提及）",
+          "score": 3
+        },
+        {
+          "description": "指出提议是通过短信发送（证据中短信类型）",
+          "score": 2
+        },
+        {
+          "description": "指出提议发生在赛后（短信时间晚于定向赛结束时间，合理推理）",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa41",
+    "question": "（提问时间：2025-08-15）我记得上次参加完那个《长恨歌》读书小组后，我跟你聊过我分享的那句鸽子描写，你当时是怎么评价这句话的来着？具体说了什么手法？",
+    "answer": "你当时分享的句子是“鸽子羽毛蓄满弄堂的灰”，我评价说你用鸽子羽毛的“灰色”隐喻了弄堂的沉闷与烟火气，精准体现了王安忆“以物写意”的笔法。",
+    "golden_answer": "你当时评价说，这句用鸽子羽毛的‘灰色’隐喻弄堂的沉闷与烟火气，说明我抓住了王安忆以物写意的笔法。",
+    "category": [
+      0
+    ],
+    "conversation_id": "雷明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "准确指出鸽子羽毛的‘灰色’隐喻弄堂的沉闷与烟火气",
+          "score": 4
+        },
+        {
+          "description": "指出手法是以物写意",
+          "score": 3
+        },
+        {
+          "description": "给出正面评价（如‘精准’）",
+          "score": 2
+        },
+        {
+          "description": "提及作者王安忆",
+          "score": 1
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa59",
+    "question": "（提问时间：2025-08-15）前段时间我不是为了川西小环线自驾游查了不少攻略嘛，还在论坛上发帖求助了。当时有位驴友回复得特别详细，后来我们还加了微信，他给我分享了物资清单和天气应对策略。我记不太清他的ID了，你能帮我查查吗？",
+    "answer": "您提到的驴友ID是“高原行客”。他在2025年3月26日16:00通过私信为您分享了自驾物资清单和应对恶劣天气的策略，你们随后互加了微信，当天晚上您还在穷游的川西小环线自驾计划帖中收到了他的新回复。",
+    "golden_answer": "那位驴友的ID是「高原行客」。他不仅详细回复了你的帖子，还分享了自驾物资清单和应对恶劣天气的策略，你们互加了微信，约定后续有问题再请教。",
+    "category": [
+      0
+    ],
+    "conversation_id": "雷明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确给出驴友ID为「高原行客」",
+          "score": 5
+        },
+        {
+          "description": "提到该驴友分享了物资清单和天气应对策略",
+          "score": 3
+        },
+        {
+          "description": "提到双方互加了微信并约定后续请教",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_leimingxuan_qa319",
+    "question": "（提问时间：2025-08-15）在5月21日下午与供应商周涛视频通话时，周涛提到他的工厂最近与哪个新锐设计师品牌合作开发了秋装样品？",
+    "answer": "根据提供的所有记忆，没有找到关于2025年5月21日下午与供应商周涛视频通话时他提到的新锐设计师品牌信息。记忆中不存在该日期的事件或相关合作品牌。",
+    "golden_answer": "无法回答",
+    "category": [
+      4
+    ],
+    "conversation_id": "雷明轩",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Unanswerable"
+      ],
+      "score_points": [
+        {
+          "description": "正确判断问题需要特定信息，且未在证据中找到相关记录",
+          "score": 4
+        },
+        {
+          "description": "准确给出'无法回答'的结论，而非虚构或推测答案",
+          "score": 4
+        },
+        {
+          "description": "回答中不包含任何额外添加的无效或错误信息",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa20",
+    "question": "（提问时间：2025-08-15）今年5月29日我向导师汇报数据分析结果，大概说了多长时间？",
+    "answer": "根据现有记忆记录，2025年5月29日向导师李伟汇报数据分析结果的具体时长未被提及，无法确定。",
+    "golden_answer": "大约20分钟（从08:15到08:35）。",
+    "category": [
+      0,
+      1
+    ],
+    "conversation_id": "于晓雯",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop",
+        "Temporal"
+      ],
+      "score_points": [
+        {
+          "description": "正确识别汇报开始时间为08:15",
+          "score": 3
+        },
+        {
+          "description": "正确识别汇报结束时间为08:35",
+          "score": 3
+        },
+        {
+          "description": "正确计算持续时间为20分钟",
+          "score": 4
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_yuxiaowen_qa49",
+    "question": "（提问时间：2025-08-15）晓雯，还记得今年5月18号中午12点半咱们开始冲刺登顶峻极峰吗？最后登顶的具体时间是几点来着？我印象是下午一点多，孙悦在旁边一直给我加油，但分钟数记不清了。",
+    "answer": "你们是中午12:30开始冲刺登顶的，最后在13:10成功登顶嵩山峻极峰。孙悦一直在旁边给你加油，没错。",
+    "golden_answer": "13点10分",
+    "category": [
+      0
+    ],
+    "conversation_id": "于晓雯",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "识别出问题中的“我”指代于晓雯，并正确关联到证据中的冲刺登顶记录",
+          "score": 3
+        },
+        {
+          "description": "从证据中准确提取登顶时刻为13:10",
+          "score": 7
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa18",
+    "question": "（提问时间：2025-08-15）端午节前带娃参加社区那个缝香囊比赛，小闺女得了奖，奖品是一袋什么来着？我记得当时她还特别开心。",
+    "answer": "根据记忆记录，马秀兰的小女儿马雨欣在2025年5月30日静文路社区服务中心的端午亲子缝香囊比赛中获得了“最可爱奖”，但奖品的具体内容（如“一袋什么”）并未在记忆中明确记载。",
+    "golden_answer": "五彩绣线（一袋五彩绣线奖品）",
+    "category": [
+      0
+    ],
+    "conversation_id": "马秀兰",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确指出奖品为五彩绣线（如回答包含“五彩绣线”）",
+          "score": 5
+        },
+        {
+          "description": "正确指出奖品为一袋（如回答包含“一袋”或类似量词）",
+          "score": 3
+        },
+        {
+          "description": "明确奖品与社区端午缝香囊比赛相关（如回答提及活动背景）",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa33",
+    "question": "（提问时间：2025-08-15）之前跟春梅姐和好的那天，我特地从家里菜园摘了些菜带过去，现在记不清具体摘了啥了，你能帮我回忆一下吗？",
+    "answer": "那天（2025年5月20日）你从家里菜园摘了**菠菜**和**小葱**，还带了一罐**糖蒜**（糖蒜是腌制的，不是菜园摘的），一起去刘春梅家，你们碰杯和解了。",
+    "golden_answer": "你带了菠菜和小葱，还带了一罐糖蒜作为和解的礼物。",
+    "category": [
+      0
+    ],
+    "conversation_id": "马秀兰",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确指出带的蔬菜是菠菜和小葱",
+          "score": 4
+        },
+        {
+          "description": "正确指出带的糖蒜罐",
+          "score": 4
+        },
+        {
+          "description": "正确指出这些物品是作为和解的礼物（即与和好相关）",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa42",
+    "question": "（提问时间：2025-08-15）对了，那次端午带欣欣去社区做香囊，路上我是不是顺路停了一下，好像还买了点东西？具体是买了什么来着？",
+    "answer": "是的，那天下午你送哲哲上学后，顺路去了张淑芬超市，买了一包湿巾，支付宝付款5元。",
+    "golden_answer": "是的，你路过张淑芬超市时买了一包湿巾。",
+    "category": [
+      0
+    ],
+    "conversation_id": "马秀兰",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "识别出顺路停靠的超市是张淑芬超市（静文路56号），并推断出顺路关系（社区活动在静文路58号）。",
+          "score": 3
+        },
+        {
+          "description": "确认购买了物品（支付宝付款5.00元）。",
+          "score": 3
+        },
+        {
+          "description": "准确说出购买的商品是湿巾。",
+          "score": 4
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa52",
+    "question": "（提问时间：2025-08-15）我今天突然想起来，六月份那次去世纪华联超市送酱黄瓜样品的时候，朋友跟我说她在哪个区域忙活来着？印象里好像是零食区，但不确定了，你帮我查查？",
+    "answer": "你朋友刘春梅当时在世纪华联超市化工路店的**休闲食品区**（即零食区）忙活，她发短信约你在那里见面。",
+    "golden_answer": "休闲食品区",
+    "category": [
+      0
+    ],
+    "conversation_id": "马秀兰",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "定位到朋友刘春梅在2025年6月13日发送的短信，内容包含其所在区域信息",
+          "score": 3
+        },
+        {
+          "description": "从短信内容'收到，我在休闲食品区等你'中正确提取朋友所在的区域为'休闲食品区'",
+          "score": 4
+        },
+        {
+          "description": "正确回答'休闲食品区'（而非问题中猜测的'零食区'），与短信内容完全一致",
+          "score": 3
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa65",
+    "question": "（提问时间：2025-08-15）我前段时间给小女儿雨欣缝的那个手工书包，最后那天下午收尾的时候，我在上面绣了个什么花来着？就记得是看完那个做酸奶的健康节目后开始弄的。",
+    "answer": "你给小女儿雨欣缝的那个手工书包，最后收尾时绣的是**并蒂莲**（双头莲花）。具体是在2025年5月15日下午14:50，你看完自制酸奶的健康节目后，在窗边绣完并蒂莲的叶脉并检查了线脚。",
+    "golden_answer": "并蒂莲（一针一线绣完了并蒂莲的叶脉）。",
+    "category": [
+      0
+    ],
+    "conversation_id": "马秀兰",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Single_hop"
+      ],
+      "score_points": [
+        {
+          "description": "正确回答绣的花是并蒂莲（关键信息）",
+          "score": 8
+        },
+        {
+          "description": "提到了绣完并蒂莲的叶脉（与证据中的细节匹配）",
+          "score": 2
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "lifebench_v5_maxiulan_qa297",
+    "question": "（提问时间：2025-08-15）2025年3月24日晚餐时，次子马明哲因为酱黄瓜太好吃了，他当时对妈妈说了什么话？",
+    "answer": "根据2025年3月24日的记忆，晚餐时马秀兰做了新腌的酱黄瓜，家人均称赞好吃，次子马明哲多吃了一个馒头，但记忆中并未记录他当时对妈妈说的具体话语。",
+    "golden_answer": "无法回答",
+    "category": [
+      4
+    ],
+    "conversation_id": "马秀兰",
+    "metadata": {
+      "ask_time": "2025-08-15",
+      "question_type": [
+        "Unanswerable"
+      ],
+      "score_points": [
+        {
+          "description": "模型正确识别问题所需的具体信息（时间、人物、事件）在证据中缺失",
+          "score": 5
+        },
+        {
+          "description": "模型输出“无法回答”或等价表述（如“没有相关信息”、“不能回答”等）",
+          "score": 5
+        }
+      ]
+    }
+  }
+]

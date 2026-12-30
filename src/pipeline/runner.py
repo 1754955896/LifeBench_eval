@@ -40,7 +40,7 @@ class Pipeline:
     def __init__(
         self,
         adapter: BaseAdapter,
-        evaluator: BaseEvaluator,
+        evaluator: Optional[BaseEvaluator],
         output_dir: Path,
         run_name: str = "default",
         use_checkpoint: bool = True,
@@ -102,6 +102,9 @@ class Pipeline:
             print("[red] No conversations to process![/red]")
             return {"error": "No conversations selected"}
 
+        if self.adapter.config.get("_source_trace"):
+            from src.utils.source_recall import question_index
+            self._save_json(question_index(dataset), "source_questions.json")
         dataset, date_info = self._extract_date_info(dataset)
 
         if stages is None:

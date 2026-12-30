@@ -134,7 +134,30 @@ async def main():
         help="Force serial execution, overriding all runner concurrency settings",
     )
 
+    parser.add_argument("--trace-sources", action="store_true",
+                        help="LifeBench retrieval only: trace memory units and compute source Recall@K")
+    parser.add_argument("--density-condition", choices=["near", "far", "core", "full"],
+                        help="Use the density pilot manifest (implies --trace-sources)")
+    parser.add_argument("--density-users", nargs="+",
+                        help="Pilot IDs (default: sunyuwei yuxiaowei fenghaoran). Use all for all ten.")
     args = parser.parse_args()
+    if args.density_users and not args.density_condition:
+        parser.error("--density-users requires --density-condition")
+    if args.density_condition:
+        args.trace_sources = True
+        if args.density_users == ["all"]:
+            args.density_users = None
+        elif not args.density_users:
+            args.density_users = ["sunyuwei", "yuxiaowei", "fenghaoran"]
+    if args.trace_sources:
+        if args.dataset not in ("lifebench", "lifebench_dense", "lifebench_sparse") or args.system not in ("evermemos", "hindsight"):
+            parser.error("--trace-sources requires a supported LifeBench dataset and hindsight or evermemos")
+        if args.density_condition and args.dataset != "lifebench":
+            parser.error("Near/Far sampling requires the unfiltered lifebench dataset")
+        if args.stages is not None and args.stages != ["add", "search"]:
+            parser.error("Source tracing runs add and search together in date order. Omit --stages.")
+        args.stages = ["add", "search"]
+        args.run_name = args.run_name or "trace-" + (args.density_condition or "all")
 
     print("\n[bold cyan]Loading configurations...[/bold cyan]")
 
@@ -185,31 +208,12 @@ async def main():
         else:
             output_dir = project_root / "results" / f"{args.dataset}-{args.system}"
 
-    # Run system setup via builder (env script, docker, etc.)
-    builder_config = system_config.get("builder")
-    builder = None
-    if builder_config:
-        print("\n[bold cyan]Initializing memory system...[/bold cyan]")
-        try:
-            builder_system_config = dict(system_config)
-            builder_system_config["output_dir"] = str(output_dir)
-            builder = create_builder(builder_config, builder_system_config, project_root=str(project_root))
-            if not await builder.build():
-                print("[red]❌ System initialization failed, aborting[/red]")
-                return
-            print("[green]✅ System initialized[/green]")
-        except Exception as e:
-            print(f"[red]❌ Builder error: {e}[/red]")
-            return
-    else:
-        print("\n[yellow]⚠️ No builder configured, skipping system initialization[/yellow]")
-
     # Load dataset
     print(f"\n[bold cyan]Loading dataset: {args.dataset}[/bold cyan]")
 
     data_path = dataset_config["data"]["path"]
     if not Path(data_path).is_absolute():
-        eval_data_path = config_root.parent / "data" / data_path
+        eval_data_path = (config_root.parent / "data" / data_path).resolve()
         if eval_data_path.exists():
             data_path = eval_data_path
         else:
@@ -223,10 +227,49 @@ async def main():
         max_content_length=max_content_length,
         dataset_format=dataset_config.get("data", {}).get("format"),
     )
+    if args.trace_sources:
+        from src.utils.source_recall import select_density
+        from src.utils.source_trace import SourceTrace
+        if args.density_condition:
+            select_density(dataset, args.density_condition, args.density_users)
+        trace = SourceTrace(output_dir, args.system, selection={
+            "condition": args.density_condition if args.dataset == "lifebench" else args.dataset,
+            "users": sorted(args.density_users or []),
+            "from_conv": args.from_conv, "to_conv": args.to_conv,
+            "smoke_questions": args.smoke_questions if args.smoke else None,
+        })
+        if args.system == "hindsight":
+            sys.path.insert(0, str(project_root / "systems/hindsight/hindsight-api-slim"))
 
     print(
         f"  ✅ Loaded {len(dataset.samples)} conversations, {sum(len(s.qa_pairs) for s in dataset.samples)} QA pairs"
     )
+
+    # Run system setup via builder (env script, docker, etc.)
+    builder_config = system_config.get("builder")
+    builder = None
+    if builder_config:
+        print("\n[bold cyan]Initializing memory system...[/bold cyan]")
+        try:
+            builder_system_config = dict(system_config)
+            builder_system_config["output_dir"] = str(output_dir)
+            if args.trace_sources and args.system == "evermemos":
+                builder_system_config["api_host"] = "127.0.0.1"
+            builder = create_builder(builder_config, builder_system_config, project_root=str(project_root))
+            if not await builder.build():
+                print("[red]❌ System initialization failed, aborting[/red]")
+                return
+            print("[green]✅ System initialized[/green]")
+        except Exception as e:
+            print(f"[red]❌ Builder error: {e}[/red]")
+            return
+    else:
+        print("\n[yellow]⚠️ No builder configured, skipping system initialization[/yellow]")
+
+    if args.trace_sources:
+        system_config["_source_trace"] = trace
+        if builder and args.system == "hindsight":
+            system_config["_hindsight_memory"] = builder.config["_hindsight_memory"]
 
     print(f"\n[bold cyan]Initializing components...[/bold cyan]")
 
@@ -237,10 +280,12 @@ async def main():
     )
     print(f"  ✅ Created adapter: {adapter.get_system_info()['name']}")
 
-    evaluator = create_evaluator(
-        dataset_config["evaluation"]["type"], dataset_config["evaluation"]
-    )
-    print(f"  ✅ Created evaluator: {evaluator.get_name()}")
+    evaluator = None
+    if not args.trace_sources:
+        evaluator = create_evaluator(
+            dataset_config["evaluation"]["type"], dataset_config["evaluation"]
+        )
+        print(f"  ✅ Created evaluator: {evaluator.get_name()}")
 
     filter_categories = dataset_config.get("evaluation", {}).get("filter_category", [])
 
@@ -291,6 +336,9 @@ async def main():
             from_conv=args.from_conv,
             to_conv=args.to_conv,
         )
+        if args.trace_sources:
+            from src.utils.source_recall import report as report_sources
+            report_sources(output_dir)
 
         print(f"\n[bold green]✨ Evaluation completed![/bold green]")
         print(f"Results saved to: [cyan]{output_dir}[/cyan]\n")

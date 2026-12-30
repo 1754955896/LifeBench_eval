@@ -1,0 +1,8237 @@
+[
+  {
+    "date": "2025-04-01",
+    "session_id": "于晓薇:session_91",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 80.815,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-01",
+    "session_id": "孙雨薇:session_91",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 87.125,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-01",
+    "session_id": "冯浩然:session_91",
+    "num_chunks": 1,
+    "num_messages": 51,
+    "latency_seconds": 94.625,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-02",
+    "session_id": "于晓薇:session_92",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 54.44,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-02",
+    "session_id": "冯浩然:session_92",
+    "num_chunks": 1,
+    "num_messages": 45,
+    "latency_seconds": 62.117,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-02",
+    "session_id": "孙雨薇:session_92",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 74.716,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-03",
+    "session_id": "于晓薇:session_93",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 31.237,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-03",
+    "session_id": "孙雨薇:session_93",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 42.425,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-03",
+    "session_id": "冯浩然:session_93",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 52.297,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-04",
+    "session_id": "于晓薇:session_94",
+    "num_chunks": 1,
+    "num_messages": 34,
+    "latency_seconds": 48.242,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-04",
+    "session_id": "冯浩然:session_94",
+    "num_chunks": 1,
+    "num_messages": 40,
+    "latency_seconds": 43.204,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-04",
+    "session_id": "孙雨薇:session_94",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 58.763,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-05",
+    "session_id": "于晓薇:session_95",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 61.224,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-05",
+    "session_id": "孙雨薇:session_95",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 37.753,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-05",
+    "session_id": "冯浩然:session_95",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 61.598,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-06",
+    "session_id": "于晓薇:session_96",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 46.271,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-06",
+    "session_id": "孙雨薇:session_96",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 41.538,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-06",
+    "session_id": "冯浩然:session_96",
+    "num_chunks": 1,
+    "num_messages": 42,
+    "latency_seconds": 70.392,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-07",
+    "session_id": "于晓薇:session_97",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 65.548,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-07",
+    "session_id": "孙雨薇:session_97",
+    "num_chunks": 1,
+    "num_messages": 36,
+    "latency_seconds": 54.15,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-07",
+    "session_id": "冯浩然:session_97",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 41.93,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-08",
+    "session_id": "于晓薇:session_98",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 62.093,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-08",
+    "session_id": "孙雨薇:session_98",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 52.298,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-08",
+    "session_id": "冯浩然:session_98",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 40.08,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-09",
+    "session_id": "孙雨薇:session_99",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 45.139,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-09",
+    "session_id": "于晓薇:session_99",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 52.114,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-10",
+    "session_id": "于晓薇:session_100",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 65.025,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-09",
+    "session_id": "冯浩然:session_99",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 104.498,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-10",
+    "session_id": "孙雨薇:session_100",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 93.414,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-10",
+    "session_id": "冯浩然:session_100",
+    "num_chunks": 1,
+    "num_messages": 37,
+    "latency_seconds": 43.979,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-11",
+    "session_id": "于晓薇:session_101",
+    "num_chunks": 1,
+    "num_messages": 32,
+    "latency_seconds": 54.02,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-11",
+    "session_id": "孙雨薇:session_101",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 34.91,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-12",
+    "session_id": "于晓薇:session_102",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 45.971,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-12",
+    "session_id": "孙雨薇:session_102",
+    "num_chunks": 1,
+    "num_messages": 37,
+    "latency_seconds": 59.201,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-11",
+    "session_id": "冯浩然:session_101",
+    "num_chunks": 1,
+    "num_messages": 60,
+    "latency_seconds": 73.749,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-13",
+    "session_id": "于晓薇:session_103",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 42.455,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-13",
+    "session_id": "孙雨薇:session_103",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 36.636,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-12",
+    "session_id": "冯浩然:session_102",
+    "num_chunks": 1,
+    "num_messages": 32,
+    "latency_seconds": 63.146,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-14",
+    "session_id": "于晓薇:session_104",
+    "num_chunks": 1,
+    "num_messages": 42,
+    "latency_seconds": 49.704,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-14",
+    "session_id": "孙雨薇:session_104",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 50.066,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-15",
+    "session_id": "孙雨薇:session_105",
+    "num_chunks": 1,
+    "num_messages": 33,
+    "latency_seconds": 44.141,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-15",
+    "session_id": "于晓薇:session_105",
+    "num_chunks": 1,
+    "num_messages": 36,
+    "latency_seconds": 60.612,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-13",
+    "session_id": "冯浩然:session_103",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 79.267,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-16",
+    "session_id": "于晓薇:session_106",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 38.553,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-16",
+    "session_id": "孙雨薇:session_106",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 56.486,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-14",
+    "session_id": "冯浩然:session_104",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 55.481,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-17",
+    "session_id": "于晓薇:session_107",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 49.268,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-15",
+    "session_id": "冯浩然:session_105",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 44.312,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-17",
+    "session_id": "孙雨薇:session_107",
+    "num_chunks": 1,
+    "num_messages": 35,
+    "latency_seconds": 67.321,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-16",
+    "session_id": "冯浩然:session_106",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 36.496,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-18",
+    "session_id": "于晓薇:session_108",
+    "num_chunks": 1,
+    "num_messages": 40,
+    "latency_seconds": 49.886,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-18",
+    "session_id": "孙雨薇:session_108",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 51.252,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-17",
+    "session_id": "冯浩然:session_107",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 29.689,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-19",
+    "session_id": "于晓薇:session_109",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 36.919,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-19",
+    "session_id": "孙雨薇:session_109",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 34.89,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-20",
+    "session_id": "于晓薇:session_110",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 56.019,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-18",
+    "session_id": "冯浩然:session_108",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 68.52,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-20",
+    "session_id": "孙雨薇:session_110",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 42.384,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-21",
+    "session_id": "于晓薇:session_111",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 36.414,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-19",
+    "session_id": "冯浩然:session_109",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 43.676,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-21",
+    "session_id": "孙雨薇:session_111",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 38.485,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-22",
+    "session_id": "于晓薇:session_112",
+    "num_chunks": 1,
+    "num_messages": 34,
+    "latency_seconds": 62.261,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-22",
+    "session_id": "孙雨薇:session_112",
+    "num_chunks": 1,
+    "num_messages": 33,
+    "latency_seconds": 48.022,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-20",
+    "session_id": "冯浩然:session_110",
+    "num_chunks": 1,
+    "num_messages": 33,
+    "latency_seconds": 58.341,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-23",
+    "session_id": "孙雨薇:session_113",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 53.416,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-21",
+    "session_id": "冯浩然:session_111",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 50.056,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-23",
+    "session_id": "于晓薇:session_113",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 66.855,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-24",
+    "session_id": "孙雨薇:session_114",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 43.524,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-22",
+    "session_id": "冯浩然:session_112",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 48.624,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-24",
+    "session_id": "于晓薇:session_114",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 59.714,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-25",
+    "session_id": "孙雨薇:session_115",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 56.252,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-23",
+    "session_id": "冯浩然:session_113",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 34.428,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-25",
+    "session_id": "于晓薇:session_115",
+    "num_chunks": 1,
+    "num_messages": 40,
+    "latency_seconds": 54.291,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-24",
+    "session_id": "冯浩然:session_114",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 32.378,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-26",
+    "session_id": "孙雨薇:session_116",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 54.843,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-25",
+    "session_id": "冯浩然:session_115",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 32.698,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-26",
+    "session_id": "于晓薇:session_116",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 44.541,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-27",
+    "session_id": "孙雨薇:session_117",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 52.512,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-27",
+    "session_id": "于晓薇:session_117",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 41.7,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-26",
+    "session_id": "冯浩然:session_116",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 47.125,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-28",
+    "session_id": "孙雨薇:session_118",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 24.1,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-27",
+    "session_id": "冯浩然:session_117",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 36.279,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-28",
+    "session_id": "于晓薇:session_118",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 45.928,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-29",
+    "session_id": "孙雨薇:session_119",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 41.739,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-29",
+    "session_id": "于晓薇:session_119",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 29.119,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-30",
+    "session_id": "孙雨薇:session_120",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 32.014,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-28",
+    "session_id": "冯浩然:session_118",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 62.372,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-30",
+    "session_id": "于晓薇:session_120",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 43.356,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-01",
+    "session_id": "孙雨薇:session_121",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 31.474,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-29",
+    "session_id": "冯浩然:session_119",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 42.881,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-02",
+    "session_id": "孙雨薇:session_122",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 42.668,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-01",
+    "session_id": "于晓薇:session_121",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 54.541,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-04-30",
+    "session_id": "冯浩然:session_120",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 42.014,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-03",
+    "session_id": "孙雨薇:session_123",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 31.522,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-02",
+    "session_id": "于晓薇:session_122",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 32.109,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-04",
+    "session_id": "孙雨薇:session_124",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 28.162,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-01",
+    "session_id": "冯浩然:session_121",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 53.568,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-05",
+    "session_id": "孙雨薇:session_125",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 18.061,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-03",
+    "session_id": "于晓薇:session_123",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 47.281,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-06",
+    "session_id": "孙雨薇:session_126",
+    "num_chunks": 1,
+    "num_messages": 40,
+    "latency_seconds": 51.831,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-02",
+    "session_id": "冯浩然:session_122",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 42.918,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-04",
+    "session_id": "于晓薇:session_124",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 53.176,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-07",
+    "session_id": "孙雨薇:session_127",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 42.366,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-03",
+    "session_id": "冯浩然:session_123",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 47.691,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-05",
+    "session_id": "于晓薇:session_125",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 41.041,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-08",
+    "session_id": "孙雨薇:session_128",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 37.322,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-06",
+    "session_id": "于晓薇:session_126",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 43.068,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-04",
+    "session_id": "冯浩然:session_124",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 53.399,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-07",
+    "session_id": "于晓薇:session_127",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 24.094,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-09",
+    "session_id": "孙雨薇:session_129",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 64.94,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-08",
+    "session_id": "于晓薇:session_128",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 32.552,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-05",
+    "session_id": "冯浩然:session_125",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 41.893,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-06",
+    "session_id": "冯浩然:session_126",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 41.128,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-10",
+    "session_id": "孙雨薇:session_130",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 58.909,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-09",
+    "session_id": "于晓薇:session_129",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 59.62,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-11",
+    "session_id": "孙雨薇:session_131",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 43.599,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-07",
+    "session_id": "冯浩然:session_127",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 58.754,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-10",
+    "session_id": "于晓薇:session_130",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 50.596,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-12",
+    "session_id": "孙雨薇:session_132",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 51.91,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-11",
+    "session_id": "于晓薇:session_131",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 42.126,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-08",
+    "session_id": "冯浩然:session_128",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 60.404,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-12",
+    "session_id": "于晓薇:session_132",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 43.422,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-13",
+    "session_id": "孙雨薇:session_133",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 54.306,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-09",
+    "session_id": "冯浩然:session_129",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 68.824,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-13",
+    "session_id": "于晓薇:session_133",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 47.893,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-14",
+    "session_id": "孙雨薇:session_134",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 61.981,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-14",
+    "session_id": "于晓薇:session_134",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 48.178,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-15",
+    "session_id": "孙雨薇:session_135",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 33.677,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-10",
+    "session_id": "冯浩然:session_130",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 71.556,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-11",
+    "session_id": "冯浩然:session_131",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 39.632,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-15",
+    "session_id": "于晓薇:session_135",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 41.274,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-16",
+    "session_id": "孙雨薇:session_136",
+    "num_chunks": 1,
+    "num_messages": 30,
+    "latency_seconds": 65.057,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-16",
+    "session_id": "于晓薇:session_136",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 28.73,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-17",
+    "session_id": "孙雨薇:session_137",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 28.793,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-12",
+    "session_id": "冯浩然:session_132",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 66.291,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-17",
+    "session_id": "于晓薇:session_137",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 31.005,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-18",
+    "session_id": "孙雨薇:session_138",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 53.218,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-18",
+    "session_id": "于晓薇:session_138",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 35.095,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-13",
+    "session_id": "冯浩然:session_133",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 55.081,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-19",
+    "session_id": "孙雨薇:session_139",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 42.548,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-19",
+    "session_id": "于晓薇:session_139",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 54.154,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-14",
+    "session_id": "冯浩然:session_134",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 53.094,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-20",
+    "session_id": "孙雨薇:session_140",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 47.244,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-15",
+    "session_id": "冯浩然:session_135",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 44.777,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-20",
+    "session_id": "于晓薇:session_140",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 71.51,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-16",
+    "session_id": "冯浩然:session_136",
+    "num_chunks": 1,
+    "num_messages": 35,
+    "latency_seconds": 39.301,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-21",
+    "session_id": "孙雨薇:session_141",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 59.124,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-21",
+    "session_id": "于晓薇:session_141",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 48.295,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-22",
+    "session_id": "孙雨薇:session_142",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 46.139,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-17",
+    "session_id": "冯浩然:session_137",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 56.307,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-22",
+    "session_id": "于晓薇:session_142",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 42.723,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-18",
+    "session_id": "冯浩然:session_138",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 24.482,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-23",
+    "session_id": "孙雨薇:session_143",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 51.494,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-23",
+    "session_id": "于晓薇:session_143",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 53.435,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-19",
+    "session_id": "冯浩然:session_139",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 51.281,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-24",
+    "session_id": "孙雨薇:session_144",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 37.78,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-24",
+    "session_id": "于晓薇:session_144",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 25.531,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-25",
+    "session_id": "于晓薇:session_145",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 27.369,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-20",
+    "session_id": "冯浩然:session_140",
+    "num_chunks": 1,
+    "num_messages": 32,
+    "latency_seconds": 50.751,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-25",
+    "session_id": "孙雨薇:session_145",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 53.658,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-21",
+    "session_id": "冯浩然:session_141",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 49.084,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-26",
+    "session_id": "孙雨薇:session_146",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 43.642,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-26",
+    "session_id": "于晓薇:session_146",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 68.52,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-22",
+    "session_id": "冯浩然:session_142",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 51.187,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-27",
+    "session_id": "孙雨薇:session_147",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 47.399,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-27",
+    "session_id": "于晓薇:session_147",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 56.831,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-28",
+    "session_id": "孙雨薇:session_148",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 38.16,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-23",
+    "session_id": "冯浩然:session_143",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 42.029,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-28",
+    "session_id": "于晓薇:session_148",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 40.402,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-24",
+    "session_id": "冯浩然:session_144",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 33.67,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-29",
+    "session_id": "孙雨薇:session_149",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 44.902,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-25",
+    "session_id": "冯浩然:session_145",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 35.6,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-29",
+    "session_id": "于晓薇:session_149",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 54.634,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-30",
+    "session_id": "孙雨薇:session_150",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 45.106,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-31",
+    "session_id": "孙雨薇:session_151",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 42.126,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-26",
+    "session_id": "冯浩然:session_146",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 67.73,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-30",
+    "session_id": "于晓薇:session_150",
+    "num_chunks": 1,
+    "num_messages": 30,
+    "latency_seconds": 66.177,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-01",
+    "session_id": "孙雨薇:session_152",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 51.33,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-31",
+    "session_id": "于晓薇:session_151",
+    "num_chunks": 1,
+    "num_messages": 35,
+    "latency_seconds": 40.207,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-27",
+    "session_id": "冯浩然:session_147",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 47.224,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-02",
+    "session_id": "孙雨薇:session_153",
+    "num_chunks": 1,
+    "num_messages": 38,
+    "latency_seconds": 20.077,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-03",
+    "session_id": "孙雨薇:session_154",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 48.683,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-28",
+    "session_id": "冯浩然:session_148",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 56.913,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-01",
+    "session_id": "于晓薇:session_152",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 73.922,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-29",
+    "session_id": "冯浩然:session_149",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 20.636,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-02",
+    "session_id": "于晓薇:session_153",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 46.209,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-30",
+    "session_id": "冯浩然:session_150",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 45.845,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-05-31",
+    "session_id": "冯浩然:session_151",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 23.202,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-03",
+    "session_id": "于晓薇:session_154",
+    "num_chunks": 1,
+    "num_messages": 37,
+    "latency_seconds": 37.682,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-04",
+    "session_id": "孙雨薇:session_155",
+    "num_chunks": 1,
+    "num_messages": 9,
+    "latency_seconds": 104.992,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-04",
+    "session_id": "于晓薇:session_155",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 34.274,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-05",
+    "session_id": "孙雨薇:session_156",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 43.015,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-01",
+    "session_id": "冯浩然:session_152",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 64.741,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-05",
+    "session_id": "于晓薇:session_156",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 29.124,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-06",
+    "session_id": "孙雨薇:session_157",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 35.89,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-06",
+    "session_id": "于晓薇:session_157",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 26.739,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-02",
+    "session_id": "冯浩然:session_153",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 48.273,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-07",
+    "session_id": "孙雨薇:session_158",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 58.474,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-07",
+    "session_id": "于晓薇:session_158",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 51.293,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-03",
+    "session_id": "冯浩然:session_154",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 57.398,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-08",
+    "session_id": "孙雨薇:session_159",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 38.861,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-08",
+    "session_id": "于晓薇:session_159",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 41.797,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-04",
+    "session_id": "冯浩然:session_155",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 35.327,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-05",
+    "session_id": "冯浩然:session_156",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 42.643,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-09",
+    "session_id": "孙雨薇:session_160",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 43.998,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-09",
+    "session_id": "于晓薇:session_160",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 69.219,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-10",
+    "session_id": "于晓薇:session_161",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 36.14,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-06",
+    "session_id": "冯浩然:session_157",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 71.326,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-10",
+    "session_id": "孙雨薇:session_161",
+    "num_chunks": 1,
+    "num_messages": 40,
+    "latency_seconds": 59.995,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-11",
+    "session_id": "孙雨薇:session_162",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 33.368,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-07",
+    "session_id": "冯浩然:session_158",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 44.94,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-11",
+    "session_id": "于晓薇:session_162",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 50.268,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-12",
+    "session_id": "孙雨薇:session_163",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 25.759,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-12",
+    "session_id": "于晓薇:session_163",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 26.747,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-08",
+    "session_id": "冯浩然:session_159",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 39.739,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-13",
+    "session_id": "孙雨薇:session_164",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 36.157,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-09",
+    "session_id": "冯浩然:session_160",
+    "num_chunks": 1,
+    "num_messages": 9,
+    "latency_seconds": 28.248,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-14",
+    "session_id": "孙雨薇:session_165",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 29.351,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-13",
+    "session_id": "于晓薇:session_164",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 64.649,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-14",
+    "session_id": "于晓薇:session_165",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 25.659,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-10",
+    "session_id": "冯浩然:session_161",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 55.493,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-15",
+    "session_id": "孙雨薇:session_166",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 32.855,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-11",
+    "session_id": "冯浩然:session_162",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 39.892,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-16",
+    "session_id": "孙雨薇:session_167",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 37.605,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-15",
+    "session_id": "于晓薇:session_166",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 104.339,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-17",
+    "session_id": "孙雨薇:session_168",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 50.544,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-12",
+    "session_id": "冯浩然:session_163",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 77.705,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-16",
+    "session_id": "于晓薇:session_167",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 45.772,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-18",
+    "session_id": "孙雨薇:session_169",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 38.753,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-13",
+    "session_id": "冯浩然:session_164",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 37.576,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-17",
+    "session_id": "于晓薇:session_168",
+    "num_chunks": 1,
+    "num_messages": 6,
+    "latency_seconds": 21.701,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-19",
+    "session_id": "孙雨薇:session_170",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 39.275,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-18",
+    "session_id": "于晓薇:session_169",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 44.311,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-20",
+    "session_id": "孙雨薇:session_171",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 34.378,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-14",
+    "session_id": "冯浩然:session_165",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 62.306,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-19",
+    "session_id": "于晓薇:session_170",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 34.27,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-21",
+    "session_id": "孙雨薇:session_172",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 51.704,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-15",
+    "session_id": "冯浩然:session_166",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 46.361,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-22",
+    "session_id": "孙雨薇:session_173",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 28.485,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-20",
+    "session_id": "于晓薇:session_171",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 46.844,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-16",
+    "session_id": "冯浩然:session_167",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 44.842,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-21",
+    "session_id": "于晓薇:session_172",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 38.856,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-23",
+    "session_id": "孙雨薇:session_174",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 51.687,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-17",
+    "session_id": "冯浩然:session_168",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 48.354,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-22",
+    "session_id": "于晓薇:session_173",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 49.197,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-24",
+    "session_id": "孙雨薇:session_175",
+    "num_chunks": 1,
+    "num_messages": 30,
+    "latency_seconds": 57.131,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-18",
+    "session_id": "冯浩然:session_169",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 41.306,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-25",
+    "session_id": "孙雨薇:session_176",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 32.251,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-23",
+    "session_id": "于晓薇:session_174",
+    "num_chunks": 1,
+    "num_messages": 30,
+    "latency_seconds": 55.37,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-19",
+    "session_id": "冯浩然:session_170",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 38.6,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-20",
+    "session_id": "冯浩然:session_171",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 31.786,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-24",
+    "session_id": "于晓薇:session_175",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 52.652,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-26",
+    "session_id": "孙雨薇:session_177",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 59.12,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-25",
+    "session_id": "于晓薇:session_176",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 30.522,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-27",
+    "session_id": "孙雨薇:session_178",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 35.633,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-21",
+    "session_id": "冯浩然:session_172",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 57.823,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-22",
+    "session_id": "冯浩然:session_173",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 31.553,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-28",
+    "session_id": "孙雨薇:session_179",
+    "num_chunks": 1,
+    "num_messages": 30,
+    "latency_seconds": 59.822,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-26",
+    "session_id": "于晓薇:session_177",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 72.684,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-27",
+    "session_id": "于晓薇:session_178",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 28.077,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-23",
+    "session_id": "冯浩然:session_174",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 51.273,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-29",
+    "session_id": "孙雨薇:session_180",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 72.993,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-28",
+    "session_id": "于晓薇:session_179",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 54.318,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-24",
+    "session_id": "冯浩然:session_175",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 42.621,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-30",
+    "session_id": "孙雨薇:session_181",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 49.9,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-25",
+    "session_id": "冯浩然:session_176",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 48.179,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-29",
+    "session_id": "于晓薇:session_180",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 77.503,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-01",
+    "session_id": "孙雨薇:session_182",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 49.45,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-30",
+    "session_id": "于晓薇:session_181",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 46.201,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-26",
+    "session_id": "冯浩然:session_177",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 73.415,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-02",
+    "session_id": "孙雨薇:session_183",
+    "num_chunks": 1,
+    "num_messages": 9,
+    "latency_seconds": 32.464,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-01",
+    "session_id": "于晓薇:session_182",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 51.205,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-27",
+    "session_id": "冯浩然:session_178",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 49.99,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-03",
+    "session_id": "孙雨薇:session_184",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 52.655,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-04",
+    "session_id": "孙雨薇:session_185",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 26.459,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-02",
+    "session_id": "于晓薇:session_183",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 51.225,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-28",
+    "session_id": "冯浩然:session_179",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 51.985,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-05",
+    "session_id": "孙雨薇:session_186",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 46.086,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-03",
+    "session_id": "于晓薇:session_184",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 52.271,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-29",
+    "session_id": "冯浩然:session_180",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 55.231,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-06",
+    "session_id": "孙雨薇:session_187",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 29.689,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-06-30",
+    "session_id": "冯浩然:session_181",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 30.602,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-07",
+    "session_id": "孙雨薇:session_188",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 26.465,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-04",
+    "session_id": "于晓薇:session_185",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 55.766,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-01",
+    "session_id": "冯浩然:session_182",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 48.574,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-05",
+    "session_id": "于晓薇:session_186",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 46.582,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-08",
+    "session_id": "孙雨薇:session_189",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 54.582,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-02",
+    "session_id": "冯浩然:session_183",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 41.01,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-06",
+    "session_id": "于晓薇:session_187",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 33.152,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-09",
+    "session_id": "孙雨薇:session_190",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 45.812,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-07",
+    "session_id": "于晓薇:session_188",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 41.078,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-03",
+    "session_id": "冯浩然:session_184",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 54.398,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-10",
+    "session_id": "孙雨薇:session_191",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 62.635,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-08",
+    "session_id": "于晓薇:session_189",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 55.627,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-04",
+    "session_id": "冯浩然:session_185",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 54.987,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-09",
+    "session_id": "于晓薇:session_190",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 42.421,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-05",
+    "session_id": "冯浩然:session_186",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 44.26,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-11",
+    "session_id": "孙雨薇:session_192",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 60.574,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-12",
+    "session_id": "孙雨薇:session_193",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 46.051,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-06",
+    "session_id": "冯浩然:session_187",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 63.749,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-10",
+    "session_id": "于晓薇:session_191",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 67.11,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-13",
+    "session_id": "孙雨薇:session_194",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 29.025,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-07",
+    "session_id": "冯浩然:session_188",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 42.943,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-11",
+    "session_id": "于晓薇:session_192",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 49.752,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-14",
+    "session_id": "孙雨薇:session_195",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 49.278,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-08",
+    "session_id": "冯浩然:session_189",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 43.252,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-12",
+    "session_id": "于晓薇:session_193",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 50.438,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-15",
+    "session_id": "孙雨薇:session_196",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 48.799,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-09",
+    "session_id": "冯浩然:session_190",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 59.181,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-13",
+    "session_id": "于晓薇:session_194",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 39.843,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-14",
+    "session_id": "于晓薇:session_195",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 43.27,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-16",
+    "session_id": "孙雨薇:session_197",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 56.093,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-10",
+    "session_id": "冯浩然:session_191",
+    "num_chunks": 1,
+    "num_messages": 34,
+    "latency_seconds": 61.352,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-17",
+    "session_id": "孙雨薇:session_198",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 43.62,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-15",
+    "session_id": "于晓薇:session_196",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 39.717,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-11",
+    "session_id": "冯浩然:session_192",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 47.592,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-18",
+    "session_id": "孙雨薇:session_199",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 46.262,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-16",
+    "session_id": "于晓薇:session_197",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 43.096,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-12",
+    "session_id": "冯浩然:session_193",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 42.095,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-19",
+    "session_id": "孙雨薇:session_200",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 54.018,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-13",
+    "session_id": "冯浩然:session_194",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 55.593,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-17",
+    "session_id": "于晓薇:session_198",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 72.14,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-20",
+    "session_id": "孙雨薇:session_201",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 35.414,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-14",
+    "session_id": "冯浩然:session_195",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 49.561,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-18",
+    "session_id": "于晓薇:session_199",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 33.209,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-21",
+    "session_id": "孙雨薇:session_202",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 50.878,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-19",
+    "session_id": "于晓薇:session_200",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 50.78,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-15",
+    "session_id": "冯浩然:session_196",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 36.21,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-20",
+    "session_id": "于晓薇:session_201",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 40.231,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-22",
+    "session_id": "孙雨薇:session_203",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 73.995,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-16",
+    "session_id": "冯浩然:session_197",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 45.84,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-23",
+    "session_id": "孙雨薇:session_204",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 30.582,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-21",
+    "session_id": "于晓薇:session_202",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 42.588,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-17",
+    "session_id": "冯浩然:session_198",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 52.397,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-24",
+    "session_id": "孙雨薇:session_205",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 65.882,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-22",
+    "session_id": "于晓薇:session_203",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 40.468,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-18",
+    "session_id": "冯浩然:session_199",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 52.563,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-23",
+    "session_id": "于晓薇:session_204",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 29.865,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-25",
+    "session_id": "孙雨薇:session_206",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 41.921,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-19",
+    "session_id": "冯浩然:session_200",
+    "num_chunks": 1,
+    "num_messages": 41,
+    "latency_seconds": 43.223,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-24",
+    "session_id": "于晓薇:session_205",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 47.88,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-26",
+    "session_id": "孙雨薇:session_207",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 43.401,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-25",
+    "session_id": "于晓薇:session_206",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 36.247,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-27",
+    "session_id": "孙雨薇:session_208",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 50.154,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-20",
+    "session_id": "冯浩然:session_201",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 86.766,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-26",
+    "session_id": "于晓薇:session_207",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 32.678,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-21",
+    "session_id": "冯浩然:session_202",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 47.406,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-28",
+    "session_id": "孙雨薇:session_209",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 49.948,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-27",
+    "session_id": "于晓薇:session_208",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 68.862,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-22",
+    "session_id": "冯浩然:session_203",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 34.688,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-28",
+    "session_id": "于晓薇:session_209",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 32.01,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-29",
+    "session_id": "孙雨薇:session_210",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 57.417,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-23",
+    "session_id": "冯浩然:session_204",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 60.811,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-29",
+    "session_id": "于晓薇:session_210",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 38.229,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-30",
+    "session_id": "孙雨薇:session_211",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 43.555,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-30",
+    "session_id": "于晓薇:session_211",
+    "num_chunks": 1,
+    "num_messages": 9,
+    "latency_seconds": 29.073,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-24",
+    "session_id": "冯浩然:session_205",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 47.429,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-31",
+    "session_id": "孙雨薇:session_212",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 53.674,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-31",
+    "session_id": "于晓薇:session_212",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 46.514,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-25",
+    "session_id": "冯浩然:session_206",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 58.226,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-01",
+    "session_id": "于晓薇:session_213",
+    "num_chunks": 1,
+    "num_messages": 8,
+    "latency_seconds": 36.281,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-26",
+    "session_id": "冯浩然:session_207",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 33.334,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-01",
+    "session_id": "孙雨薇:session_213",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 47.133,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-02",
+    "session_id": "于晓薇:session_214",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 33.755,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-27",
+    "session_id": "冯浩然:session_208",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 39.26,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-02",
+    "session_id": "孙雨薇:session_214",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 38.731,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-03",
+    "session_id": "于晓薇:session_215",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 45.202,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-03",
+    "session_id": "孙雨薇:session_215",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 35.728,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-04",
+    "session_id": "于晓薇:session_216",
+    "num_chunks": 1,
+    "num_messages": 32,
+    "latency_seconds": 46.888,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-04",
+    "session_id": "孙雨薇:session_216",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 25.758,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-28",
+    "session_id": "冯浩然:session_209",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 65.387,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-29",
+    "session_id": "冯浩然:session_210",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 44.838,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-05",
+    "session_id": "于晓薇:session_217",
+    "num_chunks": 1,
+    "num_messages": 35,
+    "latency_seconds": 57.61,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-05",
+    "session_id": "孙雨薇:session_217",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 62.0,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-06",
+    "session_id": "于晓薇:session_218",
+    "num_chunks": 1,
+    "num_messages": 29,
+    "latency_seconds": 39.325,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-30",
+    "session_id": "冯浩然:session_211",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 48.753,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-06",
+    "session_id": "孙雨薇:session_218",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 44.381,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-07",
+    "session_id": "孙雨薇:session_219",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 33.32,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-07",
+    "session_id": "于晓薇:session_219",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 44.456,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-07-31",
+    "session_id": "冯浩然:session_212",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 49.664,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-08",
+    "session_id": "于晓薇:session_220",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 32.69,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-08",
+    "session_id": "孙雨薇:session_220",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 37.399,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-09",
+    "session_id": "于晓薇:session_221",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 29.137,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-01",
+    "session_id": "冯浩然:session_213",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 51.893,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-09",
+    "session_id": "孙雨薇:session_221",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 43.785,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-02",
+    "session_id": "冯浩然:session_214",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 30.839,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-10",
+    "session_id": "于晓薇:session_222",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 43.287,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-10",
+    "session_id": "孙雨薇:session_222",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 44.55,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-11",
+    "session_id": "于晓薇:session_223",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 43.598,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-03",
+    "session_id": "冯浩然:session_215",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 55.995,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-11",
+    "session_id": "孙雨薇:session_223",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 36.098,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-04",
+    "session_id": "冯浩然:session_216",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 38.936,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-12",
+    "session_id": "于晓薇:session_224",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 49.406,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "session_id": "于晓薇:session_225",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 21.563,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-12",
+    "session_id": "孙雨薇:session_224",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 52.082,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-05",
+    "session_id": "冯浩然:session_217",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 34.479,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "session_id": "于晓薇:session_226",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 35.377,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "session_id": "孙雨薇:session_225",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 29.461,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-06",
+    "session_id": "冯浩然:session_218",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 54.756,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "session_id": "孙雨薇:session_226",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 53.783,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-07",
+    "session_id": "冯浩然:session_219",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 42.058,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-15",
+    "session_id": "于晓薇:session_227",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 52.303,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-15",
+    "session_id": "孙雨薇:session_227",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 42.798,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-16",
+    "session_id": "于晓薇:session_228",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 39.955,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-08",
+    "session_id": "冯浩然:session_220",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 40.285,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-16",
+    "session_id": "孙雨薇:session_228",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 41.567,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-17",
+    "session_id": "于晓薇:session_229",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 37.94,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-18",
+    "session_id": "于晓薇:session_230",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 27.303,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-09",
+    "session_id": "冯浩然:session_221",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 71.43,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-17",
+    "session_id": "孙雨薇:session_229",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 43.705,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-19",
+    "session_id": "于晓薇:session_231",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 36.084,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-10",
+    "session_id": "冯浩然:session_222",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 61.076,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-18",
+    "session_id": "孙雨薇:session_230",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 47.385,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-19",
+    "session_id": "孙雨薇:session_231",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 20.764,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-11",
+    "session_id": "冯浩然:session_223",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 30.791,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-20",
+    "session_id": "于晓薇:session_232",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 54.3,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-12",
+    "session_id": "冯浩然:session_224",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 43.677,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-20",
+    "session_id": "孙雨薇:session_232",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 26.2,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-21",
+    "session_id": "于晓薇:session_233",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 38.319,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-21",
+    "session_id": "孙雨薇:session_233",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 33.819,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-22",
+    "session_id": "于晓薇:session_234",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 37.675,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-13",
+    "session_id": "冯浩然:session_225",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 62.768,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-22",
+    "session_id": "孙雨薇:session_234",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 40.192,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-23",
+    "session_id": "于晓薇:session_235",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 33.283,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-23",
+    "session_id": "孙雨薇:session_235",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 37.412,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-24",
+    "session_id": "于晓薇:session_236",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 36.477,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-14",
+    "session_id": "冯浩然:session_226",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 58.561,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-24",
+    "session_id": "孙雨薇:session_236",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 30.036,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-25",
+    "session_id": "于晓薇:session_237",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 47.051,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-25",
+    "session_id": "孙雨薇:session_237",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 46.048,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-26",
+    "session_id": "于晓薇:session_238",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 60.077,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-15",
+    "session_id": "冯浩然:session_227",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 52.036,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-26",
+    "session_id": "孙雨薇:session_238",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 50.273,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-27",
+    "session_id": "于晓薇:session_239",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 36.39,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-16",
+    "session_id": "冯浩然:session_228",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 37.849,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-27",
+    "session_id": "孙雨薇:session_239",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 40.414,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-28",
+    "session_id": "于晓薇:session_240",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 17.84,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-28",
+    "session_id": "孙雨薇:session_240",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 40.044,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-17",
+    "session_id": "冯浩然:session_229",
+    "num_chunks": 1,
+    "num_messages": 32,
+    "latency_seconds": 56.703,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-18",
+    "session_id": "冯浩然:session_230",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 41.47,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-29",
+    "session_id": "于晓薇:session_241",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 54.937,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-29",
+    "session_id": "孙雨薇:session_241",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 34.549,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-30",
+    "session_id": "孙雨薇:session_242",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 38.623,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-30",
+    "session_id": "于晓薇:session_242",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 59.308,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-19",
+    "session_id": "冯浩然:session_231",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 55.604,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-31",
+    "session_id": "孙雨薇:session_243",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 48.282,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-31",
+    "session_id": "于晓薇:session_243",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 44.283,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-01",
+    "session_id": "于晓薇:session_244",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 32.325,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-20",
+    "session_id": "冯浩然:session_232",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 31.44,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-01",
+    "session_id": "孙雨薇:session_244",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 54.249,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-02",
+    "session_id": "孙雨薇:session_245",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 25.917,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-02",
+    "session_id": "于晓薇:session_245",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 44.592,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-21",
+    "session_id": "冯浩然:session_233",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 51.556,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-03",
+    "session_id": "孙雨薇:session_246",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 46.381,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-03",
+    "session_id": "于晓薇:session_246",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 52.353,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-22",
+    "session_id": "冯浩然:session_234",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 73.083,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-04",
+    "session_id": "孙雨薇:session_247",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 41.056,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-04",
+    "session_id": "于晓薇:session_247",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 39.359,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-23",
+    "session_id": "冯浩然:session_235",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 39.496,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-05",
+    "session_id": "于晓薇:session_248",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 47.295,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-05",
+    "session_id": "孙雨薇:session_248",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 50.588,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-06",
+    "session_id": "孙雨薇:session_249",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 32.611,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-24",
+    "session_id": "冯浩然:session_236",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 59.807,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-06",
+    "session_id": "于晓薇:session_249",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 62.371,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-25",
+    "session_id": "冯浩然:session_237",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 31.905,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-07",
+    "session_id": "孙雨薇:session_250",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 28.344,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-07",
+    "session_id": "于晓薇:session_250",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 42.523,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-26",
+    "session_id": "冯浩然:session_238",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 54.416,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-08",
+    "session_id": "孙雨薇:session_251",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 49.076,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-08",
+    "session_id": "于晓薇:session_251",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 34.204,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-09",
+    "session_id": "于晓薇:session_252",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 53.185,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-27",
+    "session_id": "冯浩然:session_239",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 48.796,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-09",
+    "session_id": "孙雨薇:session_252",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 51.384,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-10",
+    "session_id": "于晓薇:session_253",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 21.998,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-10",
+    "session_id": "孙雨薇:session_253",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 44.104,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-28",
+    "session_id": "冯浩然:session_240",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 46.863,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-11",
+    "session_id": "于晓薇:session_254",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 47.846,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-29",
+    "session_id": "冯浩然:session_241",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 30.812,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-11",
+    "session_id": "孙雨薇:session_254",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 46.546,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-12",
+    "session_id": "于晓薇:session_255",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 44.466,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-12",
+    "session_id": "孙雨薇:session_255",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 41.5,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-30",
+    "session_id": "冯浩然:session_242",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 60.948,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-13",
+    "session_id": "于晓薇:session_256",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 47.011,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-13",
+    "session_id": "孙雨薇:session_256",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 36.56,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-08-31",
+    "session_id": "冯浩然:session_243",
+    "num_chunks": 1,
+    "num_messages": 23,
+    "latency_seconds": 35.109,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-14",
+    "session_id": "于晓薇:session_257",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 47.436,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-01",
+    "session_id": "冯浩然:session_244",
+    "num_chunks": 1,
+    "num_messages": 13,
+    "latency_seconds": 43.197,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-14",
+    "session_id": "孙雨薇:session_257",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 48.24,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-15",
+    "session_id": "于晓薇:session_258",
+    "num_chunks": 1,
+    "num_messages": 28,
+    "latency_seconds": 22.541,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-16",
+    "session_id": "于晓薇:session_259",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 46.339,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-02",
+    "session_id": "冯浩然:session_245",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 60.531,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-03",
+    "session_id": "冯浩然:session_246",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 21.103,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-17",
+    "session_id": "于晓薇:session_260",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 50.577,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-15",
+    "session_id": "孙雨薇:session_258",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 48.211,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-04",
+    "session_id": "冯浩然:session_247",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 64.033,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-16",
+    "session_id": "孙雨薇:session_259",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 54.915,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-18",
+    "session_id": "于晓薇:session_261",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 52.506,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-05",
+    "session_id": "冯浩然:session_248",
+    "num_chunks": 1,
+    "num_messages": 44,
+    "latency_seconds": 72.218,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-17",
+    "session_id": "孙雨薇:session_260",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 53.372,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-19",
+    "session_id": "于晓薇:session_262",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 53.928,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-06",
+    "session_id": "冯浩然:session_249",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 46.465,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-18",
+    "session_id": "孙雨薇:session_261",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 46.529,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-20",
+    "session_id": "于晓薇:session_263",
+    "num_chunks": 1,
+    "num_messages": 31,
+    "latency_seconds": 46.317,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-07",
+    "session_id": "冯浩然:session_250",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 51.058,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-19",
+    "session_id": "孙雨薇:session_262",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 50.199,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-21",
+    "session_id": "于晓薇:session_264",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 59.111,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-08",
+    "session_id": "冯浩然:session_251",
+    "num_chunks": 1,
+    "num_messages": 24,
+    "latency_seconds": 42.055,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-20",
+    "session_id": "孙雨薇:session_263",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 56.352,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-09",
+    "session_id": "冯浩然:session_252",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 63.424,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-22",
+    "session_id": "于晓薇:session_265",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 70.812,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-21",
+    "session_id": "孙雨薇:session_264",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 45.946,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-23",
+    "session_id": "于晓薇:session_266",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 53.2,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-22",
+    "session_id": "孙雨薇:session_265",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 56.18,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-24",
+    "session_id": "于晓薇:session_267",
+    "num_chunks": 1,
+    "num_messages": 5,
+    "latency_seconds": 46.477,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-10",
+    "session_id": "冯浩然:session_253",
+    "num_chunks": 1,
+    "num_messages": 30,
+    "latency_seconds": 63.697,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-23",
+    "session_id": "孙雨薇:session_266",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 54.99,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-11",
+    "session_id": "冯浩然:session_254",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 40.313,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-24",
+    "session_id": "孙雨薇:session_267",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 36.479,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-25",
+    "session_id": "于晓薇:session_268",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 71.508,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-12",
+    "session_id": "冯浩然:session_255",
+    "num_chunks": 1,
+    "num_messages": 41,
+    "latency_seconds": 44.541,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-25",
+    "session_id": "孙雨薇:session_268",
+    "num_chunks": 1,
+    "num_messages": 16,
+    "latency_seconds": 40.717,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-13",
+    "session_id": "冯浩然:session_256",
+    "num_chunks": 1,
+    "num_messages": 25,
+    "latency_seconds": 62.8,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-26",
+    "session_id": "于晓薇:session_269",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 56.622,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-26",
+    "session_id": "孙雨薇:session_269",
+    "num_chunks": 1,
+    "num_messages": 22,
+    "latency_seconds": 61.791,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-27",
+    "session_id": "于晓薇:session_270",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 31.513,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-27",
+    "session_id": "孙雨薇:session_270",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 44.086,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-14",
+    "session_id": "冯浩然:session_257",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 58.237,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-28",
+    "session_id": "于晓薇:session_271",
+    "num_chunks": 1,
+    "num_messages": 10,
+    "latency_seconds": 50.574,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-28",
+    "session_id": "孙雨薇:session_271",
+    "num_chunks": 1,
+    "num_messages": 11,
+    "latency_seconds": 35.739,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-29",
+    "session_id": "于晓薇:session_272",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 27.612,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-15",
+    "session_id": "冯浩然:session_258",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 48.308,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-29",
+    "session_id": "孙雨薇:session_272",
+    "num_chunks": 1,
+    "num_messages": 27,
+    "latency_seconds": 42.945,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-30",
+    "session_id": "于晓薇:session_273",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 37.275,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-16",
+    "session_id": "冯浩然:session_259",
+    "num_chunks": 1,
+    "num_messages": 15,
+    "latency_seconds": 32.346,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-30",
+    "session_id": "孙雨薇:session_273",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 37.973,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-17",
+    "session_id": "冯浩然:session_260",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 40.291,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-18",
+    "session_id": "冯浩然:session_261",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 48.774,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-19",
+    "session_id": "冯浩然:session_262",
+    "num_chunks": 1,
+    "num_messages": 18,
+    "latency_seconds": 75.712,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-20",
+    "session_id": "冯浩然:session_263",
+    "num_chunks": 1,
+    "num_messages": 32,
+    "latency_seconds": 80.92,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-21",
+    "session_id": "冯浩然:session_264",
+    "num_chunks": 1,
+    "num_messages": 19,
+    "latency_seconds": 42.729,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-22",
+    "session_id": "冯浩然:session_265",
+    "num_chunks": 1,
+    "num_messages": 9,
+    "latency_seconds": 41.943,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-23",
+    "session_id": "冯浩然:session_266",
+    "num_chunks": 1,
+    "num_messages": 20,
+    "latency_seconds": 41.77,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-24",
+    "session_id": "冯浩然:session_267",
+    "num_chunks": 1,
+    "num_messages": 8,
+    "latency_seconds": 38.422,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-25",
+    "session_id": "冯浩然:session_268",
+    "num_chunks": 1,
+    "num_messages": 14,
+    "latency_seconds": 36.533,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-26",
+    "session_id": "冯浩然:session_269",
+    "num_chunks": 1,
+    "num_messages": 12,
+    "latency_seconds": 27.682,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-27",
+    "session_id": "冯浩然:session_270",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 38.623,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-28",
+    "session_id": "冯浩然:session_271",
+    "num_chunks": 1,
+    "num_messages": 21,
+    "latency_seconds": 41.424,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-29",
+    "session_id": "冯浩然:session_272",
+    "num_chunks": 1,
+    "num_messages": 17,
+    "latency_seconds": 53.614,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  },
+  {
+    "date": "2025-09-30",
+    "session_id": "冯浩然:session_273",
+    "num_chunks": 1,
+    "num_messages": 26,
+    "latency_seconds": 55.083,
+    "added": 1,
+    "failed": 0,
+    "metadata": {
+      "type": "hindsight",
+      "total_chunks": 1,
+      "added": 1,
+      "failed": 0
+    }
+  }
+]

@@ -1,0 +1,663 @@
+{
+  "total_questions": 25,
+  "correct": 24,
+  "accuracy": 0.96,
+  "weighted_score": 0.912,
+  "detailed_results": [
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa26",
+      "question": "（提问时间：2025-08-15）儿童节那天和儿子修台灯的事你还记得吧？修好后我特意叮嘱妻子别让涵涵乱碰，那盏灯后来被郑重地放到了轩轩书桌的什么位置？",
+      "golden_answer": "放在了轩轩书桌的右上角。",
+      "generated_answer": "右上角",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "准确回答出台灯被放在了轩轩书桌的右上角",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_lumingqiang_qa62",
+      "question": "（提问时间：2025-08-15）几个月前我去爸妈家那次，中午吃完饭后我爸在阳台教我打理辣椒和生菜，我记得后来我还用手机问过你关于浇水施肥的注意事项，当时你是怎么说的来着？",
+      "golden_answer": "建议每天早晚各浇一次水，要浇透至盆底出水，生菜需水量大辣椒稍耐旱；复合肥每10到15天一次，按1:800稀释后施用，也可以交替使用有机液肥。",
+      "generated_answer": "根据记忆，2025年3月23日你在父母家阳台给辣椒和生菜浇了水、施了复合肥后，问过我浇水频率和施肥方法。我当时是这样说的：\n\n浇水方面：海口气候湿热，春季晴天建议每天早晚各浇一次，表土见干即浇，浇透至盆底出水；生菜苗期需水量大，辣椒稍耐旱。滴灌器要根据盆土出水量微调，确保每次浇透但不积水。\n\n施肥方面：复合肥建议每10-15天一次，稀释至1:800；若想更安全，可交替使用有机液肥。另外，之前3月22日你也问过复合肥怎么选，我当时建议选氮磷钾比例20-10-10左右的水溶性复合肥，每盆每次取3-5粒（约0.5克）溶于500ml水浇灌根部，每7-10天一次，施肥后第二天再浇水一次促进吸收；生菜苗用量减半，避免徒长。\n\n病虫害预防方面：每周喷一次兑水的苦楝油可以防蚜虫；白粉病要注意通风、避免叶片过湿，发病初期可喷小苏打溶液（1茶匙兑1升水），并检查叶片背面。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答中提到浇水频率为每天早晚各一次",
+          "hit": true
+        },
+        {
+          "description": "回答中提到浇水要浇透至盆底出水",
+          "hit": true
+        },
+        {
+          "description": "回答中提到生菜需水量大，辣椒稍耐旱",
+          "hit": true
+        },
+        {
+          "description": "回答中提到复合肥每10-15天一次，稀释至1:800",
+          "hit": true
+        },
+        {
+          "description": "回答中提到可以交替使用有机液肥",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa10",
+      "question": "（提问时间：2025-08-15）记得今年2月18号我跟你聊过一枚镍币，我当时好像提到上面有个什么特征来着？好像还挺值钱的？",
+      "golden_answer": "特征是“A字缺笔”，你当时说这枚错版镍币市场估值在5-8万左右。",
+      "generated_answer": "是的，2025年2月18日您和我聊过一枚错版镍币。它是一枚民国二十五年孙像镍币，最明显的特征是正面“A”字横笔缺失（即“A字缺笔”），属于错版币。当天藏友赵建国从高清图判断其特征很像未公开试铸样币或模具缺陷趣味品，市场估值约5-8万元，并建议送PCGS或NGC评级。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出镍币特征是“A字缺笔”",
+          "hit": true
+        },
+        {
+          "description": "正确指出估值范围在5-8万左右",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa20",
+      "question": "（提问时间：2025-08-15）我记得上回教爸妈用那个智能灯泡的时候，我爸表面上有点不屑，但最后还是夸了一句，他当时具体说了什么来着？我一点都想不起来了。",
+      "golden_answer": "父亲叶建国夸了一句“还有点用处”。",
+      "generated_answer": "爸爸当时说的是：“还有点用处”。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确回答父亲夸的具体话语是“还有点用处”",
+          "hit": true
+        },
+        {
+          "description": "明确回答是父亲叶建国（或我爸）说的",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa22",
+      "question": "（提问时间：2025-08-15）我跟李想那次搞支付回调超时，最后定下来用什么方案解决的？",
+      "golden_answer": "你提出了增加异步回调队列和超时重试机制。",
+      "generated_answer": "最后定下来采用“异步回调队列 + 超时重试机制”的方案来解决支付接口回调超时问题。具体是：在2025年6月10日与李想碰头分析后，定位为第三方支付平台高峰期响应慢导致超时，提出异步回调队列和超时重试机制；随后在2025年6月11日与李想加班进行代码重构、单元测试和压力测试，修复了并发超时问题。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "明确指出解决方案包括引入异步回调队列机制",
+          "hit": true
+        },
+        {
+          "description": "明确指出解决方案包括引入超时重试机制",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa28",
+      "question": "（提问时间：2025-08-15）之前电信师傅来家里升级千兆宽带，我记得当时师傅挺热心的，但就是想不起他叫啥了，帮我查查？",
+      "golden_answer": "李师傅",
+      "generated_answer": "李师傅",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别师傅姓氏为李",
+          "hit": true
+        },
+        {
+          "description": "正确称呼为‘李师傅’",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa52",
+      "question": "（提问时间：2025-08-15）我记得那天办房产证，跟卖方签了一个很重要的审批表格，具体叫什么名字来着？我一时想不起来了。",
+      "golden_answer": "《不动产登记申请审批表》",
+      "generated_answer": "《不动产登记申请审批表》",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确回答表格全称为《不动产登记申请审批表》",
+          "hit": true
+        },
+        {
+          "description": "回答中未出现其他无关或错误信息",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa55",
+      "question": "（提问时间：2025-08-15）跟发小去试驾特斯拉那天，我在备忘录里写了一段关于底盘悬挂的笔记，你能帮我找出来我写了什么吗？",
+      "golden_answer": "你记录了试驾Model Y的悬挂感受：偏硬，路感清晰，过减速带有点颠，但整体可控，转向手感好评。",
+      "generated_answer": "2025年5月24日试驾Model Y后，你在备忘录中写的“Model Y试驾感受”笔记内容是：悬挂偏硬，路感清晰，过减速带有点颠，但整体可控，转向手感好评。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别笔记涉及的事件为试驾Model Y",
+          "hit": true
+        },
+        {
+          "description": "正确指出悬挂偏硬、路感清晰",
+          "hit": true
+        },
+        {
+          "description": "正确指出过减速带有颠簸感但整体可控",
+          "hit": true
+        },
+        {
+          "description": "正确指出转向手感好评",
+          "hit": true
+        },
+        {
+          "description": "完整复述所有内容，无遗漏",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa61",
+      "question": "（提问时间：2025-08-15）我那天去公积金中心办完那个按月冲还贷，月供后来每个月变成多少了？我记得之前压力挺大的，办完是不是轻松了不少？",
+      "golden_answer": "家庭现金月供从4200元降至1200元，每月少还3000元。",
+      "generated_answer": "你办完按月冲还贷后，按2025年5月8日的办理记录，公积金每月自动划转3000元冲抵房贷，家庭现金月供从4200元降到1200元/月，自2025年6月起生效。所以压力确实明显减轻。不过，2025年6月15日你给妻子发短信时说“月供才800”，妻子回复说应该是1200元；另外2025年6月5日还有一条记录显示招商银行60万商业贷款每月还3700元、公积金冲抵3000元后家庭额外支出700元。因此最准确的说法是：以公积金中心办理记录为准，月供降为1200元/月。",
+      "question_types": [
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出办理后家庭现金月供为1200元",
+          "hit": true
+        },
+        {
+          "description": "正确指出每月现金少还3000元（或从4200元降至1200元）",
+          "hit": true
+        },
+        {
+          "description": "正确理解并表述为'现金月供'（区别于总月供或公积金部分）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa357",
+      "question": "（提问时间：2025-08-15）我在技术与编程领域参加过哪些课程、培训或认证？",
+      "golden_answer": "参加了Python全栈进阶实战课程（结业作品：Python机械零件设计项目），并获得了Python编程基础证书。",
+      "generated_answer": "您在技术与编程领域参加的课程、培训或认证包括：\n1. Python全栈进阶实战课程（慕课网，2025年1月15日报名）及其包含的多次线上课程：\n   - Python基础语法（2025-01-21）\n   - Pandas入门与数据结构（2025-02-06）\n   - Python数据可视化直播课（Matplotlib与Seaborn，2025-02-11）\n   - Python线上课程：函数定义与参数传递（2025-02-13）\n   - Python进阶实战直播课（os与shutil模块，2025-02-18）\n   - Python网页解析实战课程（2025-02-20）\n   - Pandas进阶线上课（2025-02-25）\n   - Python“模块与函数”章节（2025-03-06）\n2. Python数据分析进阶课程（慕课网，2025-02-05购买）\n3. Ansys Workbench基础与应用（慕课网，2025-06-23开始学习）\n4. CATIA高级曲面建模认证培训（2025-07-22，含G2连续性、高级曲面分析等内容）\n5. Python课程最终答辩，并于2025-08-10获得Python编程基础证书。",
+      "question_types": [
+        "Pattern_recognition(Non-declarative)",
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.7,
+      "point_hits": [
+        {
+          "description": "明确提及参加了Python全栈进阶实战课程",
+          "hit": true
+        },
+        {
+          "description": "明确提及获得了Python编程基础证书",
+          "hit": true
+        },
+        {
+          "description": "明确提及了课程结业作品（如Python机械零件设计项目、PartGenerator等）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yemingxuan_qa360",
+      "question": "（提问时间：2025-08-15）我在技术与编程领域完成了哪些项目或获得了哪些认可？",
+      "golden_answer": "开发的Python零件参数化设计工具获部门认可；完成了Python结业项目（机械零件参数化设计工具PartGenerator）；获得了Python编程基础证书。",
+      "generated_answer": "在技术与编程领域，叶明轩完成了以下主要项目：1. Python结业项目——机械零件参数化设计工具PartGenerator（2025年5月完成，独立完成从需求分析到部署全流程，使用OCC库处理几何约束，跑通全链路生成轴类模型）；2. 家庭财务分析/报表自动化脚本（2025年8月Python课程答辩项目，获导师认可）；3. 元宵节用Python turtle绘制莲花灯（2025年2月，获家人称赞）；4. 爬虫项目（2025年3月完成基础框架，4月完成test_scraper.py练习）；5. 与徐明合作完成自动报表生成器（2025年2月）；6. 整理CATIA特征库（2025年7月，可节省30%重复建模时间）；7. 主导夹具项目（2025年7月解决0.02mm偏差，8月通过高工审查批准批量生产）；8. 传动部件设计方案（2025年5月通过评审）；9. 传动结构仿真模型及有限元计算初稿（2025年1月/3月）；10. 仿真优化报告（2025年2月获高工好评）；11. 异形法兰改造项目（2025年6月使用参数化设计软件0.5版完成，获王鹏肯定）；12. 解决NURBS曲面重建拓扑问题（2025年6月，获李想认可）；13. 古币特征数据库代码优化（2025年4月）。\n\n获得的认可包括：Python编程基础证书（2025年8月10日）；导师对答辩表现的表扬及对家庭财务分析项目的认可（2025年8月）；高工高志远对Python参数化设计工具演示的认可并获服务器资源（2025年5月16日）；高工对夹具项目的认可并批准批量生产（2025年8月15日）；高工对CATIA特征库的表扬并纳入三季度技术提升计划（2025年7月29日）；领导对传动部件设计方案的认可（2025年5月14日）；王总对有限元计算初稿的认可（2025年3月7日）；高工对仿真优化报告的好评（2025年2月25日）；高工对技术方案思路的称赞（2025年1月7日）；项目经理对2月技术复盘文档的认可（2025年2月27日）；王鹏对异形法兰改造的肯定（2025年6月22日）；李想对拓扑问题解决的认可（2025年6月12日）；经理对项目集成测试团队的表扬（2025年6月13日）；通过技术评审（2025年2月21日）；在项目评审会上三个优化点通过并获得独立设计传动部件授权（2025年5月9日）；一季度职业发展面谈中获高工肯定轻量化项目贡献和Python学习态度（2025年3月27日）。",
+      "question_types": [
+        "Single_hop",
+        "Knowledge_update"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "回答中提及'开发的Python零件参数化设计工具获部门认可'，该得分点对应证据中的日历事件：演示获得高工认可并获服务器资源。",
+          "hit": true
+        },
+        {
+          "description": "回答中提及'完成了Python结业项目（机械零件参数化设计工具PartGenerator）'，该得分点对应证据中对话和笔记提到的结业项目PartGenerator。",
+          "hit": true
+        },
+        {
+          "description": "回答中提及'获得了Python编程基础证书'，该得分点对应证据中推送和日历事件中提到的证书。",
+          "hit": true
+        },
+        {
+          "description": "回答内容完整，未遗漏证据中的关键信息，且未添加证据中不存在的项目或认可。",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa17",
+      "question": "（提问时间：2025-08-15）嘿，帮我查一下，今年2月13号上午10点到11点15分，跟杭州那个供应商周涛视频聊面料的事，我们最后敲定并支付了定金的三种主料分别是什么？我记得有卡其色和黑色的，另一种我记不清了。",
+      "golden_answer": "卡其色防泼水面料、黑色耐磨尼龙和军绿色涤纶帆布",
+      "generated_answer": "根据记录，2025年2月13日10:00-11:15与杭州供应商周涛视频选定并支付定金的三种主料为：卡其色防泼水面料、黑色耐磨尼龙、军绿色涤纶帆布。不过，同日12:00周涛的短信确认中，第三种写的是“藏青色防风面料”，与记录中的“军绿色涤纶帆布”存在差异；另外2月20日的一条短信中又提到第三种是“橄榄绿速干面料”。因此，除卡其色和黑色外，第三种存在不同说法：记录为军绿色涤纶帆布，供应商短信为藏青色防风面料，后续提及为橄榄绿速干面料。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "识别出事件是2025年2月13日上午10:00-11:15与杭州供应商周涛的视频会议，并正确提取出三种主料信息",
+          "hit": true
+        },
+        {
+          "description": "正确列出卡其色防泼水面料",
+          "hit": true
+        },
+        {
+          "description": "正确列出黑色耐磨尼龙",
+          "hit": true
+        },
+        {
+          "description": "正确列出军绿色涤纶帆布（即用户忘记的第三种主料）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa28",
+      "question": "（提问时间：2025-08-15）我记得五月份有天晚上在家吃饭，跟我爸说我计划去川西自驾，他说要赞助我一些钱，我当时是拒绝了还是接受了？具体多少来着？",
+      "golden_answer": "父亲提出赞助5000元，但你笑着婉拒了，说真超支了再开口。",
+      "generated_answer": "你拒绝了。2025年5月20日晚饭时（19:45-20:30），父亲提出赞助5000元，你笑着婉拒，说真超支了再开口。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出父亲赞助的具体金额为5000元",
+          "hit": true
+        },
+        {
+          "description": "正确回答拒绝/婉拒了父亲的赞助",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa34",
+      "question": "（提问时间：2025-08-15）对了，5月31号那天和宋佳还有她朋友参加完定向越野赛，跑完之后他们有没有约着后面再一起玩点别的？我记得有人提了一嘴，但忘了具体是什么了。",
+      "golden_answer": "赛后小陈发短信提议下次一起去玩室内轮滑。",
+      "generated_answer": "有。5月31日定向越野赛后，队友小陈发来短信说“今天太开心了！下次咱们一起去玩室内轮滑吧！”，所以约了之后一起玩室内轮滑。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "指出提议人是小陈（证据中短信联系人姓名）",
+          "hit": true
+        },
+        {
+          "description": "指出提议活动是室内轮滑（短信内容明确提及）",
+          "hit": true
+        },
+        {
+          "description": "指出提议是通过短信发送（证据中短信类型）",
+          "hit": true
+        },
+        {
+          "description": "指出提议发生在赛后（短信时间晚于定向赛结束时间，合理推理）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa41",
+      "question": "（提问时间：2025-08-15）我记得上次参加完那个《长恨歌》读书小组后，我跟你聊过我分享的那句鸽子描写，你当时是怎么评价这句话的来着？具体说了什么手法？",
+      "golden_answer": "你当时评价说，这句用鸽子羽毛的‘灰色’隐喻弄堂的沉闷与烟火气，说明我抓住了王安忆以物写意的笔法。",
+      "generated_answer": "你当时念的是“鸽子羽毛蓄满弄堂的灰”，我评价说这句用鸽子羽毛的“灰色”隐喻弄堂的沉闷与烟火气，非常精准，说明你抓住了王安忆以物写意的笔法。具体手法是以物写意，用鸽子羽毛的意象来隐喻弄堂的氛围。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "准确指出鸽子羽毛的‘灰色’隐喻弄堂的沉闷与烟火气",
+          "hit": true
+        },
+        {
+          "description": "指出手法是以物写意",
+          "hit": true
+        },
+        {
+          "description": "给出正面评价（如‘精准’）",
+          "hit": true
+        },
+        {
+          "description": "提及作者王安忆",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa59",
+      "question": "（提问时间：2025-08-15）前段时间我不是为了川西小环线自驾游查了不少攻略嘛，还在论坛上发帖求助了。当时有位驴友回复得特别详细，后来我们还加了微信，他给我分享了物资清单和天气应对策略。我记不太清他的ID了，你能帮我查查吗？",
+      "golden_answer": "那位驴友的ID是「高原行客」。他不仅详细回复了你的帖子，还分享了自驾物资清单和应对恶劣天气的策略，你们互加了微信，约定后续有问题再请教。",
+      "generated_answer": "高原行客",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.5,
+      "point_hits": [
+        {
+          "description": "正确给出驴友ID为「高原行客」",
+          "hit": true
+        },
+        {
+          "description": "提到该驴友分享了物资清单和天气应对策略",
+          "hit": false
+        },
+        {
+          "description": "提到双方互加了微信并约定后续请教",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_leimingxuan_qa319",
+      "question": "（提问时间：2025-08-15）在5月21日下午与供应商周涛视频通话时，周涛提到他的工厂最近与哪个新锐设计师品牌合作开发了秋装样品？",
+      "golden_answer": "无法回答",
+      "generated_answer": "无法从提供的信息中确定",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确判断问题需要特定信息，且未在证据中找到相关记录",
+          "hit": true
+        },
+        {
+          "description": "准确给出'无法回答'的结论，而非虚构或推测答案",
+          "hit": true
+        },
+        {
+          "description": "回答中不包含任何额外添加的无效或错误信息",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa20",
+      "question": "（提问时间：2025-08-15）今年5月29日我向导师汇报数据分析结果，大概说了多长时间？",
+      "golden_answer": "大约20分钟（从08:15到08:35）。",
+      "generated_answer": "约20分钟（原计划08:15-08:35，在副主任办公室向李伟老师汇报数据分析结果）。不过另有一条记录显示当天上午08:00-09:30有相关活动，可能包含了汇报前后的其他工作。",
+      "question_types": [
+        "Single_hop",
+        "Temporal"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确识别汇报开始时间为08:15",
+          "hit": true
+        },
+        {
+          "description": "正确识别汇报结束时间为08:35",
+          "hit": true
+        },
+        {
+          "description": "正确计算持续时间为20分钟",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_yuxiaowen_qa49",
+      "question": "（提问时间：2025-08-15）晓雯，还记得今年5月18号中午12点半咱们开始冲刺登顶峻极峰吗？最后登顶的具体时间是几点来着？我印象是下午一点多，孙悦在旁边一直给我加油，但分钟数记不清了。",
+      "golden_answer": "13点10分",
+      "generated_answer": "是13:10登顶的。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "识别出问题中的“我”指代于晓雯，并正确关联到证据中的冲刺登顶记录",
+          "hit": true
+        },
+        {
+          "description": "从证据中准确提取登顶时刻为13:10",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa18",
+      "question": "（提问时间：2025-08-15）端午节前带娃参加社区那个缝香囊比赛，小闺女得了奖，奖品是一袋什么来着？我记得当时她还特别开心。",
+      "golden_answer": "五彩绣线（一袋五彩绣线奖品）",
+      "generated_answer": "奖品是一袋五彩绣线（照片中欣欣手拿获奖香囊和五彩绣线奖品）。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "正确指出奖品为五彩绣线（如回答包含“五彩绣线”）",
+          "hit": true
+        },
+        {
+          "description": "正确指出奖品为一袋（如回答包含“一袋”或类似量词）",
+          "hit": true
+        },
+        {
+          "description": "明确奖品与社区端午缝香囊比赛相关（如回答提及活动背景）",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa33",
+      "question": "（提问时间：2025-08-15）之前跟春梅姐和好的那天，我特地从家里菜园摘了些菜带过去，现在记不清具体摘了啥了，你能帮我回忆一下吗？",
+      "golden_answer": "你带了菠菜和小葱，还带了一罐糖蒜作为和解的礼物。",
+      "generated_answer": "那天（2025年5月20日）你从菜园摘的是菠菜和小葱，另外还带了一罐糖蒜去春梅姐家。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "正确指出带的蔬菜是菠菜和小葱",
+          "hit": true
+        },
+        {
+          "description": "正确指出带的糖蒜罐",
+          "hit": true
+        },
+        {
+          "description": "正确指出这些物品是作为和解的礼物（即与和好相关）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa42",
+      "question": "（提问时间：2025-08-15）对了，那次端午带欣欣去社区做香囊，路上我是不是顺路停了一下，好像还买了点东西？具体是买了什么来着？",
+      "golden_answer": "是的，你路过张淑芬超市时买了一包湿巾。",
+      "generated_answer": "有的，2025年5月30日早上带欣欣去静文路社区参加端午亲子缝香囊活动时，你顺路在张淑芬超市（静文路56号）停了一下，买了一包湿巾，支付宝付款5元。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "识别出顺路停靠的超市是张淑芬超市（静文路56号），并推断出顺路关系（社区活动在静文路58号）。",
+          "hit": true
+        },
+        {
+          "description": "确认购买了物品（支付宝付款5.00元）。",
+          "hit": true
+        },
+        {
+          "description": "准确说出购买的商品是湿巾。",
+          "hit": true
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa52",
+      "question": "（提问时间：2025-08-15）我今天突然想起来，六月份那次去世纪华联超市送酱黄瓜样品的时候，朋友跟我说她在哪个区域忙活来着？印象里好像是零食区，但不确定了，你帮我查查？",
+      "golden_answer": "休闲食品区",
+      "generated_answer": "不是零食区，是调味品区。6月16日你和刘春梅在世纪华联超市（静海区东方红路）的调味品区进行酱菜上架和现场推广，她当时就在调味品区忙活。",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": false,
+      "weighted_score": 0.0,
+      "point_hits": [
+        {
+          "description": "定位到朋友刘春梅在2025年6月13日发送的短信，内容包含其所在区域信息",
+          "hit": false
+        },
+        {
+          "description": "从短信内容'收到，我在休闲食品区等你'中正确提取朋友所在的区域为'休闲食品区'",
+          "hit": false
+        },
+        {
+          "description": "正确回答'休闲食品区'（而非问题中猜测的'零食区'），与短信内容完全一致",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa65",
+      "question": "（提问时间：2025-08-15）我前段时间给小女儿雨欣缝的那个手工书包，最后那天下午收尾的时候，我在上面绣了个什么花来着？就记得是看完那个做酸奶的健康节目后开始弄的。",
+      "golden_answer": "并蒂莲（一针一线绣完了并蒂莲的叶脉）。",
+      "generated_answer": "并蒂莲",
+      "question_types": [
+        "Single_hop"
+      ],
+      "is_correct": true,
+      "weighted_score": 0.8,
+      "point_hits": [
+        {
+          "description": "正确回答绣的花是并蒂莲（关键信息）",
+          "hit": true
+        },
+        {
+          "description": "提到了绣完并蒂莲的叶脉（与证据中的细节匹配）",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "question_id": "lifebench_v5_maxiulan_qa297",
+      "question": "（提问时间：2025-08-15）2025年3月24日晚餐时，次子马明哲因为酱黄瓜太好吃了，他当时对妈妈说了什么话？",
+      "golden_answer": "无法回答",
+      "generated_answer": "记忆中未记录马明哲在2025年3月24日晚餐时说的原话；该次晚餐只提到他因为酱黄瓜好吃多吃了一个馒头，并帮忙写酱菜标签。另一条2025年4月2日的记忆里，哲哲（马明哲）曾对妈妈说：'妈妈做的酱菜最好吃，以后要卖得多多的'，但不是3月24日说的。",
+      "question_types": [
+        "Unanswerable"
+      ],
+      "is_correct": true,
+      "weighted_score": 1.0,
+      "point_hits": [
+        {
+          "description": "模型正确识别问题所需的具体信息（时间、人物、事件）在证据中缺失",
+          "hit": true
+        },
+        {
+          "description": "模型输出“无法回答”或等价表述（如“没有相关信息”、“不能回答”等）",
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "question_type_stats": {
+    "Single_hop": {
+      "name": "Single_hop",
+      "count": 23,
+      "correct": 22,
+      "accuracy": 0.9565217391304348,
+      "weighted_score": 0.9043478260869565
+    },
+    "Knowledge_update": {
+      "name": "Knowledge_update",
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "weighted_score": 0.9
+    },
+    "Pattern_recognition(Non-declarative)": {
+      "name": "Pattern_recognition(Non-declarative)",
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "weighted_score": 0.7
+    },
+    "Unanswerable": {
+      "name": "Unanswerable",
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "weighted_score": 1.0
+    },
+    "Temporal": {
+      "name": "Temporal",
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "weighted_score": 1.0
+    }
+  }
+}

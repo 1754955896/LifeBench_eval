@@ -192,7 +192,10 @@ class AgenticV3Controller(BaseController):
             # 4. 转换为 MemorizeRequest 对象并调用 memory_manager
             logger.info("开始处理记忆请求")
             memorize_request = await handle_conversation_format(memorize_input)
-            memories = await self.memory_manager.memorize(memorize_request)
+            trace = {}
+            if message_data.get("trace_sources") is True:
+                trace["source_units"] = []
+            memories = await self.memory_manager.memorize(memorize_request, **trace)
 
             # 5. 返回统一格式的响应
             memory_count = len(memories) if memories else 0
@@ -209,6 +212,7 @@ class AgenticV3Controller(BaseController):
                 "message": message,
                 "result": {
                     "saved_memories": memories,
+                    **trace,
                     "count": memory_count,
                     "status_info": "accumulated" if memory_count == 0 else "extracted",
                 },
